@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rankindle tool page: AI Visibility Checker</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#C2410C;text-decoration:none}a:hover{color:#9A3412}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0F172A; background: #FFFFFF; min-height: 100%;">
+
+<header style="border-bottom: 1px solid #E2E8F0;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px;">
+<a href="#" style="display: flex; align-items: center; gap: 10px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; color: #0F172A;">
+<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#0F172A"></rect><path d="M8 19 L13 13 L16 16 L21 9" stroke="#FF6A1A" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+Rankindle</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 500; flex: 1 1 auto;">
+<a href="#" style="color: #0F172A;">Learn</a><a href="#" style="color: #0F172A;">Industries</a><a href="#" style="color: #0F172A;">Free Tools</a><a href="#" style="color: #0F172A;">Templates</a><a href="#" style="color: #0F172A;">Newsletter</a><a href="#" style="color: #0F172A;">About</a>
+</nav>
+<a href="#" style="background: #C2410C; color: #FFFFFF; padding: 12px 18px; border-radius: 8px; font-weight: 600; font-size: 15px;">Free SEO Check</a>
+</div>
+</header>
+
+<section style="background: #0F172A; color: #FFFFFF;">
+<div style="max-width: 960px; margin: 0 auto; padding: 56px 24px 64px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px;">
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #CBD5E1;"><a href="#" style="color: #CBD5E1;">Free Tools</a> / <span>AI Visibility Checker</span></nav>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; line-height: 1.05; letter-spacing: -1px;">Free AI Visibility Checker</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #CBD5E1; max-width: 640px;">See whether ChatGPT, Gemini, Perplexity and Google's AI Overviews recommend your business, and what to fix if they don't.</p>
+<form style="width: 100%; background: #FFFFFF; border-radius: 16px; padding: 18px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; text-align: left; color: #0F172A;">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #334155;">Business name<input type="text" placeholder="e.g. [Your Business]" style="height: 48px; padding: 0 14px; border: 1.5px solid #CBD5E1; border-radius: 8px; font-size: 16px; font-family: inherit;"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #334155;">City<input type="text" placeholder="e.g. Austin, TX" style="height: 48px; padding: 0 14px; border: 1.5px solid #CBD5E1; border-radius: 8px; font-size: 16px; font-family: inherit;"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #334155;">Service<input type="text" placeholder="e.g. emergency plumber" style="height: 48px; padding: 0 14px; border: 1.5px solid #CBD5E1; border-radius: 8px; font-size: 16px; font-family: inherit;"></label>
+<button type="button" style="align-self: end; height: 48px; background: #C2410C; color: #FFFFFF; border: 0; border-radius: 8px; font-size: 16px; font-weight: 700; font-family: inherit;">Check now</button>
+</form>
+<p style="margin: 0; font-size: 14px; color: #CBD5E1;">Free · No signup for basic results</p>
+</div>
+</section>
+
+<section style="max-width: 1000px; margin: 0 auto; padding: 56px 24px;">
+<div style="border: 1px solid #E2E8F0; border-radius: 20px; overflow: hidden;">
+<div style="padding: 22px 28px; border-bottom: 1px solid #E2E8F0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: center;">
+<span style="display: flex; flex-direction: column;"><span style="font-size: 13px; color: #475569; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Results preview</span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px;">[Your Business] · emergency plumber · [City]</span></span>
+<span style="background: #FFF1E8; color: #9A3412; padding: 8px 14px; border-radius: 999px; font-weight: 700; font-size: 15px;">Visibility score: [X]/100</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+<sc-for list="{{engines}}" as="e" hint-placeholder-count="4">
+<div style="padding: 24px 28px; border-right: 1px solid #E2E8F0; border-bottom: 1px solid #E2E8F0; display: flex; flex-direction: column; gap: 8px;">
+<span style="font-weight: 600; font-size: 16px;">{{e.name}}</span>
+<span style="font-size: 15px; font-weight: 700; color: {{e.color}};">{{e.status}}</span>
+<span style="font-size: 14px; color: #475569; line-height: 1.5;">{{e.note}}</span>
+</div>
+</sc-for>
+</div>
+<div style="padding: 26px 28px; background: #F8FAFC; display: flex; flex-wrap: wrap; gap: 16px; align-items: center;">
+<span style="flex: 1 1 320px; font-size: 16px; line-height: 1.5;"><strong>Get the full report:</strong> every prompt we tested, competitors named instead of you, and a fix list.</span>
+<form style="display: flex; flex-wrap: wrap; gap: 10px; flex: 1 1 360px;">
+<label for="t-email" style="position: absolute; left: -9999px;">Email address</label>
+<input id="t-email" type="email" placeholder="Your email address" style="flex: 1 1 200px; height: 48px; padding: 0 14px; border: 1.5px solid #CBD5E1; border-radius: 8px; font-size: 16px; font-family: inherit;">
+<button type="button" style="height: 48px; padding: 0 18px; background: #0F172A; color: #FFFFFF; border: 0; border-radius: 8px; font-size: 16px; font-weight: 600; font-family: inherit;">Email my report</button>
+</form>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 24px;">
+<a href="#" style="border: 1px solid #E2E8F0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px; color: #0F172A;"><span style="font-size: 13px; font-weight: 600; color: #C2410C; text-transform: uppercase; letter-spacing: 1px;">Fix it yourself</span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px;">How to Get Recommended by ChatGPT</span><span style="font-size: 15px; color: #475569;">The step-by-step guide plus a free checklist.</span></a>
+<a href="#" style="background: #0F172A; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px; color: #FFFFFF;"><span style="font-size: 13px; font-weight: 600; color: #FF6A1A; text-transform: uppercase; letter-spacing: 1px;">Have experts fix it</span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px;">Get a free audit from Dazzlit</span><span style="font-size: 15px; color: #CBD5E1;">We'll review your results and send a plan.</span></a>
+</div>
+</section>
+
+<section style="max-width: 760px; margin: 0 auto; padding: 16px 24px 64px; display: flex; flex-direction: column; gap: 18px; font-size: 18px; line-height: 1.75; color: #1E293B;">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 32px; color: #0F172A; line-height: 1.2;">How the AI Visibility Checker works</h2>
+<p style="margin: 0;">We ask each AI assistant the questions a real customer would ask about your service in your city. Then we check whether your business is named, how it's described, and which competitors appear instead.</p>
+<h3 style="margin: 8px 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px; color: #0F172A;">What your score means</h3>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px;">
+<li><strong>Named first:</strong> AI trusts your business for this search.</li>
+<li><strong>Named, not first:</strong> you're known, but competitors have stronger signals.</li>
+<li><strong>Not named:</strong> start with your Business Profile, reviews and citations.</li>
+</ul>
+<h3 style="margin: 8px 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px; color: #0F172A;">Related free tools</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+<a href="#" style="padding: 10px 16px; border: 1.5px solid #CBD5E1; border-radius: 999px; font-size: 15px; font-weight: 500; color: #0F172A;">SEO Checker</a>
+<a href="#" style="padding: 10px 16px; border: 1.5px solid #CBD5E1; border-radius: 999px; font-size: 15px; font-weight: 500; color: #0F172A;">Local Schema Generator</a>
+<a href="#" style="padding: 10px 16px; border: 1.5px solid #CBD5E1; border-radius: 999px; font-size: 15px; font-weight: 500; color: #0F172A;">Review Link Generator</a>
+<a href="#" style="padding: 10px 16px; border: 1.5px solid #CBD5E1; border-radius: 999px; font-size: 15px; font-weight: 500; color: #0F172A;">llms.txt Generator</a>
+</div>
+<p style="margin: 8px 0 0; font-size: 14px; color: #475569;">Want deeper tracking over time? <a href="#">[Affiliate tool]'s AI visibility toolkit</a> (affiliate link).</p>
+</section>
+
+<footer style="background: #0F172A; color: #CBD5E1;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; font-size: 15px;">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px; color: #FFFFFF;">Rankindle</span>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 22px;"><a href="#" style="color: #CBD5E1;">Local SEO</a><a href="#" style="color: #CBD5E1;">AI Search</a><a href="#" style="color: #CBD5E1;">Tools</a><a href="#" style="color: #CBD5E1;">Editorial Policy</a><a href="#" style="color: #CBD5E1;">Work with Dazzlit</a></nav>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+engines: [
+{ name: 'ChatGPT', status: 'Named first', color: '#15803D', note: '[Example prompt and snippet]' },
+{ name: 'Gemini', status: 'Named 3rd', color: '#B45309', note: '[Example prompt and snippet]' },
+{ name: 'Perplexity', status: 'Not named', color: '#B91C1C', note: '[Competitors named instead]' },
+{ name: 'AI Overviews', status: 'Not named', color: '#B91C1C', note: '[Competitors named instead]' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

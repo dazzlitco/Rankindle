@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rankindle homepage, Direction C: Friendly SMB</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0B1B3F;text-decoration:none}a:hover{color:#1D4ED8}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0B1B3F; background: #F5F8FF; min-height: 100%;">
+
+<header>
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px;">
+<a href="#" style="display: flex; align-items: center; gap: 10px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 26px;">
+<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="15" fill="#1D4ED8"></rect><path d="M15 7 C18 11 20 13 20 17 A5 5 0 0 1 10 17 C10 13 12 11 15 7 Z" fill="{{accent}}"></path></svg>
+Rankindle</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 500; flex: 1 1 auto;">
+<a href="#">Guides</a><a href="#">Industries</a><a href="#">Free Tools</a><a href="#">Templates</a><a href="#">About</a>
+</nav>
+<a href="#" style="background: #1D4ED8; color: #FFFFFF; padding: 12px 20px; border-radius: 14px; font-weight: 600; font-size: 15px;">Get the weekly tip</a>
+</div>
+</header>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 48px; align-items: center;">
+<div style="display: flex; flex-direction: column; gap: 22px;">
+<h1 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 800; font-size: 60px; line-height: 1.05; letter-spacing: -1px;">More customers from Google, Maps and AI. <span style="background: {{accent}}; padding: 0 8px; border-radius: 10px;">No jargon.</span></h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #33415C; max-width: 540px;">Simple, tested SEO steps for small business owners, plus free tools to check how you show up today.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px;">
+<a href="#" style="background: #1D4ED8; color: #FFFFFF; padding: 16px 24px; border-radius: 14px; font-weight: 600; font-size: 16px;">Check my business free</a>
+<a href="#" style="background: #FFFFFF; border: 1.5px solid #C7D2FE; padding: 16px 24px; border-radius: 14px; font-weight: 600; font-size: 16px;">Start with the basics</a>
+</div>
+<p style="margin: 0; font-size: 14px; color: #4A5878;">Written by Anjam Javed and the Dazzlit team.</p>
+</div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 16px;">
+<div style="background: #FFFFFF; border-radius: 22px; padding: 24px; box-shadow: 0 12px 40px rgba(29,78,216,0.12); display: flex; flex-direction: column; gap: 10px;">
+<span style="font-size: 13px; color: #4A5878; font-weight: 600;">Google Maps</span>
+<span style="font-family: Outfit, sans-serif; font-size: 22px; font-weight: 800;">[Your Business Name]</span>
+<span style="font-size: 15px; color: #33415C;">[Rating] · [Review count] reviews · Open now</span>
+<div style="display: flex; gap: 8px; flex-wrap: wrap;"><span style="background: #EEF2FF; color: #1D4ED8; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600;">Call</span><span style="background: #EEF2FF; color: #1D4ED8; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600;">Directions</span><span style="background: #EEF2FF; color: #1D4ED8; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600;">Website</span></div>
+</div>
+<div style="background: #0B1B3F; color: #FFFFFF; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 8px; margin-left: 48px;">
+<span style="font-size: 13px; color: #A9B8DA; font-weight: 600;">Asked an AI assistant</span>
+<span style="font-size: 16px; line-height: 1.55;">"For a reliable local option, <strong style="color: {{accent}};">[Your Business Name]</strong> is well reviewed and offers same-day service."</span>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 72px;">
+<h2 style="margin: 0 0 24px; font-family: Outfit, sans-serif; font-size: 38px;">What do you need help with?</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px;">
+<sc-for list="{{goals}}" as="g" hint-placeholder-count="4">
+<a href="#" style="background: #FFFFFF; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px; border: 1.5px solid #E0E7FF;">
+<span style="width: 48px; height: 48px; border-radius: 14px; background: {{g.bg}}; display: flex; align-items: center; justify-content: center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B1B3F" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg></span>
+<span style="font-family: Outfit, sans-serif; font-size: 21px; font-weight: 800;">{{g.title}}</span>
+<span style="font-size: 15px; color: #4A5878; line-height: 1.55;">{{g.text}}</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section style="background: #FFFFFF;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center;">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 10px;">
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-size: 38px;">Find the playbook for your business</h2>
+<p style="margin: 0; font-size: 17px; color: #4A5878;">Step-by-step SEO plans written for your industry.</p>
+</div>
+<form style="flex: 1 1 420px; display: flex; flex-wrap: wrap; gap: 10px;">
+<label for="c-ind" style="position: absolute; left: -9999px;">Your industry</label>
+<select id="c-ind" style="flex: 1 1 240px; height: 54px; padding: 0 16px; border: 1.5px solid #C7D2FE; border-radius: 14px; font-size: 16px; font-family: inherit; background: #F5F8FF; color: #0B1B3F;"><option>I run a plumbing business</option><option>Dental practice</option><option>Law firm</option><option>Contractor</option></select>
+<button type="button" style="height: 54px; padding: 0 24px; background: #1D4ED8; color: #FFFFFF; border: 0; border-radius: 14px; font-size: 16px; font-weight: 600; font-family: inherit;">Show my playbook</button>
+</form>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 24px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 24px;">
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-size: 38px;">Most-read guides</h2>
+<a href="#" style="font-weight: 600; color: #1D4ED8;">See all →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px;">
+<sc-for list="{{guides}}" as="g" hint-placeholder-count="6">
+<a href="#" style="background: #FFFFFF; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; border: 1.5px solid #E0E7FF;">
+<div style="height: 170px; background: {{g.bg}};"></div>
+<div style="padding: 22px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 13px; font-weight: 600; color: #1D4ED8;">{{g.cat}} · {{g.time}}</span><span style="font-family: Outfit, sans-serif; font-weight: 800; font-size: 21px; line-height: 1.25;">{{g.title}}</span></div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px;">
+<h2 style="margin: 0 0 24px; font-family: Outfit, sans-serif; font-size: 38px;">Free tools</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;">
+<sc-for list="{{tools}}" as="t" hint-placeholder-count="6">
+<a href="#" style="background: #FFFFFF; border-radius: 18px; padding: 20px 22px; display: flex; justify-content: space-between; align-items: center; gap: 12px; border: 1.5px solid #E0E7FF;"><span style="font-weight: 600; font-size: 16px;">{{t}}</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</sc-for>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 72px;">
+<div style="background: #0B1B3F; color: #FFFFFF; border-radius: 28px; padding: 48px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; align-items: center;">
+<div style="display: flex; flex-direction: column; gap: 12px;">
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-size: 36px;">Get one simple SEO win every week.</h2>
+<p style="margin: 0; font-size: 17px; color: #C7D2FE; line-height: 1.6;">Short, practical emails. Five minutes to read, something to do today.</p>
+<form style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px;">
+<label for="c-email" style="position: absolute; left: -9999px;">Email address</label>
+<input id="c-email" type="email" placeholder="Your email address" style="flex: 1 1 220px; height: 52px; padding: 0 16px; border: 0; border-radius: 14px; font-size: 16px; font-family: inherit;">
+<button type="button" style="height: 52px; padding: 0 22px; background: {{accent}}; color: #0B1B3F; border: 0; border-radius: 14px; font-size: 16px; font-weight: 700; font-family: inherit;">Sign me up</button>
+</form>
+</div>
+<div style="background: #13285A; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px;">
+<span style="font-size: 13px; color: #A9B8DA; font-weight: 600;">Prefer done-for-you?</span>
+<span style="font-family: Outfit, sans-serif; font-size: 24px; font-weight: 800;">Let the Dazzlit team handle it.</span>
+<a href="#" style="color: {{accent}}; font-weight: 600;">Get a free audit →</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #FFFFFF; border-top: 1.5px solid #E0E7FF;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px; font-size: 15px; color: #4A5878;">
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #0B1B3F;">Rankindle</span><span>SEO for small businesses.</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><strong style="color: #0B1B3F;">Learn</strong><a href="#">Local SEO</a><a href="#">AI Search</a><a href="#">Industries</a></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><strong style="color: #0B1B3F;">Tools</strong><a href="#">SEO Checker</a><a href="#">AI Visibility</a><a href="#">Templates</a></div>
+<div style="display: flex; flex-direction: column; gap: 8px;"><strong style="color: #0B1B3F;">About</strong><a href="#">Our Story</a><a href="#">Editorial Policy</a><a href="#">Work with Dazzlit</a></div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#FFD23F","options":["#FFD23F","#7DD3FC","#86EFAC","#FDBA74"]},"$preview":{"width":1440,"height":3500}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+accent: this.props.accent ?? '#FFD23F',
+goals: [
+{ title: 'Get more Google reviews', text: 'Ask, collect and reply to reviews the right way.', bg: '#FEF3C7' },
+{ title: 'Show up in Google Maps', text: 'Get into the top 3 results near your customers.', bg: '#DBEAFE' },
+{ title: 'Get recommended by AI', text: 'Be the business ChatGPT and Gemini mention.', bg: '#DCFCE7' },
+{ title: 'Fix my website', text: 'Speed, pages and content that turn visits into calls.', bg: '#FCE7F3' }
+],
+guides: [
+{ cat: 'Local SEO', time: '18 min read', title: 'Local SEO: The Complete Guide for Small Businesses', bg: '#DBEAFE' },
+{ cat: 'Reviews', time: '9 min read', title: 'How to Get More Google Reviews', bg: '#FEF3C7' },
+{ cat: 'AI Search', time: '12 min read', title: 'How to Get Your Business Recommended by ChatGPT', bg: '#DCFCE7' },
+{ cat: 'Industries', time: '15 min read', title: 'SEO for Dentists: The Complete Playbook', bg: '#FCE7F3' },
+{ cat: 'SEO Basics', time: '7 min read', title: 'How Long Does SEO Take?', bg: '#E0E7FF' },
+{ cat: 'Pricing', time: '10 min read', title: 'SEO Pricing: What Small Businesses Pay', bg: '#FFEDD5' }
+],
+tools: ['SEO Checker', 'AI Visibility Checker', 'Review Link Generator', 'Local Schema Generator', 'Page Speed Checker', 'SERP Snippet Preview']
+};
+}
+}
+</script>
+</body>
+</html>

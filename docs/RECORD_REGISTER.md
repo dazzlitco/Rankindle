@@ -1,0 +1,86 @@
+# Rankindle Record Register
+
+This is a permanent log of every session and update on the Rankindle project. Each session gets one entry, newest first, and entries are added but never edited. Current status lives in [`STATUS.md`](../STATUS.md). This register keeps the history.
+
+**Owner:** Anjam Javed · **Times:** Pacific (America/Los_Angeles) · **Started:** 2026-11-04
+
+## Index
+
+| ID | Date | Time (PT) | Session | Type | Outcome |
+| --- | --- | --- | --- | --- | --- |
+| R-007 | 2026-11-04 | 10:51 | Record Register and STATUS set up | Admin | Register, STATUS.md and project folder created; GitHub push pending until the repo is provided |
+| R-006 | 2026-11-04 | 10:38 | Final logo package | Brand | Logo 7 approved; 39-file package built |
+| R-005 | 2026-11-04 | 09:50 | Logo concepts | Brand | Concepts 1 to 7; Logo 7 (Rising Candles Badge, Logo 5's flame) chosen |
+| R-004 | 2026-11-04 | 09:29 | Final design pages | Design | Final homepage, article page and tool page built; **design approved** |
+| R-003 | 2026-11-04 | 09:24 | Design recommendation | Design | Recommended A as the base, plus B's AI card and C's goal cards |
+| R-002 | 2026-11-04 | 09:04 | Decisions and 3 homepage directions | Planning / Design | Market, Dazzlit link, newsletter, writing options; directions A, B and C |
+| R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
+
+---
+
+## R-007 · 2026-11-04 10:51 PT · Record Register and STATUS set up
+
+- **Request:** create a Record Register and STATUS.md files, record all past and future sessions in both every time, and push the website and code to GitHub (repo to be provided when development starts).
+- **Done:**
+  - Created the `rankindle/` project folder: `STATUS.md`, `docs/RECORD_REGISTER.md`, `README.md`, `brand/logo/` (final package), `design/mockups/` (all artboard sources), `tools/logo-build/` (the logo build scripts).
+  - Logged sessions R-001 to R-006 from this conversation.
+  - Initialized a local git repository with a first commit, ready to push.
+- **Rule from now on:** every session adds a new entry here and updates `STATUS.md` before the session ends.
+- **Pending:** GitHub repo URL from Anjam, then add the remote and push.
+
+## R-006 · 2026-11-04 10:38 PT · Final logo package
+
+- **Decision:** Logo 7 is final, with the plain "Rankindle" wordmark.
+- **Built** (`brand/logo/`): SVG logos with the text converted to shapes (horizontal, stacked and reversed), icon, square and maskable icons, wordmark; PNG versions; favicon.ico (16/32/48), favicon.svg, apple-touch-icon, icon-192, icon-512, maskable-512, site.webmanifest; social images (OG 1200×630, profile 800×800, banner 1500×500); README usage guide.
+- **Font:** Bricolage Grotesque ExtraBold (OFL), downloaded from the google/fonts GitHub repo and converted to shapes. No font is needed to use the files.
+- **Checked:** favicons are still readable at 16px.
+
+## R-005 · 2026-11-04 09:50 to 10:28 PT · Logo concepts
+
+- Made 5 concepts on the design canvas: Spark Chart, Search Flame, Ember Pin, Rank Flame and Flame i.
+- Anjam preferred Concept 5's flame and asked for 3 candles growing from left to right.
+- Added Logo 6 (Rising Candles + Flame i wordmark) and Logo 7 (Rising Candles Badge).
+- Revision: Logo 7's flames were replaced with Logo 5's flame (the teardrop with the small notch inside).
+- **Outcome:** Logo 7 chosen.
+
+## R-004 · 2026-11-04 09:29 to 09:50 PT · Final design pages
+
+- Built the final homepage (A's layout, B's AI answer card after the hero, C's "What do you need help with?" goal cards), the article page and the tool page (AI Visibility Checker).
+- **Outcome:** Anjam approved the design.
+- **Artifact:** design canvas https://claude.ai/artifact/Spp9VxJD29ogCbYYb76Lxo
+
+## R-003 · 2026-11-04 09:24 PT · Design recommendation
+
+- Anjam asked which direction to pick. Recommendation: A (Classic Editorial) as the base, because it reads best for long articles, works with ads, and builds trust through the author. Take the AI answer card from B and the goal cards from C.
+- Anjam said yes to building the combined version.
+
+## R-002 · 2026-11-04 09:04 PT · Decisions and 3 homepage directions
+
+- **Decisions:**
+  - Name: keep Rankindle for now (alternatives listed). Anjam's own checks: Rankstead.com is taken, Rankflare.com and Serpforge.com are aftermarket-only, Rankember.com is in use. Trademark note: the test is likelihood of confusion, and checking with a trademark lawyer before filing is advised.
+  - Market: **global English** from launch.
+  - Dazzlit link: **yes**, shown openly.
+  - Budget: **custom**, set month by month.
+  - Newsletter: **Beehiiv** (newsletter) + **Resend** (emails from the tools) recommended.
+  - Writing: 4 low-cost options; **hybrid (option C)** recommended. Still open.
+- **Design:** 3 homepage directions on the canvas: A Classic Editorial, B Bold Dark, C Friendly SMB.
+- **Doc updated:** decisions table, global English notes, writing and newsletter comparisons, pre-launch checklist.
+
+## R-001 · 2026-11-04 07:56 PT · Research and master plan
+
+- **Research:** Backlinko site structure and article template; Semrush data (US): about 164k organic visits a month, down from about 401k in Nov 2024; AI Overviews on about 97% of its keywords; free tools bring in about a third of its traffic and one tool roundup brings in another 23.6%; keyword volume and difficulty for 50 seed keywords.
+- **Decisions:** positioning SEO + AI search for SMBs; revenue from SEO tool affiliates, Dazzlit leads, own products and display ads; author Anjam Javed; stack Astro + Cloudflare.
+- **Deliverable:** plan doc "Rankindle — SEO Blog Build Plan" https://claude.ai/artifact/29KwBcPED95ZXYFmcjUYBC (10 sections: teardown, positioning, categories, free tools, structure, design, stack, monetization, launch content, roadmap/KPIs).
+
+---
+
+## Entry template
+
+```
+## R-XXX · YYYY-MM-DD HH:MM PT · <Session title>
+
+- **Request:** what Anjam asked for
+- **Done:** what was built or changed (files, links)
+- **Decisions:** what was decided, and by whom
+- **Pending / next:** what's still open
+```
