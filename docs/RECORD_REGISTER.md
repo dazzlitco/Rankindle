@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-008 | 2026-11-17 | 23:39 | Developer AI handoff kit | Handoff | BUILD_BRIEF.md, PROMPTS.md (9 prompts + helpers), design-reference HTML/PNG |
 | R-007 | 2026-11-04 | 10:51 | Record Register and STATUS set up | Admin | Register, STATUS.md and project folder created; GitHub push pending until the repo is provided |
 | R-006 | 2026-11-04 | 10:38 | Final logo package | Brand | Logo 7 approved; 39-file package built |
 | R-005 | 2026-11-04 | 09:50 | Logo concepts | Brand | Concepts 1 to 7; Logo 7 (Rising Candles Badge, Logo 5's flame) chosen |
@@ -17,6 +18,17 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-008 · 2026-11-17 23:39 PT · Developer AI handoff kit
+
+- **Request:** which files to upload and which prompts to paste so another AI model can build the site from the plan.
+- **Done:**
+  - `BUILD_BRIEF.md`: the single-source-of-truth spec covering the stack, design tokens, logo use, components, IA/URLs, page templates, content model, SEO, wave-1 tools, integrations, quality gates, deployment, launch stubs, record-keeping rules and the definition of done.
+  - `PROMPTS.md`: which AI setup to use, the upload list, Prompt 0 (kickoff) plus 8 phase prompts, the end-of-session prompt and helper prompts (fix a visual difference, self-review, add the GitHub repo).
+  - `design-reference/`: approved Final, Article and Tool designs flattened to plain HTML, with desktop (1440px) and mobile (390px) screenshots.
+  - `tools/dc_to_html.py`: the converter used to flatten the designs.
+- **Decisions:** none new. The build follows the plan; Beehiiv stays the default newsletter provider behind a swappable adapter.
+- **Pending / next:** GitHub repo URL, domain confirmation, writing model. Then run Prompt 0 in the chosen AI.
 
 ## R-007 · 2026-11-04 10:51 PT · Record Register and STATUS set up
 
