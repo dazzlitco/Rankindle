@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 09:00 PT (session R-042) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 09:05 PT (session R-043) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -91,7 +91,10 @@
 6v. [ ] **Anjam:** review `/semrush-vs-se-ranking/` (planned Mon Feb 1): 6 images, same-keyword test in both tools (needs an SE Ranking trial), your verdict, SE Ranking affiliate link (if any), cost calculator sheet link, CTA, 9 [VERIFY] notes (prices, limits, G2 ratings, database figures)
 6w. [ ] **Anjam:** reviewing all 20 drafts one by one (images, screenshots, placeholders, [VERIFY] items), then tells Claude which article to publish. Publishing keeps the Mon/Wed/Fri dates (Dec 14 to Feb 1).
 6x. [x] **Anjam approved** (Dec 4, 2026) the REVISED Month 2 plan (KD 25 or lower; #21–#40, Wed Feb 3 to Fri Mar 19, 2027) in [docs/EDITORIAL_CALENDAR.md](docs/EDITORIAL_CALENDAR.md), or swap from the reserve list. Entries in `tools/editorial/articles.py` (`ARTICLES_M2`). Claude drafts them one by one with ARTICLE_PROMPT.md when Anjam says "draft next article #NN".
-6y. [ ] **Anjam:** decide on the new page types from the competitor research (doc "Rankindle Competitor Keyword & Tool Opportunities (Dec 2026)"; data in docs/keyword-research/competitor-opportunities-2026-12.csv): "[industry] keywords" pages, an SEO glossary hub, and free tools (keyword density checker, title/meta checker, SEO ROI calculator first; retarget existing tools to robots txt generator, local business schema generator, serp simulator).
+6y. [x] **Anjam approved** (Dec 4, 2026) all three new page types from the competitor research:
+    - **Free tools** (build order): 1 Keyword Density Checker (keyword density checker 2,400/KD 5), 2 Title & Meta Description Checker (title tag checker 1,000/0; meta description checker 1,000/37), 3 SEO ROI Calculator (880/10); then page-fetch checkers via Cloudflare Functions (H1 880/18, canonical 720/22, sitemap 2,400/33, robots.txt 1,000/47). Retarget existing tools: robots txt generator (880/0), local business schema generator (720/1) + FAQ schema, serp simulator (1,000/39), google review link generator (590/29).
+    - **[Industry] keywords pages**, one per playbook: plumbing, construction, dental (+ dental seo keywords), law firm, hvac (month 1 playbooks); roofing, chiropractic, electrician, restaurant, real estate, landscaping (month 2). Proposed cadence: Tuesdays, starting the week after each playbook goes live.
+    - **SEO glossary**: hub = month 2 #22 (seo glossary 2,400/13 + seo acronyms 2,400/15); later, full term pages only for terms with KD 25 or lower.
 6z. [ ] Rule (Anjam, Dec 4, 2026): launch-phase article keywords KD 25 or lower; tool keywords may be higher if on-niche. ARTICLE_PROMPT Step 1 to be updated to match.
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
