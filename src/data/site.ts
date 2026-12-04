@@ -14,6 +14,13 @@ export const SITE = {
   },
 };
 
+/**
+ * Pre-launch switch. Until PUBLIC_SITE_LIVE=true is set (in Cloudflare Pages env vars) every page carries
+ * <meta name="robots" content="noindex, nofollow">, every response gets an X-Robots-Tag: noindex header,
+ * and robots.txt lists no sitemap. Set PUBLIC_SITE_LIVE=true and redeploy on launch day.
+ */
+export const SITE_LIVE = import.meta.env.PUBLIC_SITE_LIVE === 'true';
+
 export const DAZZLIT_URL = 'https://dazzlit.com/';
 export const dazzlit = (campaign: string) =>
   `${DAZZLIT_URL}?utm_source=rankindle&utm_medium=referral&utm_campaign=${encodeURIComponent(campaign)}`;

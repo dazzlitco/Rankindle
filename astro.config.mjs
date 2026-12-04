@@ -2,8 +2,22 @@
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
+import { writeFileSync } from 'node:fs';
 
 const SITE = process.env.PUBLIC_SITE_URL || 'https://rankindle.com';
+const LIVE = process.env.PUBLIC_SITE_LIVE === 'true';
+
+/** Cloudflare Pages _headers: noindex every response (HTML, PDFs, images) until launch. */
+const prelaunchHeaders = {
+  name: 'rankindle-prelaunch-headers',
+  hooks: {
+    'astro:build:done': ({ dir }) => {
+      const rules = ['/go/*', '  X-Robots-Tag: noindex', ''];
+      if (!LIVE) rules.unshift('/*', '  X-Robots-Tag: noindex, nofollow', '');
+      writeFileSync(new URL('_headers', dir), rules.join('\n'));
+    },
+  },
+};
 
 export default defineConfig({
   site: SITE,
@@ -11,6 +25,7 @@ export default defineConfig({
   build: { format: 'directory' },
   integrations: [
     mdx(),
+    prelaunchHeaders,
     sitemap({
       filter: (page) => !/\/(404|search)\/?$/.test(page),
     }),

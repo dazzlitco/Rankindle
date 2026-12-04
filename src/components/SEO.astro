@@ -1,6 +1,6 @@
 ---
 // BUILD_BRIEF.md §8 — titles, canonical, robots, OG/Twitter, JSON-LD
-import { SITE } from '../data/site';
+import { SITE, SITE_LIVE } from '../data/site';
 
 interface Props {
   title: string;
@@ -45,7 +45,7 @@ const allSchema = [org, website, ...schema];
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
-<meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'} />
+<meta name="robots" content={!SITE_LIVE ? 'noindex, nofollow' : noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'} />
 <meta property="og:site_name" content="Rankindle" />
 <meta property="og:locale" content={SITE.locale} />
 <meta property="og:type" content={type} />

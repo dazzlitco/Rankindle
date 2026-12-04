@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-03 20:25 PT (session R-009) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-03 21:05 PT (session R-010) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -17,6 +17,7 @@
 | Articles | 1 full demo + 19 outlines, **all drafts** | Production shows no articles until one is set `draft: false` |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
+| Search indexing | **Blocked until launch (noindex)** | Every page: `noindex, nofollow` meta + `X-Robots-Tag` header; no sitemap in robots.txt. Launch = set `PUBLIC_SITE_LIVE=true` and redeploy |
 | Quality | Passing | Lighthouse mobile 100/100/100/100 (production), 0 serious axe issues, 0 broken links |
 | Name / domain | Rankindle; **domain purchase not confirmed** | |
 | Writing model | Open | Hybrid (option C) recommended |
@@ -30,6 +31,7 @@
 - [x] Final logo package (R-005, R-006)
 - [x] Record Register and STATUS set up (R-007)
 - [x] Developer AI handoff kit (R-008)
+- [x] Pre-launch noindex switch on the whole site (R-010)
 - [x] **Website build 1 (R-009):** design system, header/mega menu/footer, homepage, article template with all MDX components, 9 topic hubs, industries page, tools index, 5 wave-1 tools, About, Start Here, Editorial Policy, Newsletter, Contact, Templates, Privacy, Terms, Affiliate Disclosure, author page, search, 404, SEO setup (schema, sitemap, RSS, robots.txt, llms.txt), API functions, consent banner, QA, preview, GitHub
 
 ## Next steps
@@ -43,6 +45,12 @@
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)
+
+## Launch day checklist
+
+1. [ ] Set `PUBLIC_SITE_LIVE=true` in Cloudflare Pages (Production) and redeploy
+2. [ ] Check a page's source shows `index, follow`, and robots.txt lists the sitemap
+3. [ ] Submit `sitemap-index.xml` in Google Search Console and Bing Webmaster Tools
 
 ## Blockers / waiting on
 

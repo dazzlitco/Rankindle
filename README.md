@@ -48,7 +48,7 @@ pnpm build:preview            # drafts visible, noindex, portable copy in previe
 
 1. Cloudflare dashboard → Workers & Pages → Create → Pages → **Connect to Git** → `dazzlitco/Rankindle`.
 2. Build settings: framework preset **Astro**, build command `pnpm build`, output directory `dist`, environment variable `NODE_VERSION=22`.
-3. Add the environment variables from `.env.example` (Production and Preview). For preview deployments, set `PUBLIC_SHOW_DRAFTS=true`.
+3. Add the environment variables from `.env.example` (Production and Preview). For preview deployments, set `PUBLIC_SHOW_DRAFTS=true`. **Leave `PUBLIC_SITE_LIVE` unset (or `false`) until launch**: the whole site is then noindex.
 4. Optional: create a KV namespace and bind it as `CACHE` (Settings → Functions → KV bindings) to enable tool caching and rate limits.
 5. Custom domains → add `rankindle.com` and `www.rankindle.com` (redirect www → apex).
-6. After the first deploy, submit `https://rankindle.com/sitemap-index.xml` in Google Search Console and Bing Webmaster Tools.
+6. On launch day, set `PUBLIC_SITE_LIVE=true` and redeploy, then submit `https://rankindle.com/sitemap-index.xml` in Google Search Console and Bing Webmaster Tools.

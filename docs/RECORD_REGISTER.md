@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-010 | 2026-12-03 | 21:01 | Pre-launch noindex | Build | Whole site noindex until launch; one switch turns indexing on |
 | R-009 | 2026-12-03 | 19:54 | Website build 1 | Build | Full Astro site built, QA passed, preview published, pushed to GitHub |
 | R-008 | 2026-11-17 | 23:39 | Developer AI handoff kit | Handoff | BUILD_BRIEF.md, PROMPTS.md (9 prompts + helpers), design-reference HTML/PNG |
 | R-007 | 2026-11-04 | 10:51 | Record Register and STATUS set up | Admin | Register, STATUS.md and project folder created; GitHub push pending until the repo is provided |
@@ -19,6 +20,18 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-010 · 2026-12-03 21:01 PT · Pre-launch noindex
+
+- **Request:** add a "noindex" tag so the site isn't indexed until it's complete and publicly launched.
+- **Done:**
+  - Added a site-wide switch, `PUBLIC_SITE_LIVE` (default: off).
+  - While off: every page has `<meta name="robots" content="noindex, nofollow">`, every response gets an `X-Robots-Tag: noindex, nofollow` header (Cloudflare `_headers`, which also covers images and files), and robots.txt lists no sitemap.
+  - Crawling stays allowed on purpose, so search engines can see the noindex tags. Blocking crawling in robots.txt would stop them seeing the tags.
+  - When `PUBLIC_SITE_LIVE=true`: normal indexing, the sitemap is listed in robots.txt, and only drafts, 404 and search stay noindex. Both modes were tested.
+  - Added the launch-day checklist to STATUS.md and the switch to `.env.example` and README.
+- **Decisions:** none new. The default is safe (noindex), so a deploy can't be indexed by accident.
+- **Pending / next:** same as R-009.
 
 ## R-009 · 2026-12-03 19:54 PT · Website build 1
 
