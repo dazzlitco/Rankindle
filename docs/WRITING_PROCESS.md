@@ -1,5 +1,7 @@
 # Rankindle writing process (agreed 2026-12-03, Anjam)
 
+Full copy-paste prompt: [ARTICLE_PROMPT.md](ARTICLE_PROMPT.md)
+
 Every article follows these steps. The research file in `docs/research/NN-slug.md` records each one.
 
 1. **Keywords (Semrush, read-only):** Keyword Magic for the primary keyword (variations, volume, KD, CPC). Pick the primary and secondary keywords.

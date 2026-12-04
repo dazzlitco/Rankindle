@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-023 | 2026-12-04 | 02:20 | Article prompt documented | Docs | docs/ARTICLE_PROMPT.md: reusable research + writing prompt |
 | R-022 | 2026-12-04 | 02:15 | Backfill #1: Plumbers checked and expanded | Content | Competitors measured (Backlinko ~4,000, SEL ~4,250, WebFX 2,900); article 4,350 → 5,000 words |
 | R-021 | 2026-12-04 | 02:05 | Backfill #4: Dental SEO checked and expanded | Content | Competitors measured (WebFX 2,400, Semrush 2,100, seo.com 3,000); dental keyword cluster found; article 3,350 → 4,050 words |
 | R-020 | 2026-12-04 | 01:55 | Backfill #3: Contractor SEO checked and expanded | Content | Competitors measured (WebFX 3,000, SEL 3,500); 3rd competitor keywords; article 3,600 → 4,350 words |
@@ -32,6 +33,11 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-023 · 2026-12-04 02:20 PT · Article prompt documented
+
+- **Request:** summarize the article research and writing method as a prompt.
+- **Done:** added `docs/ARTICLE_PROMPT.md`, a copy-paste prompt covering keyword research, questions, customer searches, the top 10, competitor keywords, measured competitor length and gaps, angle, structure, on-page and semantic optimization, image placeholders, accuracy and compliance, style, and delivery. Linked from `WRITING_PROCESS.md` and STATUS.
 
 ## R-022 · 2026-12-04 02:15 PT · Backfill #1: Plumbers checked and expanded
 

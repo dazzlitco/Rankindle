@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 02:15 PT (session R-022) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 02:20 PT (session R-023) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -14,7 +14,7 @@
 | Live preview | **Published** | [Rankindle Website Preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) (drafts visible, forms/APIs offline) |
 | GitHub | **Connected** | https://github.com/dazzlitco/Rankindle, `main` branch |
 | Cloudflare Pages | **Deployed** | https://rankindle.pages.dev/ (auto-deploys on every push to `main`); rankindle.com not connected yet |
-| Articles | **#1 Plumbers, #2 ChatGPT, #3 Contractors, #4 Dental and #5 Law Firm drafted, awaiting Anjam's review** + 15 outlines, **all drafts**. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) | Production shows no articles until one is set `draft: false` |
+| Articles | **#1 Plumbers, #2 ChatGPT, #3 Contractors, #4 Dental and #5 Law Firm drafted, awaiting Anjam's review** + 15 outlines, **all drafts**. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) · Prompt: [docs/ARTICLE_PROMPT.md](docs/ARTICLE_PROMPT.md) | Production shows no articles until one is set `draft: false` |
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
