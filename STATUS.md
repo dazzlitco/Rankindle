@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 08:30 PT (session R-040) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 09:20 PT (session R-041) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -90,7 +90,9 @@
 6u. [ ] **Anjam:** review `/best-seo-tools-for-small-business/` (planned Fri Jan 29): 6 images, your own tool stack + screenshots placeholder, tool stack sheet link, CTA, 6 [VERIFY] notes (all vendor prices and trials)
 6v. [ ] **Anjam:** review `/semrush-vs-se-ranking/` (planned Mon Feb 1): 6 images, same-keyword test in both tools (needs an SE Ranking trial), your verdict, SE Ranking affiliate link (if any), cost calculator sheet link, CTA, 9 [VERIFY] notes (prices, limits, G2 ratings, database figures)
 6w. [ ] **Anjam:** reviewing all 20 drafts one by one (images, screenshots, placeholders, [VERIFY] items), then tells Claude which article to publish. Publishing keeps the Mon/Wed/Fri dates (Dec 14 to Feb 1).
-6x. [ ] **Anjam:** approve the Month 2 plan (20 articles, #21–#40, Wed Feb 3 to Fri Mar 19, 2027) in [docs/EDITORIAL_CALENDAR.md](docs/EDITORIAL_CALENDAR.md), or swap topics from the reserve list. Then Claude drafts them one by one with ARTICLE_PROMPT.md.
+6x. [ ] **Anjam:** approve the REVISED Month 2 plan (KD 25 or lower; #21–#40, Wed Feb 3 to Fri Mar 19, 2027) in [docs/EDITORIAL_CALENDAR.md](docs/EDITORIAL_CALENDAR.md), or swap from the reserve list. Then Claude drafts them one by one with ARTICLE_PROMPT.md.
+6y. [ ] **Anjam:** decide on the new page types from the competitor research (doc "Rankindle Competitor Keyword & Tool Opportunities (Dec 2026)"; data in docs/keyword-research/competitor-opportunities-2026-12.csv): "[industry] keywords" pages, an SEO glossary hub, and free tools (keyword density checker, title/meta checker, SEO ROI calculator first; retarget existing tools to robots txt generator, local business schema generator, serp simulator).
+6z. [ ] Rule (Anjam, Dec 4, 2026): launch-phase article keywords KD 25 or lower; tool keywords may be higher if on-niche. ARTICLE_PROMPT Step 1 to be updated to match.
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)

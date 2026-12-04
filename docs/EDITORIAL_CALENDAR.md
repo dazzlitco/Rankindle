@@ -27,35 +27,35 @@ Cadence: Monday, Wednesday and Friday, lighter over the holidays. Workflow per a
 
 Status values: Brief ready → Drafting → Needs proof → In review → Published. Month 1 status (Dec 4, 2026): all 20 drafted; Anjam adds images and placeholders and approves each one to publish.
 
-## Month 2 (Feb to Mar 2027): proposed, awaiting Anjam's approval
+## Month 2 (Feb to Mar 2027): revised plan, KD 25 or lower, awaiting Anjam's approval
 
-Same Monday/Wednesday/Friday cadence, continuing after #20. Mix per Anjam (Dec 4, 2026): how-to fundamentals, AI search, tools and reviews, and more industry guides. Chosen to fill the categories with no articles yet (Keywords & Content, Technical SEO, Link Building) and to keep KD mostly under 50.
+Revised Dec 4, 2026 (R-041) after Anjam set the launch rule: article keywords KD 25 or lower; tool keywords may be higher if on-niche. Based on the competitor research in the doc "Rankindle Competitor Keyword & Tool Opportunities (Dec 2026)" and [keyword-research/competitor-opportunities-2026-12.csv](keyword-research/competitor-opportunities-2026-12.csv). All KD checked in Semrush Keyword Overview (US, Dec 2026). Same Mon/Wed/Fri cadence.
 
-Source: Semrush Keyword Overview (bulk), US database, December 2026. Volume / KD.
+| # | Publish | Working title | Primary keyword (vol / KD) | Category |
+| --- | --- | --- | --- | --- |
+| 21 | Wed Feb 3, 2027 | Roofing SEO: The Complete Playbook | seo for roofers (2,400 / 18) | industries |
+| 22 | Fri Feb 5, 2027 | SEO Glossary: 100 Terms and Acronyms in Plain English | seo glossary (2,400 / 13) + seo acronyms (2,400 / 15) | seo |
+| 23 | Mon Feb 8, 2027 | Chiropractor SEO: The Complete Playbook | chiropractor seo (2,400 / 17) | industries |
+| 24 | Wed Feb 10, 2027 | Multi-Location and Franchise SEO | multi location seo (1,600 / 19) + franchise seo (1,900 / 20) | local-seo |
+| 25 | Fri Feb 12, 2027 | On-Site SEO Checklist for Small Business Websites | onsite seo (1,600 / 11) + what is meta description (1,900 / 13) | seo |
+| 26 | Mon Feb 15, 2027 | Electrician SEO: The Complete Playbook | seo for electricians (2,400 / 25) | industries |
+| 27 | Wed Feb 17, 2027 | Competitive Keyword Analysis for Local Businesses | competitive keyword analysis (1,600 / 15) | content |
+| 28 | Fri Feb 19, 2027 | SEO Forecasting: How to Predict Traffic and Leads | seo forecasting (3,600 / 18) | seo-business |
+| 29 | Mon Feb 22, 2027 | Restaurant SEO: How to Fill More Tables from Google | restaurant seo (2,400 / 16) | industries |
+| 30 | Wed Feb 24, 2027 | Location Pages: How to Rank in Every Town You Serve | location pages seo (480 / 21) + local landing pages (390 / 20) | content |
+| 31 | Fri Feb 26, 2027 | How to Rank in Google AI Mode | how to rank in ai mode (260 / 7) | ai-search |
+| 32 | Mon Mar 1, 2027 | Real Estate SEO for Agents and Brokers | real estate seo (2,400 / 18) | industries |
+| 33 | Wed Mar 3, 2027 | SEO Client Report (Free Keyword Ranking Report Template) | seo client report (1,900 / 21) + keyword ranking report template (1,000 / 20) | seo-business |
+| 34 | Fri Mar 5, 2027 | SEO URL Structure: Best Practices | seo url structure (1,300 / 25) | technical-seo |
+| 35 | Mon Mar 8, 2027 | Landscaping SEO: The Complete Playbook | landscaping seo (1,900 / 14) | industries |
+| 36 | Wed Mar 10, 2027 | Barnacle SEO: Rank on Sites That Already Rank | barnacle seo (1,900 / 19) | local-seo |
+| 37 | Fri Mar 12, 2027 | Striking Distance Keywords: Quick Wins in Search Console | striking distance keywords (1,000 / 13) | content |
+| 38 | Mon Mar 15, 2027 | Dermatology SEO | dermatology seo (1,600 / 3) | industries |
+| 39 | Wed Mar 17, 2027 | Spam Score: What It Means and When to Worry | spam score (2,400 / 19) | link-building |
+| 40 | Fri Mar 19, 2027 | How to Learn SEO: A Plan for Business Owners | learning seo (5,400 / 24) | seo |
 
-| # | Publish | Working title | Primary keyword (vol / KD) | Secondary | Type | Category |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 | Wed Feb 3, 2027 | Roofing SEO: The Complete Playbook for Roofers | roofing seo (4,400 / 39) | seo for roofers (2,400 / 18) | playbook | industries |
-| 22 | Fri Feb 5, 2027 | Local Keyword Research: How to Find What Your Customers Search | local keyword research (1,600 / 42) | keyword research for small business (210 / 43) | how-to | content |
-| 23 | Mon Feb 8, 2027 | On-Page SEO Checklist for Small Business Websites | on page seo checklist (3,600 / 51) | on page seo, title tags seo (880 / 26), how to write meta descriptions (590 / 42) | how-to | seo |
-| 24 | Wed Feb 10, 2027 | Semrush vs Ahrefs for Small Businesses | semrush vs ahrefs (8,100 / 48) | ahrefs review (2,400 / 42) | comparison | tools-reviews |
-| 25 | Fri Feb 12, 2027 | Electrician SEO: The Complete Playbook | electrician seo (2,400 / 28) | seo for electricians (2,400 / 25) | playbook | industries |
-| 26 | Mon Feb 15, 2027 | llms.txt: What It Is and Does Your Business Need One? | llms.txt (3,600 / 66) | what is llms.txt (1,900 / 65) | explainer | ai-search |
-| 27 | Wed Feb 17, 2027 | Local Link Building: How Small Businesses Earn Backlinks | local link building (1,900 / 40) | how to get backlinks (5,400 / 33), link building for small business | how-to | link-building |
-| 28 | Fri Feb 19, 2027 | Chiropractor SEO: The Complete Playbook | chiropractor seo (2,400 / 17) | seo for chiropractors | playbook | industries |
-| 29 | Mon Feb 22, 2027 | Technical SEO Checklist for Small Business Websites | technical seo checklist (2,900 / 51) | core web vitals, image seo (3,600 / 50) | how-to | technical-seo |
-| 30 | Wed Feb 24, 2027 | How to Track Your AI Search Visibility | ai visibility tracking (1,300 / 57) | track ai visibility (480 / 58), ai search visibility | how-to | ai-search |
-| 31 | Fri Feb 26, 2027 | Semrush Review: Is It Worth It for a Small Business? | semrush review (2,400 / 40) | semrush free trial (3,600 / 60), semrush vs moz (1,300 / 29) | review | tools-reviews |
-| 32 | Mon Mar 1, 2027 | Restaurant SEO: How to Fill More Tables from Google | restaurant seo (2,400 / 16) | seo for restaurants | playbook | industries |
-| 33 | Wed Mar 3, 2027 | Local SEO Audit: A Step-by-Step Template | local seo audit (3,600 / 49) | local seo checklist (2,400 / 35) | how-to | local-seo |
-| 34 | Fri Mar 5, 2027 | Location Pages: How to Rank in Every Town You Serve | location pages seo (480 / 21) | local landing pages (390 / 20), near me seo (880 / 28) | how-to | content |
-| 35 | Mon Mar 8, 2027 | Landscaping SEO: The Complete Playbook | landscaping seo (1,900 / 14) | lawn care seo | playbook | industries |
-| 36 | Wed Mar 10, 2027 | SEO Copywriting for Small Businesses | seo copywriting (8,100 / 35) | seo friendly content (1,000 / 41) | how-to | content |
-| 37 | Fri Mar 12, 2027 | Perplexity SEO: How to Get Cited by Perplexity | perplexity seo (320 / 29) | how to rank in perplexity (110 / 30), google ai mode seo (110 / 25) | how-to | ai-search |
-| 38 | Mon Mar 15, 2027 | Multi-Location SEO: How to Rank Every Branch | multi location seo (1,600 / 19) | seo for multiple locations (1,300 / 25) | playbook | local-seo |
-| 39 | Wed Mar 17, 2027 | SEO Reporting: What to Track (Free Template) | seo reporting (3,600 / 28) | seo report template (3,600 / 35) | how-to | seo-business |
-| 40 | Fri Mar 19, 2027 | Ahrefs Webmaster Tools: Free SEO Audits for Your Own Site | ahrefs webmaster tools (3,600 / 52) | free seo audit tool | how-to | tools-reviews |
+**Alongside (not counted):** "[industry] keywords" pages paired with each playbook (chiropractic 2,400/18, dental 1,300/14, roofing 1,300/16, real estate 1,000/6, plumbing 590/7 ...) and the first free tools (keyword density checker 2,400/5, title tag + meta description checker 1,000/0, SEO ROI calculator 880/10).
 
-**Reserve topics** (swap in if Anjam prefers): real estate seo (2,400 / 18), medical seo (3,600 / 31), plastic surgery seo (1,900 / 22), accountant seo (1,600 / 17), seo for therapists (1,600 / 22), pest control seo (1,600 / 30), med spa seo (1,000 / 16), squarespace seo (1,900 / 14), wix seo (1,600 / 54), seo for startups (1,600 / 28), local seo checklist, semrush vs moz, brightlocal vs whitespark (70 / 15).
+**Reserve (KD 25 or lower):** see the CSV (plan = reserve).
 
-**Skipped as too hard for now:** seo audit (22,200 / 76), on page seo (12,100 / 68), shopify seo (8,100 / 82), wordpress seo (8,100 / 68), core web vitals (5,400 / 85), how to do keyword research (5,400 / 67), how to use google search console (590 / 80). Used as secondary keywords where they fit.
+**Superseded (first proposal, R-040):** 15 of its 20 primary keywords were above KD 25 (e.g. on page seo checklist 51, semrush vs ahrefs 48, llms.txt 66, local seo audit 49, seo copywriting 35); kept only roofing, chiropractor, restaurant, landscaping, multi-location, location pages and electrician (with KD-25 keyword variants).

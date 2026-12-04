@@ -15,7 +15,7 @@ ARTICLE
 - Internal links to include: [list of Rankindle URLs]
 
 STEP 1 – KEYWORD RESEARCH (Semrush, read-only; never change account settings)
-1. Keyword Magic Tool (US database) for the primary keyword. Record total keywords, total volume, average KD. Pick the primary keyword plus 5–8 secondary keywords. Prefer KD under 40 and informational or commercial intent. Skip agency-intent terms ("[x] seo agency/company/services").
+1. Keyword Magic Tool (US database) for the primary keyword. Record total keywords, total volume, average KD. Pick the primary keyword plus 5–8 secondary keywords. Launch phase (Anjam, Dec 2026): primary keyword KD 25 or lower (check it in Keyword Overview, not in a competitor ranking report); secondary keywords preferably KD 25 or lower too. Prefer informational or commercial intent. Skip agency-intent terms ("[x] seo agency/company/services").
 2. Keyword Magic with the Questions filter. Record the top 10–20 questions with volume and KD. These become H2/H3 sections and FAQs.
 3. Bulk Keyword Overview for 20–25 CUSTOMER searches in the niche: "[service] near me", "[service]", "[service] cost", urgent and question searches. Record US volume, KD and CPC. This becomes the data table in the article.
 4. Optional: the same primary keyword in the UK, CA and AU databases.

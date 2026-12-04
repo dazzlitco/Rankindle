@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-041 | 2026-12-04 | 09:20 | Competitor research (Backlinko, WordStream + 10) and revised month 2 (KD 25 or lower) | Research | Article opportunities, free tools to build, programmatic and glossary pages; ARTICLE_PROMPT KD rule |
 | R-040 | 2026-12-04 | 08:30 | Month 2 content plan (#21–#40) | Content | 20 topics from Semrush bulk data; Mon/Wed/Fri kept; month 1 statuses updated |
 | R-039 | 2026-12-04 | 07:40 | Article #20 draft: Semrush vs SE Ranking for Local SEO; #19 SE Ranking prices fixed | Content | Local-first comparison with cost scenarios; SE Ranking moved to Core/Growth plans in 2026 |
 | R-038 | 2026-12-04 | 07:30 | Article #19 draft: Best SEO Tools for Small Businesses | Content | Full ARTICLE_PROMPT process; stacks by budget; all prices flagged [VERIFY] |
@@ -50,6 +51,19 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-041 · 2026-12-04 09:20 PT · Competitor keyword and tool research; month 2 revised
+
+- **Request:** check backlinko.com and wordstream.com for low-difficulty keyword opportunities and tools Rankindle can build; find up to 10 related competitors and extract their easy keywords, positions, competitors and questions. Anjam's rule mid-task: article keywords KD 20–25 max for launch; tool keywords can be higher if on-niche.
+- **Research** (Semrush read-only, US, Dec 2026): Competitors reports for both seeds; picked ahrefs, seoptimer, neilpatel, seranking, moz, seobility, mangools, spyfu, seo.com, localiq. Positions filtered to KD 0–25 (sorted by traffic), Top Pages for tool traffic (Backlinko, WordStream, SEOptimer, Seobility, Ahrefs), Keyword Magic questions (local seo, google business profile, google ads), and 5 bulk Keyword Overview checks (~150 keywords) to verify KD.
+- **Findings:** low-KD wins are industry playbooks (21 industries at KD 25 or lower), "[industry] keywords" lists (WordStream model), small free tools ranking #1 (SEOptimer/Seobility model: keyword density checker 2,400/5, title tag checker 1,000/0, robots txt generator 880/0, local business schema generator 720/1), and an SEO glossary hub (2,400/13). Competitor ranking-report KD often differs from Keyword Overview (local citations 21 vs 42), so plans use Keyword Overview only.
+- **Done:**
+  - Doc "Rankindle Competitor Keyword & Tool Opportunities (Dec 2026)" (Claude Docs): summary, competitor table, 56 article keywords by cluster, tools to build, programmatic/glossary pages, revised month 2, method.
+  - `docs/keyword-research/competitor-opportunities-2026-12.csv` (94 rows) and raw notes `docs/keyword-research/competitor-raw/00-notes.md`.
+  - `docs/EDITORIAL_CALENDAR.md`: month 2 replaced with the revised KD 25 plan (#21–#40).
+  - `docs/ARTICLE_PROMPT.md` Step 1: KD 25 rule for primary keywords.
+  - STATUS 6x–6z.
+- **Pending / next:** Anjam approves revised month 2 and the new page types; then add to `tools/editorial/articles.py` and draft.
 
 ## R-040 · 2026-12-04 08:30 PT · Month 2 content plan (#21–#40)
 
