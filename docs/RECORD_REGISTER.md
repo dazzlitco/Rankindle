@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-022 | 2026-12-04 | 02:15 | Backfill #1: Plumbers checked and expanded | Content | Competitors measured (Backlinko ~4,000, SEL ~4,250, WebFX 2,900); article 4,350 → 5,000 words |
 | R-021 | 2026-12-04 | 02:05 | Backfill #4: Dental SEO checked and expanded | Content | Competitors measured (WebFX 2,400, Semrush 2,100, seo.com 3,000); dental keyword cluster found; article 3,350 → 4,050 words |
 | R-020 | 2026-12-04 | 01:55 | Backfill #3: Contractor SEO checked and expanded | Content | Competitors measured (WebFX 3,000, SEL 3,500); 3rd competitor keywords; article 3,600 → 4,350 words |
 | R-019 | 2026-12-04 | 01:45 | Backfill #2: ChatGPT article checked and expanded | Content | Competitors measured (WSI 2,600, Ahrefs 3,600); 2nd competitor keywords; article 2,900 → 3,600 words |
@@ -31,6 +32,21 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-022 · 2026-12-04 02:15 PT · Backfill #1: Plumbers checked and expanded
+
+- **Request:** measure competitor length for #1, the last gap from R-021.
+- **Research:** measured competitor length: Backlinko about 3,800–4,200 words, Search Engine Land about 4,000–4,500 (same structure), WebFX about 2,900. Competitor keywords had already been checked on 3 pages.
+- **Done:**
+  - `seo-for-plumbers.mdx` expanded from about 4,350 to about 5,000 words. Added:
+    - competitor research;
+    - semantic keywords;
+    - a quarterly SEO audit;
+    - a link log;
+    - how to measure plumbing SEO (with a 9th image brief);
+    - common mistakes.
+  - Research file updated. Build and QA clean. Preview republished.
+- **All five drafts (#1–#5) now meet `docs/WRITING_PROCESS.md`.**
 
 ## R-021 · 2026-12-04 02:05 PT · Backfill #4: Dental SEO checked and expanded
 

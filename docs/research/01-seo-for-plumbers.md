@@ -44,3 +44,20 @@ plumber 673,000 / 69 / $29.93 · plumber near me 550,000 / 42 / $26.01 · emerge
 ## Length decision
 
 Top guides run about 3,000 to 4,000 words. Ours: about 4,000 words, with more data and a step-by-step plan.
+
+## Backfill (2026-12-04, R-022)
+
+**Competitor length (measured with WebFetch):**
+- backlinko.com/seo-for-plumbers: about 3,800–4,200 words. 6 strategies: keyword research (metrics, questions, competitor keywords), local SEO, on-page (placement, schema, page analysis), content (blog, location/service pages, semantic keywords), technical (audit, speed), link building (competitor backlinks, guest posts, tracking links).
+- searchengineland.com/guide/seo-for-plumbers: about 4,000–4,500 words, same structure as Backlinko.
+- webfx.com plumber SEO guide: about 2,900 words. 5 pillars, measuring ROI, combining SEO with LSAs, DIY vs agency, FAQs.
+
+**Competitor keywords:** already checked on 3 pages (Backlinko 54, WebFX 16, Ahrefs 4).
+
+**Changes made:** article went from about 4,350 to about 5,000 words. Added:
+- "Learn from the plumbers already ranking" (competitor keywords, backlinks, reviews);
+- "Use related words naturally" (semantic keywords);
+- "Run a quick SEO audit every quarter";
+- "Keep a simple link log";
+- "How to measure plumbing SEO", with a 9th image placeholder;
+- "Common plumbing SEO mistakes".

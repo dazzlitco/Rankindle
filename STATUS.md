@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 02:05 PT (session R-021) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 02:15 PT (session R-022) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -32,6 +32,7 @@
 - [x] Final logo package (R-005, R-006)
 - [x] Record Register and STATUS set up (R-007)
 - [x] Developer AI handoff kit (R-008)
+- [x] Research backfill for #1–#4: competitor lengths measured, extra competitor pages checked; #1 now about 5,000, #2 about 3,600, #3 about 4,350, #4 about 4,050 words (R-019 to R-022)
 - [x] Article #5 "Law Firm SEO" drafted (about 4,250 words, 5 image placeholders, advertising-rules chapter), research in `docs/research/05-law-firm-seo.md`; writing process documented (R-018)
 - [x] Article #4 "Dental SEO" drafted (about 3,500 words, 5 image placeholders, healthcare review rules), research in `docs/research/04-dental-seo.md` (R-017)
 - [x] Article #3 "Contractor SEO" drafted (about 3,800 words, 5 image placeholders), research in `docs/research/03-contractor-seo.md` (R-016)
@@ -57,7 +58,7 @@
 6d. [ ] **Anjam:** review `/seo-for-contractors/` (planned Fri Dec 18): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 1 [VERIFY] (directory table)
 6e. [ ] **Anjam:** review `/seo-for-dentists/` (planned Mon Dec 21): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 3 [VERIFY] (practitioner profiles, UK/Canada testimonial rules, directory table)
 6f. [ ] **Anjam:** review `/seo-for-lawyers/` (planned Wed Dec 23): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 4 [VERIFY] notes; ideally an attorney checks Chapter 6
-6g. [ ] Backfill competitor word counts + 2nd competitor page, one article at a time: [x] #2 ChatGPT (R-019) · [x] #3 Contractors (R-020) · [x] #4 Dental (R-021): **backfill complete** · [ ] #1 Plumbers: measure competitor word counts (competitor keywords already checked on 3 pages)
+6g. [ ] Backfill competitor word counts + 2nd competitor page, one article at a time: [x] #2 ChatGPT (R-019) · [x] #3 Contractors (R-020) · [x] #4 Dental (R-021): **backfill complete** · [x] #1 Plumbers (R-022). **All 5 drafts now meet the writing process.**
 6h. [ ] Article #6 "HVAC SEO" (planned Fri Dec 25): research + draft
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
