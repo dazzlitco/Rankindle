@@ -49,3 +49,20 @@ ahrefs.com/blog/how-to-rank-on-chatgpt (31 keywords): how to rank in chatgpt (#5
 - Insites (May 2026, 10,000 businesses, via eclincher): recommended businesses averaged 133 Google reviews vs 11; map pack businesses recommended 3.5× more often. **[VERIFY original]**
 - SOCi 2026 index: ChatGPT recommended ~1.2% of 350,000 locations, averaging 4.3 stars. **[VERIFY original]**
 - OpenAI (via Axios): ads don't influence ChatGPT answers. ChatGPT search reported to lean on Bing and licensed Yelp data. **[VERIFY]**
+
+## Backfill (2026-12-04, R-019)
+
+**Competitor length (measured with WebFetch):**
+- wsiworld.com guide: about 2,600 words (about 2,300 without FAQs). Has a 30-day plan and a Bing check.
+- ahrefs.com/blog/how-to-rank-on-chatgpt: about 3,600 words. Covers YouTube, brand mentions/"best of" lists, Reddit, structuring for LLM extraction, freshness, avoiding content quantity, robots.txt and Cloudflare.
+- eclincher: about 2,000 words (measured earlier).
+
+**Second competitor page (Semrush Organic Research):**
+- eclincher and WSI pages: no US top-100 data yet (too new).
+- webfx.com/blog/seo/how-to-rank-on-chatgpt (5 keywords): how to rank in chatgpt #24 (720), how to rank higher in chatgpt #26, how to improve brand visibility in chatgpt #54, who helps companies rank in chatgpt and ai search results #7.
+
+**Changes made:** our article went from about 2,900 to about 3,600 words. Added:
+- "Reddit, forums and community groups" and "Video and YouTube" (Step 4);
+- "Write so AI can quote you", with a new image placeholder (Step 6);
+- freshness and "don't chase quantity" (Step 7);
+- Chapter 6, "Your 30-day plan".

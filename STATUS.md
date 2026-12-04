@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 01:35 PT (session R-018) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 01:45 PT (session R-019) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -57,7 +57,7 @@
 6d. [ ] **Anjam:** review `/seo-for-contractors/` (planned Fri Dec 18): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 1 [VERIFY] (directory table)
 6e. [ ] **Anjam:** review `/seo-for-dentists/` (planned Mon Dec 21): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 3 [VERIFY] (practitioner profiles, UK/Canada testimonial rules, directory table)
 6f. [ ] **Anjam:** review `/seo-for-lawyers/` (planned Wed Dec 23): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 4 [VERIFY] notes; ideally an attorney checks Chapter 6
-6g. [ ] Optional: backfill competitor word counts and a 2nd competitor page for #2–#4 (see R-018)
+6g. [ ] Backfill competitor word counts + 2nd competitor page, one article at a time: [x] #2 ChatGPT (R-019) · [ ] #3 Contractors · [ ] #4 Dental
 6h. [ ] Article #6 "HVAC SEO" (planned Fri Dec 25): research + draft
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
