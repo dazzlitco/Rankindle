@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-031 | 2026-12-04 | 13:10 | Article #12 draft: SEO Checklist for Small Businesses | Content | Full ARTICLE_PROMPT process; 60 prioritized items, 20-minute audit, local + AI chapters |
 | R-030 | 2026-12-04 | 12:12 | #10 fix: Semrush data table + affiliate callout | Content | Brings #10 in line with ARTICLE_PROMPT Steps 7 and 9 |
 | R-029 | 2026-12-04 | 12:05 | Article #11 draft: How Long Does SEO Take? | Content | Full ARTICLE_PROMPT process; "different clocks" angle with Google + Ahrefs data |
 | R-028 | 2026-12-04 | 11:50 | Article #10 draft: How to Get More Google Reviews | Content | Full ARTICLE_PROMPT process; rules-first angle (Google policy, FTC, UK DMCC) |
@@ -40,6 +41,19 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-031 · 2026-12-04 13:10 PT · Article #12 draft: SEO Checklist for Small Businesses
+
+- **Request:** draft #12 following `ARTICLE_PROMPT.md`, which Anjam attached.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/12-small-business-seo-checklist.md`:
+  - Keyword Magic: 2,980 keywords (91,770 volume, avg KD 29); questions for "seo checklist" (43) and "small business seo" (328); bulk overview of 23 searches.
+  - Top 10 for "seo checklist" and "small business seo checklist", plus organic keywords for 3 competitor pages: Backlinko 248, Semrush 189, Ahrefs 99 (SEJ had no data).
+  - Measured length: Backlinko about 6,000, Semrush about 6,000, SEJ small-business about 1,650.
+  - Facts checked: Google meta tags page (meta keywords unused), Google office hours (keyword density), Core Web Vitals thresholds (web.dev / Search Central).
+- **Done:**
+  - `src/content/posts/small-business-seo-checklist.mdx`: 11 chapters, 60 items tagged by priority and time, 20-minute audit, weekend plan, keyword map, country directory table, new-website and platform notes, myths, measurement, mistakes, DIY-or-hire (cost factors + 6 questions), bottom line. 5,810 body words + 6 FAQs (about 6,100 on the page); 8 Figures; Semrush table with source line; Semrush tooltip; LeadMagnet; 6 further-reading callouts; links to all 5 free tools. Still `draft: true`, publish date 2027-01-13.
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796389760-3f34).
+- **Pending / next:** Anjam reviews #12 (images, 2 audit placeholders, Google Sheet link, CTA, [VERIFY] notes). Next: #13 SEO vs PPC.
 
 ## R-030 · 2026-12-04 12:12 PT · #10 fix: Semrush data table + affiliate callout
 
