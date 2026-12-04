@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 14:25 PT (session R-034) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 14:35 PT (session R-035) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -14,7 +14,7 @@
 | Live preview | **Published** | [Rankindle Website Preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) (drafts visible, forms/APIs offline) |
 | GitHub | **Connected** | https://github.com/dazzlitco/Rankindle, `main` branch |
 | Cloudflare Pages | **Deployed** | https://rankindle.pages.dev/ (auto-deploys on every push to `main`); rankindle.com not connected yet |
-| Articles | **#1–#15 drafted (Plumbers, ChatGPT, Contractors, Dental, Law Firm, HVAC, AI Search Optimization, Local SEO Guide, GBP Optimization, Google Reviews, How Long SEO Takes, SEO Checklist, SEO vs PPC, Local Citations, Rank in Google Maps), awaiting Anjam's review** + 5 outlines, **all drafts**. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) · Prompt: [docs/ARTICLE_PROMPT.md](docs/ARTICLE_PROMPT.md) | Production shows no articles until one is set `draft: false` |
+| Articles | **#1–#16 drafted (Plumbers, ChatGPT, Contractors, Dental, Law Firm, HVAC, AI Search Optimization, Local SEO Guide, GBP Optimization, Google Reviews, How Long SEO Takes, SEO Checklist, SEO vs PPC, Local Citations, Rank in Google Maps, GEO vs AEO vs SEO), awaiting Anjam's review** + 4 outlines, **all drafts**. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) · Prompt: [docs/ARTICLE_PROMPT.md](docs/ARTICLE_PROMPT.md) | Production shows no articles until one is set `draft: false` |
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
@@ -39,6 +39,7 @@
 - [x] Article #13 "SEO vs PPC: Which Should a Small Business Do First?" drafted with the full ARTICLE_PROMPT process (3,986 body words + 6 FAQs, 6 image placeholders); angle: real CPC/CPL numbers, cost-per-lead formula, four Google placements incl. LSAs (R-032)
 - [x] Article #14 "Local Citations: The Sites That Actually Matter (US, UK, Canada, Australia)" drafted with the full ARTICLE_PROMPT process (3,305 body words + 6 FAQs, 6 image placeholders); angle: country-by-country core sites and aggregators, Google auto-updates profiles from third-party data, fix-before-build (R-033)
 - [x] Article #15 "How to Rank in Google Maps (and Get Into the 3-Pack)" drafted with the full ARTICLE_PROMPT process (3,306 body words + 6 FAQs, 5 image placeholders); angle: 2026 top-15 factors by "can you change it?", name-spam dilemma, not-showing diagnostic, grid tracking (R-034)
+- [x] Article #16 "GEO vs AEO vs SEO: What Actually Changes (and What Doesn't)" drafted with the full ARTICLE_PROMPT process (2,849 body words + 6 FAQs, 5 image placeholders); angle: Google says no special optimization, what the GEO paper found, GEO = geo-targeting trap, local AI factors (R-035)
 - [x] Article #8 "Local SEO for Small Businesses" (pillar) drafted with the full ARTICLE_PROMPT process (about 4,550 words, 7 image placeholders), research in `docs/research/08-local-seo-guide.md` (R-026)
 - [x] Article #7 "AI Search Optimization for Small Businesses" (pillar) drafted with the full ARTICLE_PROMPT process (about 4,350 words, 6 image placeholders), research in `docs/research/07-ai-search-optimization.md` (R-025)
 - [x] Article #6 "HVAC SEO" drafted with the full ARTICLE_PROMPT process (about 6,000 words, 7 image placeholders), research in `docs/research/06-hvac-seo.md` (R-024)
@@ -79,7 +80,8 @@
 6o. [ ] **Anjam:** review `/seo-vs-ppc/` (planned Fri Jan 15): 6 images, client CPL comparison placeholder, calculator sheet link, CTA, 5 [VERIFY] notes
 6p. [ ] **Anjam:** review `/local-citations/` (planned Mon Jan 18): 6 images, cleanup case placeholder, tracker sheet link, CTA, 7 [VERIFY] notes
 6q. [ ] **Anjam:** review `/rank-in-google-maps-3-pack/` (planned Wed Jan 20): 5 images, rank-grid before/after placeholder, audit sheet link, CTA, 6 [VERIFY] notes
-6r. [ ] Article #16 "GEO vs AEO vs SEO" (planned Fri Jan 22): research + draft
+6r. [ ] **Anjam:** review `/geo-vs-aeo-vs-seo/` (planned Fri Jan 22): 5 images, three-places example placeholder, checklist sheet link, CTA, 5 [VERIFY] notes
+6s. [ ] Article #17 "AI Overviews SEO" (planned Mon Jan 25): research + draft
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)

@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-035 | 2026-12-04 | 14:35 | Article #16 draft: GEO vs AEO vs SEO | Content | Full ARTICLE_PROMPT process; Google position, GEO paper, geo-targeting trap |
 | R-034 | 2026-12-04 | 14:25 | Article #15 draft: How to Rank in Google Maps | Content | Full ARTICLE_PROMPT process; 2026 top-15 factors by control, spam reporting, grid tracking |
 | R-033 | 2026-12-04 | 14:15 | Article #14 draft: Local Citations | Content | Full ARTICLE_PROMPT process; country tables, Google third-party data angle, audit process |
 | R-032 | 2026-12-04 | 14:05 | Article #13 draft: SEO vs PPC | Content | Full ARTICLE_PROMPT process; real CPC/CPL data, four Google placements, decision guide |
@@ -44,6 +45,19 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-035 · 2026-12-04 14:35 PT · Article #16 draft: GEO vs AEO vs SEO
+
+- **Request:** draft #16 "GEO vs AEO vs SEO" following `ARTICLE_PROMPT.md`, which Anjam attached.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/16-geo-vs-aeo-vs-seo.md`:
+  - Keyword Magic: 741 keywords (15,470 volume, avg KD 33); questions for "generative engine optimization" (670) and "aeo" (2,858); bulk overview of 24 searches.
+  - Top 10, plus organic keywords for 2 competitor pages: Semrush 181, seo.com 157 (Ahrefs and WebFX had no data).
+  - Measured length: seo.com about 2,800, Ahrefs about 2,300, Semrush about 1,800, Neil Patel about 1,600.
+  - Facts checked: Google "AI features and your website" and 2026 generative AI optimization guide, GEO paper (arXiv 2311.09735, KDD 2024).
+- **Done:**
+  - `src/content/posts/geo-vs-aeo-vs-seo.mdx`: title updated to "GEO vs AEO vs SEO: What Actually Changes (and What Doesn't)"; 7 chapters + measurement, agency questions, "Is SEO dead?", mistakes, bottom line; Semrush table with source line; side-by-side table; geo-targeting vs generative table; 4-week plan. 2,849 body words + 6 FAQs (about 3,300 on the page); 5 Figures; Semrush tooltip; LeadMagnet; 5 further-reading callouts; links to robots/llms and schema tools. Still `draft: true`, publish date 2027-01-22.
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796394791-32fd).
+- **Pending / next:** Anjam reviews #16 (images, three-places example placeholder, checklist link, CTA, [VERIFY] notes). Next: #17 AI Overviews SEO.
 
 ## R-034 · 2026-12-04 14:25 PT · Article #15 draft: How to Rank in Google Maps
 
