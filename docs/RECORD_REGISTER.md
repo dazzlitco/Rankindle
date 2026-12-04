@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-013 | 2026-12-03 | 22:19 | Content plan: keywords, briefs, calendar | Planning | Semrush research in 4 countries; keyword map, 20 briefs, calendar, brand voice |
 | R-012 | 2026-12-03 | 21:45 | Backlinko-style homepage | Design / Build | Homepage rebuilt in backlinko.com's section order and layout |
 | R-011 | 2026-12-03 | 21:32 | Cloudflare Pages deployment | Deploy | Live at rankindle.pages.dev, checked; small accessibility fix |
 | R-010 | 2026-12-03 | 21:01 | Pre-launch noindex | Build | Whole site noindex until launch; one switch turns indexing on |
@@ -22,6 +23,23 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-013 · 2026-12-03 22:19 PT · Content plan: keywords, briefs, calendar
+
+- **Request:** fill the missing parts of the blog plan, starting with keyword research. Anjam signed in to Semrush in the app's built-in browser.
+- **Research:** Semrush Keyword Overview (bulk) for 54 candidate keywords in the US, UK, Canada and Australia databases (volume, keyword difficulty, intent, CPC). Read-only; nothing changed in the Semrush account. Saved to `docs/keyword-research/keywords-2026-12.csv`.
+- **Key findings:**
+  - "local seo" (US KD 94) and "ai seo" (US KD 72) are too hard for a new site. The pillars target "local seo for small business" (US KD 43, AU KD 6) and "ai search optimization" (US KD 23) instead.
+  - Industry playbooks are the easiest wins: "seo for plumbers" (US KD 19, AU KD 5), "contractor seo" (US KD 19), "seo for dentists" (US KD 20), "law firm seo" (US KD 29, US CPC $39).
+  - "best seo tools" is 9,900/month in the US at KD 31, so it's a secondary target on the tools roundup. "google review link" (5,400, KD 26) goes to the Review Link Generator tool page.
+- **Done:**
+  - `docs/keyword-research/KEYWORD_MAP.md`: primary and secondary keywords for each of the 20 articles, plus tool-page keywords.
+  - `docs/briefs/01…20-*.md`: one brief per article covering keyword data by country, audience, angle, outline, required proof, FAQs, internal links, related tool and an on-page checklist.
+  - `docs/EDITORIAL_CALENDAR.md` + `docs/editorial-calendar.csv`: Mon/Wed/Fri from Dec 14, 2026 to Feb 1, 2027, easiest and highest-value first.
+  - `docs/BRAND_VOICE.md`: one-page voice and style guide.
+  - Article frontmatter updated with keyword-led titles and SEO titles, plus `primaryKeyword` and `secondaryKeywords`, for example "Dental SEO: The Complete Playbook for Dentists" and "Law Firm SEO: The Complete Playbook for Lawyers". URLs unchanged.
+  - Generator: `tools/editorial/` (`articles.py` is the editorial source of truth; `build_editorial.py` rebuilds briefs, map and calendar).
+- **Pending / next:** Anjam to confirm the writing model; start article #1 "SEO for Plumbers" (planned Mon Dec 14). Optional: a Keyword Magic Tool pass per article for long-tail questions, and top-10 analysis when each article is written.
 
 ## R-012 · 2026-12-03 21:45 PT · Backlinko-style homepage
 

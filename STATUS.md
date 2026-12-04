@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-03 21:55 PT (session R-012) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-03 22:35 PT (session R-013) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -15,12 +15,13 @@
 | GitHub | **Connected** | https://github.com/dazzlitco/Rankindle, `main` branch |
 | Cloudflare Pages | **Deployed** | https://rankindle.pages.dev/ (auto-deploys on every push to `main`); rankindle.com not connected yet |
 | Articles | 1 full demo + 19 outlines, **all drafts** | Production shows no articles until one is set `draft: false` |
+| Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
 | Search indexing | **Blocked until launch (noindex)** | Every page: `noindex, nofollow` meta + `X-Robots-Tag` header; no sitemap in robots.txt. Launch = set `PUBLIC_SITE_LIVE=true` and redeploy |
 | Quality | Passing | Lighthouse mobile 100/100/100/100 (production), 0 serious axe issues, 0 broken links |
 | Name / domain | Rankindle; **domain purchase not confirmed** | |
-| Writing model | Open | Hybrid (option C) recommended |
+| Writing model | **Open** | Hybrid (option C) recommended; calendar assumes 3 posts/week |
 
 ## Done
 
@@ -31,6 +32,7 @@
 - [x] Final logo package (R-005, R-006)
 - [x] Record Register and STATUS set up (R-007)
 - [x] Developer AI handoff kit (R-008)
+- [x] Content plan: Semrush keyword research (54 keywords × 4 countries), keyword map, 20 briefs, editorial calendar, brand voice (R-013)
 - [x] Homepage rebuilt in Backlinko's section order: hero + signup + testimonial, featured guide, 4-guide row, Editor's Picks, Free SEO Tools band, Latest How-To Guides, Resource Hubs; header search icon (R-012)
 - [x] Deployed to Cloudflare Pages: https://rankindle.pages.dev/ (R-011)
 - [x] Pre-launch noindex switch on the whole site (R-010)
@@ -43,8 +45,8 @@
 2b. [ ] **Anjam:** confirm/buy rankindle.com and add it under Custom domains (+ www → apex redirect)
 3. [ ] **Anjam:** create accounts/keys: Beehiiv, Google Places API, PageSpeed Insights API, Cloudflare Turnstile; add them as env vars
 4. [ ] **Anjam:** send real assets: photo, bio and credentials, 3 real results (screenshots + numbers), social profile URLs, affiliate links
-5. [ ] Keyword pass for the 20 launch articles (needs Semrush in the built-in browser)
-6. [ ] Write and publish the first articles (writing model decision needed)
+5. [x] Keyword research, keyword map, 20 briefs, editorial calendar, brand voice guide (R-013)
+6. [ ] **Anjam:** confirm the writing model, then start article #1 (SEO for Plumbers, planned Mon Dec 14)
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)

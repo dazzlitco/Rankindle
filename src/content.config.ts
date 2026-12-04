@@ -26,6 +26,8 @@ const posts = defineCollection({
     affiliate: z.boolean().default(false),
     leadMagnet: z.object({ title: z.string(), text: z.string(), href: z.string() }).optional(),
     relatedTool: z.string().optional(),
+    primaryKeyword: z.string().optional(),
+    secondaryKeywords: z.array(z.string()).default([]),
     featured: z.boolean().default(false),
     draft: z.boolean().default(true),
   }),
