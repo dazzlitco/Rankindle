@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-038 | 2026-12-04 | 07:50 | Article #19 draft: Best SEO Tools for Small Businesses | Content | Full ARTICLE_PROMPT process; stacks by budget; all prices flagged [VERIFY] |
 | R-037 | 2026-12-04 | 07:16 | Article #18 draft: SEO Pricing | Content | Full ARTICLE_PROMPT process; survey-based price ranges; #17 figure count corrected to 5 |
 | R-036 | 2026-12-04 | 14:50 | Article #17 draft: AI Overviews SEO | Content | Full ARTICLE_PROMPT process; late-2026 Search Console AI data and opt-out control |
 | R-035 | 2026-12-04 | 14:35 | Article #16 draft: GEO vs AEO vs SEO | Content | Full ARTICLE_PROMPT process; Google position, GEO paper, geo-targeting trap |
@@ -47,6 +48,19 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-038 · 2026-12-04 07:50 PT · Article #19 draft: Best SEO Tools for Small Businesses
+
+- **Request:** draft #19 "Best SEO Tools for Small Businesses" following `ARTICLE_PROMPT.md`, which Anjam attached.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/19-best-seo-tools-for-small-business.md`:
+  - Keyword Magic: "seo tools" 34,571 keywords (2.57M volume, avg KD 48%); "seo tools small business" 511 keywords (6,050 volume, avg KD 28%); 1,338 "seo tools" questions; bulk overview of 25 searches.
+  - Top 10, plus organic keywords for 2 competitor pages: Backlinko best-free-seo-tools 1.5K, G2 best-free-seo-tools 355 (HubSpot only 9; Semrush blog and backlinko.com/seo-tools had no data).
+  - Measured length: HubSpot and G2 about 7,000 (rough, padded with product sections and FAQs), Backlinko about 4,000–5,000, Semrush blog about 1,400.
+  - Prices: BrightLocal pricing page (fetched); Semrush, Ahrefs, SE Ranking, Whitespark, Moz and Screaming Frog from vendor pages in search results and secondary summaries. All flagged [VERIFY].
+- **Done:**
+  - `src/content/posts/best-seo-tools-for-small-business.mdx`: 9 chapters + choosing/testing, mistakes, bottom line; tool category table; Semrush table with source line; 8 free tools; free keyword research; when free stops being enough; local SEO tools (BrightLocal, Whitespark, Semrush Local); all-in-one suites (Semrush, Ahrefs, SE Ranking, Moz) with comparison table; audit tools; AI assistants and AI visibility trackers; freelancer/agency stack; free plans and trials table; stacks by budget. 4,398 body words + 6 FAQs; 6 Figures; Semrush tooltip; LeadMagnet (tool stack sheet); 6 further-reading callouts; links to all 5 free tools; affiliate disclosure note. Still `draft: true`, publish date 2027-01-29.
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796398104-ea8d).
+- **Pending / next:** Anjam reviews #19 (images, own stack + screenshots, sheet link, CTA, [VERIFY] prices). Next: #20 Semrush vs SE Ranking.
 
 ## R-037 · 2026-12-04 07:16 PT · Article #18 draft: SEO Pricing
 
