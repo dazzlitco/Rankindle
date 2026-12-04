@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-040 | 2026-12-04 | 08:30 | Month 2 content plan (#21–#40) | Content | 20 topics from Semrush bulk data; Mon/Wed/Fri kept; month 1 statuses updated |
 | R-039 | 2026-12-04 | 07:40 | Article #20 draft: Semrush vs SE Ranking for Local SEO; #19 SE Ranking prices fixed | Content | Local-first comparison with cost scenarios; SE Ranking moved to Core/Growth plans in 2026 |
 | R-038 | 2026-12-04 | 07:30 | Article #19 draft: Best SEO Tools for Small Businesses | Content | Full ARTICLE_PROMPT process; stacks by budget; all prices flagged [VERIFY] |
 | R-037 | 2026-12-04 | 07:16 | Article #18 draft: SEO Pricing | Content | Full ARTICLE_PROMPT process; survey-based price ranges; #17 figure count corrected to 5 |
@@ -49,6 +50,16 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-040 · 2026-12-04 08:30 PT · Month 2 content plan (#21–#40)
+
+- **Request:** Anjam will review the 20 drafts, add images and placeholder items, and approve them one by one to publish. Next, plan articles for the month after. Answers: keep the Mon/Wed/Fri schedule; 20 articles for month 2; mix of how-to fundamentals, AI search, tools and reviews, and industry guides.
+- **Research:** Semrush Keyword Overview (bulk, US, Dec 2026) for 100 candidate keywords across industries, fundamentals, AI search and tools.
+- **Done:**
+  - `docs/EDITORIAL_CALENDAR.md`: month 1 statuses set to "Drafted, in review"; new Month 2 section with 20 proposed articles (#21–#40, Wed Feb 3 to Fri Mar 19, 2027), primary and secondary keywords with volume/KD, type and category; reserve topics; keywords skipped as too hard.
+  - `docs/editorial-calendar.csv`: month 1 statuses updated.
+  - Plan fills the categories that have no articles yet: Keywords & Content, Technical SEO, Link Building.
+- **Pending / next:** Anjam approves or swaps month 2 topics; then add them to `tools/editorial/articles.py` and draft each with ARTICLE_PROMPT.md. Anjam's review of #1–#20 continues; publish each on approval.
 
 ## R-039 · 2026-12-04 07:40 PT · Article #20 draft: Semrush vs SE Ranking for Local SEO
 
