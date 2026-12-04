@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 01:25 PT (session R-017) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 01:35 PT (session R-018) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -14,7 +14,7 @@
 | Live preview | **Published** | [Rankindle Website Preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) (drafts visible, forms/APIs offline) |
 | GitHub | **Connected** | https://github.com/dazzlitco/Rankindle, `main` branch |
 | Cloudflare Pages | **Deployed** | https://rankindle.pages.dev/ (auto-deploys on every push to `main`); rankindle.com not connected yet |
-| Articles | **#1 Plumbers, #2 ChatGPT, #3 Contractors and #4 Dental drafted, awaiting Anjam's review** + 16 outlines, **all drafts** | Production shows no articles until one is set `draft: false` |
+| Articles | **#1 Plumbers, #2 ChatGPT, #3 Contractors, #4 Dental and #5 Law Firm drafted, awaiting Anjam's review** + 15 outlines, **all drafts**. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) | Production shows no articles until one is set `draft: false` |
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
@@ -32,6 +32,7 @@
 - [x] Final logo package (R-005, R-006)
 - [x] Record Register and STATUS set up (R-007)
 - [x] Developer AI handoff kit (R-008)
+- [x] Article #5 "Law Firm SEO" drafted (about 4,250 words, 5 image placeholders, advertising-rules chapter), research in `docs/research/05-law-firm-seo.md`; writing process documented (R-018)
 - [x] Article #4 "Dental SEO" drafted (about 3,500 words, 5 image placeholders, healthcare review rules), research in `docs/research/04-dental-seo.md` (R-017)
 - [x] Article #3 "Contractor SEO" drafted (about 3,800 words, 5 image placeholders), research in `docs/research/03-contractor-seo.md` (R-016)
 - [x] Article #2 "How to Get Your Business Recommended by ChatGPT" drafted (about 3,000 words, 5 image placeholders), research in `docs/research/02-get-recommended-by-chatgpt.md` (R-015)
@@ -55,7 +56,9 @@
 6c. [ ] **Anjam:** review `/get-recommended-by-chatgpt/` (planned Wed Dec 16): 5 images, 2 [PLACEHOLDER] results, CTA, 3 [VERIFY] notes (Insites/SOCi stats, ChatGPT data partners)
 6d. [ ] **Anjam:** review `/seo-for-contractors/` (planned Fri Dec 18): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 1 [VERIFY] (directory table)
 6e. [ ] **Anjam:** review `/seo-for-dentists/` (planned Mon Dec 21): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 3 [VERIFY] (practitioner profiles, UK/Canada testimonial rules, directory table)
-6f. [ ] Article #5 "Law Firm SEO" (planned Wed Dec 23): research + draft
+6f. [ ] **Anjam:** review `/seo-for-lawyers/` (planned Wed Dec 23): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 4 [VERIFY] notes; ideally an attorney checks Chapter 6
+6g. [ ] Optional: backfill competitor word counts and a 2nd competitor page for #2–#4 (see R-018)
+6h. [ ] Article #6 "HVAC SEO" (planned Fri Dec 25): research + draft
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)

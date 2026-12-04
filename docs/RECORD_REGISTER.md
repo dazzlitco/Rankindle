@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-018 | 2026-12-04 | 01:35 | Article #5 draft: Law Firm SEO + writing process doc | Content | Full research incl. competitor word counts; 4,250-word draft; WRITING_PROCESS.md |
 | R-017 | 2026-12-04 | 01:25 | Article #4 draft: Dental SEO | Content | Semrush + top-10 research; 3,500-word draft with 5 image briefs and healthcare review rules; preview republished |
 | R-016 | 2026-12-04 | 01:15 | Article #3 draft: Contractor SEO | Content | Semrush + top-10 research; 3,800-word draft with 5 image briefs; preview republished |
 | R-015 | 2026-12-04 | 00:25 | Article #2 draft: Recommended by ChatGPT | Content | Semrush + top-10 research; 3,000-word draft with 5 image briefs; preview republished |
@@ -27,6 +28,27 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-018 · 2026-12-04 01:35 PT · Article #5 draft: Law Firm SEO + writing process doc
+
+- **Request:** draft article #5, "Law Firm SEO", following the agreed writing model. Anjam also asked for confirmation that #2–#4 followed it.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/05-law-firm-seo.md`:
+  - "law firm seo" 9,900/KD 29; "seo for lawyers" 9,900/KD 38. Keyword Magic: 3.1K variations and 143 questions.
+  - 17 client searches, e.g. "car accident lawyer near me" 49,500 searches at a $157.81 CPC.
+  - The top 10 for 2 phrasings. Organic keywords for the Ahrefs and Backlinko pages.
+  - **Competitor word counts measured:** Backlinko about 3,000; Ahrefs about 6,500 (including about 2,000 words of expert quotes).
+  - Rule sources: ABA/California Rule 7.1–7.2 and the SRA Transparency Rules.
+- **Done:**
+  - `seo-for-lawyers.mdx` written in full: 9 chapters plus "measure results" and "common mistakes", about 4,250 words.
+  - Angle: practice-area hubs, plus a legal advertising-rules chapter (US, England and Wales, Canada and Australia) that the competing guides skip.
+  - 6 takeaways and 6 FAQs, including "is $5,000 a month too much". 5 image briefs. `draft: true`; publish date Dec 23.
+  - Added `docs/WRITING_PROCESS.md`, the 10-step checklist every article follows.
+  - Build and QA clean. Preview republished.
+- **Audit of #2–#4 against the writing model:**
+  - Done for all three: questions, top 10 (web search), competitor organic keywords, image placeholders, drafts only.
+  - Gaps: only 1–2 competitor pages checked; competitor length estimated from read times, not measured.
+  - #4 Dental (3,350 words) may be shorter than some 20-minute competitor guides. Backfill offered.
+- **Left for Anjam:** images, placeholders, CTA, 4 `[VERIFY]` notes, approval.
 
 ## R-017 · 2026-12-04 01:25 PT · Article #4 draft: Dental SEO
 
