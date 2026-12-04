@@ -80,6 +80,7 @@ STEP 9 – ACCURACY AND COMPLIANCE
 - Any fact taken from a secondary source, or any rule that varies by country, gets <Callout variant="note">[VERIFY before publishing: …]</Callout> naming the original source to link.
 - Legal, health and financial topics: add "This isn't legal advice" style notes, and recommend a professional review before publishing.
 - Quote competitors sparingly (under 15 words); paraphrase everything else.
+- Check that every platform feature you recommend still exists (e.g. Google Business Profile chat and call history ended July 31, 2024; GBP Q&A was replaced by the AI "Ask" feature in Maps in 2025). Prefer official sources such as Google's help center and its GBP Best Practices Playbook.
 
 STEP 10 – STYLE (docs/BRAND_VOICE.md)
 Backlinko-style: short sentences and paragraphs, second person, bold key numbers, plain English, no jargon without a definition, no filler, no hype. Use the MDX components: ChapterHeader, Callout (protip / note / example / further / tooltip), Figure, LeadMagnet, plus markdown tables, lists and blockquotes for templates.

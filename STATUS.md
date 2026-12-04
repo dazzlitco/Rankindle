@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 03:55 PT (session R-026) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 04:30 PT (session R-027) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -14,7 +14,7 @@
 | Live preview | **Published** | [Rankindle Website Preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) (drafts visible, forms/APIs offline) |
 | GitHub | **Connected** | https://github.com/dazzlitco/Rankindle, `main` branch |
 | Cloudflare Pages | **Deployed** | https://rankindle.pages.dev/ (auto-deploys on every push to `main`); rankindle.com not connected yet |
-| Articles | **#1–#8 drafted (Plumbers, ChatGPT, Contractors, Dental, Law Firm, HVAC, AI Search Optimization, Local SEO Guide), awaiting Anjam's review** + 12 outlines, **all drafts**. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) · Prompt: [docs/ARTICLE_PROMPT.md](docs/ARTICLE_PROMPT.md) | Production shows no articles until one is set `draft: false` |
+| Articles | **#1–#9 drafted (Plumbers, ChatGPT, Contractors, Dental, Law Firm, HVAC, AI Search Optimization, Local SEO Guide, GBP Optimization), awaiting Anjam's review** + 11 outlines, **all drafts**. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) · Prompt: [docs/ARTICLE_PROMPT.md](docs/ARTICLE_PROMPT.md) | Production shows no articles until one is set `draft: false` |
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
@@ -32,6 +32,7 @@
 - [x] Final logo package (R-005, R-006)
 - [x] Record Register and STATUS set up (R-007)
 - [x] Developer AI handoff kit (R-008)
+- [x] Article #9 "Google Business Profile Optimization: 27-Point Checklist" drafted with the full ARTICLE_PROMPT process (about 3,525 words, 7 image placeholders), built on Google's 2026 GBP playbook; outdated Q&A/messaging advice removed from #1, #3, #4, #6, #8; feature-currency rule added to ARTICLE_PROMPT (R-027)
 - [x] Article #8 "Local SEO for Small Businesses" (pillar) drafted with the full ARTICLE_PROMPT process (about 4,550 words, 7 image placeholders), research in `docs/research/08-local-seo-guide.md` (R-026)
 - [x] Article #7 "AI Search Optimization for Small Businesses" (pillar) drafted with the full ARTICLE_PROMPT process (about 4,350 words, 6 image placeholders), research in `docs/research/07-ai-search-optimization.md` (R-025)
 - [x] Article #6 "HVAC SEO" drafted with the full ARTICLE_PROMPT process (about 6,000 words, 7 image placeholders), research in `docs/research/06-hvac-seo.md` (R-024)
@@ -65,7 +66,8 @@
 6h. [ ] **Anjam:** review `/seo-for-hvac-companies/` (planned Mon Dec 28): 7 images, 2 [PLACEHOLDER] results, calendar link, CTA, 4 [VERIFY] notes
 6i. [ ] **Anjam:** review `/ai-seo-for-small-businesses/` (planned Wed Dec 30): 6 images, mini-study placeholder, checklist link, CTA, 4 [VERIFY] notes
 6j. [ ] **Anjam:** review `/local-seo-guide/` (planned Mon Jan 4): 7 images, client-story placeholder, checklist link, CTA, 3 [VERIFY] notes
-6k. [ ] Article #9 "Google Business Profile Optimization: 27-Point Checklist" (planned Wed Jan 6): research + draft
+6k. [ ] **Anjam:** review `/google-business-profile-optimization/` (planned Wed Jan 6): 7 images, before/after placeholder, Google Sheet link, CTA, 3 [VERIFY] notes
+6l. [ ] Article #10 "How to Get More Google Reviews" (planned Fri Jan 8): research + draft
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)

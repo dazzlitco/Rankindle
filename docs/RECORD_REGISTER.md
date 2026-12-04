@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-027 | 2026-12-04 | 04:30 | Article #9 draft: GBP Optimization 27-point checklist + feature fixes | Content | Full ARTICLE_PROMPT process; Google's 2026 playbook; Q&A/messaging fixed in 5 drafts |
 | R-026 | 2026-12-04 | 03:55 | Article #8 draft: Local SEO for Small Businesses (pillar) | Content | Full ARTICLE_PROMPT process; 2026 ranking factors angle; 4,550-word draft |
 | R-025 | 2026-12-04 | 03:20 | Article #7 draft: AI Search Optimization (pillar) | Content | Full ARTICLE_PROMPT process; anchored on Google's Dec 2 2026 AI guidance; 4,350-word draft |
 | R-024 | 2026-12-04 | 02:45 | Article #6 draft: HVAC SEO | Content | Full ARTICLE_PROMPT process; 3 competitors measured (Jobber 6,000–6,500); 6,000-word draft |
@@ -36,6 +37,35 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-027 · 2026-12-04 04:30 PT · Article #9 draft: GBP Optimization + feature fixes
+
+- **Request:** draft #9 following `ARTICLE_PROMPT.md`, which Anjam attached.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/09-google-business-profile-optimization.md`:
+  - Keyword Magic: 1.4K keywords; primary 4,400/KD 55; checklist keyword KD 7.
+  - 2.9K GBP questions and 25 audience searches.
+  - Top 10, plus organic keywords for 3 competitor pages: Shopify 154, Semrush 141, WordStream 201.
+  - Measured length: WordStream about 3,000, Semrush about 2,000, Shopify about 1,850.
+  - Read Google's official GBP Best Practices Playbook 2026 and help pages.
+- **Found:**
+  - Google Business Profile chat and call history ended July 31, 2024.
+  - Q&A has been replaced by the AI "Ask" feature in Maps.
+  - Earlier drafts still recommended Q&A and messages.
+- **Done:**
+  - `google-business-profile-optimization.mdx` written in full, about 3,525 words:
+    - why it matters (Google's own data);
+    - a "what's changed" table;
+    - a new-profile setup guide;
+    - the 27-point checklist in 6 parts;
+    - post templates;
+    - tips by business type;
+    - service-area and multi-location advice;
+    - ranking tips, mistakes, a monthly routine.
+  - 6 takeaways, 6 FAQs, 7 image briefs. `draft: true`; publish date Jan 6.
+  - Fixed the outdated Q&A and messaging advice in #1 Plumbers, #3 Contractors, #4 Dental, #6 HVAC and #8 Local SEO Guide (now chat links and AI answers).
+  - Added a feature-currency rule to `docs/ARTICLE_PROMPT.md`, Step 9.
+  - Build and QA clean. Preview republished.
+- **Left for Anjam:** images, the before/after placeholder, the Google Sheet link, CTA, 3 `[VERIFY]` notes, approval. Re-download `ARTICLE_PROMPT.md` from the repo to get the new rule.
 
 ## R-026 · 2026-12-04 03:55 PT · Article #8 draft: Local SEO for Small Businesses (pillar)
 
