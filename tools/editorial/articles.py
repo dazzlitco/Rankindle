@@ -4,7 +4,7 @@ Keyword numbers: Semrush Keyword Overview (bulk), US/UK/CA/AU databases, pulled 
 
 # publish: planned date (Mon/Wed/Fri cadence, lighter over the holidays)
 ARTICLES = [
-  dict(n=10, slug="seo-for-plumbers", publish="2026-12-14", primary="seo for plumbers", secondary=["plumber seo"],
+  dict(n=10, slug="seo-for-plumbers", publish="2026-12-14", primary="seo for plumbers", secondary=["local seo for plumbers","plumber seo","plumbing seo","seo for plumbing companies","best seo for plumbers","plumbing seo cost"],
        title="SEO for Plumbers: The Complete Playbook", type="playbook", words="3,000–3,500",
        intent="Plumbing business owners (and marketers who serve them) looking for a step-by-step plan to get more calls from Google and Maps.",
        angle="Built around emergency searches: the 24/7, 'near me', burst-pipe moments that drive the highest-value calls, and the service-area setup most plumbers get wrong.",
@@ -12,8 +12,8 @@ ARTICLES = [
        proof="Before/after map-pack screenshots or call-tracking numbers from a plumbing client or one of Anjam's lead-gen sites.",
        faqs=["How long does SEO take for a plumbing company?","Should plumbers use a service area or a storefront address?","How much does SEO for plumbers cost?","Do plumbers need a separate page for every city?"],
        links=["/local-seo-guide/","/google-business-profile-optimization/","/how-to-get-more-google-reviews/"], tool="review-link-generator"),
-  dict(n=7, slug="get-recommended-by-chatgpt", publish="2026-12-16", primary="how to rank in chatgpt", secondary=["chatgpt seo","how to get recommended by chatgpt"],
-       title="How to Get Your Business Recommended by ChatGPT", type="how-to", words="2,500–3,000",
+  dict(n=7, slug="get-recommended-by-chatgpt", publish="2026-12-16", primary="how to rank in chatgpt", secondary=["how to get recommended by chatgpt","how to get chatgpt to recommend your business","chatgpt seo","how to show up in chatgpt","get mentioned in chatgpt"],
+       title="How to Get Your Business Recommended by ChatGPT", type="how-to", words="3,000–3,500",
        intent="Small business owners who've heard customers use ChatGPT to find businesses and want to show up in those answers.",
        angle="A practical test-and-fix loop for local businesses, not big brands: ask the questions customers ask, record who gets named, fix the sources AI reads.",
        outline=["How ChatGPT picks businesses","Check where you stand today","Fix your Google Business Profile","Get mentioned on trusted sites","Make your website easy for AI to read","Track your AI visibility"],

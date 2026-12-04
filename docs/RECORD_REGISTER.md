@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-015 | 2026-12-04 | 00:25 | Article #2 draft: Recommended by ChatGPT | Content | Semrush + top-10 research; 3,000-word draft with 5 image briefs; preview republished |
 | R-014 | 2026-12-03 | 22:55 | Article #1 draft: SEO for Plumbers | Content | Semrush + top-10 research; 4,200-word draft with 8 image briefs; preview republished |
 | R-013 | 2026-12-03 | 22:19 | Content plan: keywords, briefs, calendar | Planning | Semrush research in 4 countries; keyword map, 20 briefs, calendar, brand voice |
 | R-012 | 2026-12-03 | 21:45 | Backlinko-style homepage | Design / Build | Homepage rebuilt in backlinko.com's section order and layout |
@@ -24,6 +25,26 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-015 · 2026-12-04 00:25 PT · Article #2 draft: Recommended by ChatGPT
+
+- **Request:** draft the next article (#2 in the calendar, "How to Get Your Business Recommended by ChatGPT").
+- **Research** (Semrush read-only + web search). Saved in `docs/research/02-get-recommended-by-chatgpt.md`:
+  - Keywords: "how to rank in chatgpt" (US 590, KD 36), "chatgpt seo" (1,600, KD 49), "oai-searchbot" (590).
+  - Question cluster: 342 "…recommended by chatgpt" questions (2,360 total volume, average KD 15), including "why does chatgpt recommend my competitor instead of us".
+  - Top 10 for both phrasings, plus the keywords the Ahrefs page ranks for (31).
+  - Facts checked against OpenAI's crawler docs and Cloudflare's AI crawler defaults.
+- **Done:**
+  - Rewrote `get-recommended-by-chatgpt.mdx` in full. About 3,000 words in 5 chapters:
+    - how ChatGPT picks businesses;
+    - a baseline test;
+    - 7 steps (crawler access, listings, reviews, cited sources, clear pages, helpful answers, consistency);
+    - why a competitor gets named instead;
+    - tracking.
+  - Also a mistakes list and a summary. 6 takeaways and 6 FAQs; 5 image briefs; `draft: true`; publish date Dec 16.
+  - `articles.py` updated with the new secondary keywords for #1 and #2.
+  - Build and QA clean. Preview republished.
+- **Left for Anjam:** images, 2 real-result placeholders, the closing CTA, 3 `[VERIFY]` notes, approval.
 
 ## R-014 · 2026-12-03 22:55 PT · Article #1 draft: SEO for Plumbers
 

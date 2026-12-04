@@ -1,85 +1,360 @@
 ---
 title: "How to Get Your Business Recommended by ChatGPT"
 seoTitle: "How to Get Your Business Recommended by ChatGPT"
-description: "A step-by-step guide for small businesses: how ChatGPT picks local businesses to recommend, and the checks we run on client sites."
+description: "How ChatGPT picks which businesses to recommend, and the 7 steps we use to get small businesses named: access, listings, reviews, mentions and tracking."
 promise: "A step-by-step guide for small businesses, with the exact checks we run on client sites."
 category: ai-search
 type: how-to
 stage: start
 author: anjam-javed
-published: 2026-12-03
+published: 2026-12-16
+heroAlt: "ChatGPT answer recommending three local businesses, with the sources it cited"
 takeaways:
-  - "AI assistants draw on your Google Business Profile, reviews and mentions on other sites."
-  - "Consistent business details across the web make you easier to recommend."
-  - "Clear service pages with location info help AI understand what you do and where."
-  - "Check your AI visibility monthly, the same way you track rankings."
+  - "You can't pay ChatGPT to recommend you. It names businesses it finds in search results, business listings, reviews and articles about your category."
+  - "Step zero is access: if your site blocks OpenAI's search crawler (OAI-SearchBot), it can't be shown in ChatGPT search answers."
+  - "Businesses with lots of recent Google reviews and a spot in the map pack get recommended far more often."
+  - "Look at the sources ChatGPT cites for your category, then get your business onto those pages."
+  - "Write plain, specific pages: who you are, what you do, where, for whom and at what price."
+  - "Answers change from run to run. Track the same 10 questions every month instead of checking once."
 faqs:
   - q: "Can I pay to be recommended by ChatGPT?"
-    a: "No. Recommendations come from what the AI finds about you across the web, so the work is the same as good local SEO."
-  - q: "How long does it take to show up?"
-    a: "It depends on how much trusted information about you already exists. Track it monthly from a baseline."
-  - q: "Does this work for service-area businesses?"
-    a: "Yes. Clear service-area pages and a complete Business Profile matter even more when you have no storefront."
-  - q: "Do I need a new website?"
-    a: "Usually not. Most gains come from clearer service pages, schema markup and consistent business details."
+    a: "No. There is no paid placement in ChatGPT's normal answers. Recommendations come from what ChatGPT finds about your business across the web, so the work is the same as good local SEO plus getting mentioned on the right sites."
+  - q: "How does ChatGPT decide which businesses to recommend?"
+    a: "When a question needs current or local information, ChatGPT searches the web, reads a handful of sources such as listings, review sites and 'best of' articles, and names the businesses that show up most often and look most trusted for that request."
+  - q: "Why does ChatGPT recommend my competitor instead of me?"
+    a: "Usually because your competitor appears in more of the sources ChatGPT reads: more reviews, a stronger Google Business Profile, mentions in local articles or directories, or clearer pages about the exact service. Check which sources ChatGPT cites for your competitor and close those gaps first."
+  - q: "How long does it take to get recommended by ChatGPT?"
+    a: "Fixes to access and listings can show within weeks, because ChatGPT search reads the live web. Earning reviews and mentions takes months. Track a fixed set of questions monthly from a baseline so you can see progress."
+  - q: "Does this work for service-area businesses without a storefront?"
+    a: "Yes. Clear service-area pages, a complete Business Profile with service areas, and reviews that mention the towns you serve matter even more when you have no public address."
+  - q: "Do I need a new website to show up in ChatGPT?"
+    a: "Usually not. Most gains come from letting AI crawlers in, clearer service pages, schema markup and consistent business details across the web."
 affiliate: true
 leadMagnet:
-  title: "Free: AI Visibility Checklist"
-  text: "The checks from this guide in one Google Sheet. [PLACEHOLDER: link to the real checklist]"
+  title: "Free: AI Visibility Tracker"
+  text: "A Google Sheet with 10 starter prompts, columns for ChatGPT, Gemini and Perplexity, and a monthly score. [PLACEHOLDER: link to the real sheet]"
   href: "/templates/"
-relatedTool: schema-generator
+relatedTool: robots-llms-generator
 featured: true
 draft: true
 primaryKeyword: "how to rank in chatgpt"
-secondaryKeywords: ["chatgpt seo", "how to get recommended by chatgpt"]
+secondaryKeywords: ["how to get recommended by chatgpt", "how to get chatgpt to recommend your business", "chatgpt seo", "how to show up in chatgpt", "get mentioned in chatgpt"]
 ---
 
-More customers now ask an AI assistant which local business to call. If you're not in that answer, you're not in the running. This guide shows the steps we use to get small businesses mentioned.
+Ask ChatGPT "who's the best emergency plumber in Denver?" and it doesn't give you ten blue links. It names two or three businesses and explains why.
+
+If you're on that short list, you get the call. If you're not, the customer never hears of you.
+
+More people now ask AI assistants for recommendations, so I get one question from small business owners more than any other: **"How do I get ChatGPT to recommend my business?"**
+
+In this guide I'll show you how ChatGPT picks businesses, how to check where you stand today, and the 7 steps we use to get small businesses named in AI answers.
+
+No hacks. No "secret prompts". Just the work that actually moves the needle.
+
+<Figure
+  placeholder="Screenshot: ChatGPT answering 'best [service] in [city]' with 3 named businesses and the source links/citations panel open"
+  file="chatgpt-local-recommendation-example.webp"
+  alt="ChatGPT recommending three local businesses for a service in a city, with cited sources shown"
+  keywords="chatgpt business recommendation, chatgpt local recommendations, ai recommended businesses"
+  caption="A typical ChatGPT recommendation: a few named businesses, with the sources it read."
+/>
 
 <ChapterHeader n={1} title="How ChatGPT picks businesses" />
 
-### Where AI gets its answers
+ChatGPT doesn't "rank" businesses the way Google does. There's no position one to win. Instead, a business is either **mentioned** in the answer or it isn't. Sometimes your website is also **cited** as a source.
 
-When someone asks for a local recommendation, the assistant pulls from search results, map listings, review sites and articles that mention businesses by name. The more of these sources agree about you, the more likely you are to be named.
+So the real question isn't "how do I rank in ChatGPT?" It's "how do I become one of the businesses ChatGPT finds and trusts enough to name?"
 
-<Callout variant="protip">Ask ChatGPT, Gemini and Perplexity the questions your customers ask, word for word. Save the answers as your baseline.</Callout>
+### Where the answers come from
 
-<Figure placeholder="[Annotated screenshot: an AI answer naming local businesses]" caption="[PLACEHOLDER caption: what this screenshot shows]" />
+ChatGPT has two ways of knowing about your business:
 
-<Callout variant="example">[PLACEHOLDER: a real result from a Dazzlit client or one of our own sites, with a screenshot]</Callout>
+1. **What it learned in training.** A snapshot of the web from the past. Big brands are well covered. Most small businesses barely appear, and details like opening hours or prices are often out of date.
+2. **What it finds when it searches.** For questions that need current or local information, such as "best dentist near me" or "plumber open now in Austin", ChatGPT searches the web, reads a handful of pages, and writes its answer from them.
+
+For local businesses, the second one is what matters. ChatGPT reads search results, business listings, review sites, "best of" articles and forum threads, then names the businesses that show up most often and look most trusted for that request.
+
+<Callout variant="note">[VERIFY before publishing: ChatGPT search's data partners. Industry reporting (e.g. BrightLocal, Axios) says ChatGPT search leans on Bing results and licensed listing data such as Yelp. Confirm current partners in OpenAI's help center.]</Callout>
+
+### What recommended businesses have in common
+
+Nobody outside OpenAI knows the exact formula. But studies of which businesses get recommended keep finding the same patterns:
+
+- **Lots of reviews.** One study of 10,000 local businesses found that the ones ChatGPT and Perplexity recommended averaged **133 Google reviews**, against **11** for the ones they ignored. The same study found businesses in Google's map pack were recommended **3.5 times more often**.
+- **Good ratings.** Another study of 350,000 locations found ChatGPT recommended only about 1.2% of them, and those averaged **4.3 stars**.
+- **Mentions on "best of" lists and in discussions.** Brands that appear in many category lists and forum threads get named far more often than brands that only talk about themselves on their own site.
+
+<Callout variant="note">[VERIFY before publishing: first stat is the Insites study (May 2026, 10,000 businesses); second is the SOCi 2026 index. Link the original reports, not secondary write-ups.]</Callout>
+
+These are correlations, not proof of cause. But the message is clear: **ChatGPT recommends businesses that the rest of the web already vouches for.**
+
+### Can you pay to be recommended?
+
+No. OpenAI has said ads don't influence ChatGPT's answers, and there's no "submit your business" form. Anyone selling a guaranteed ChatGPT recommendation is selling something they can't deliver.
+
+The good news: the work that gets you recommended is mostly the same work that gets you into Google's map pack. You're not starting from scratch.
+
+<Callout variant="further"><a href="/geo-vs-aeo-vs-seo/">GEO vs AEO vs SEO: What's the Difference?</a></Callout>
 
 <ChapterHeader n={2} title="Check where you stand today" />
 
-### Run the same questions every month
+Before you change anything, get a baseline. Otherwise you'll never know if your work paid off.
 
-Write down five to ten questions a customer would really ask, such as "best emergency plumber in [your city]" or "who fixes water heaters near me". Ask each assistant, note whether you're named, and note who is named instead. That list of competitors is your to-do list.
+### Write down the questions your customers ask
 
-<ChapterHeader n={3} title="Fix your Google Business Profile" />
+Think about how a real customer would ask an AI assistant for help. Write 10 questions, mixing these types:
 
-### Complete every field that applies
+- **Best-of questions**: "best family dentist in Leeds", "top-rated roofer in Tampa".
+- **Urgent questions**: "emergency plumber open now in Denver".
+- **Specific needs**: "dentist in Leeds that does Invisalign and takes evening appointments".
+- **Comparisons**: "[your business] vs [competitor]".
+- **Brand questions**: "what do people say about [your business]?", "is [your business] any good?"
 
-Your Business Profile is one of the most consistent sources AI tools can read. Choose the most specific primary category, list your services, write a plain description of what you do and where, and keep your hours accurate.
+Use your customers' words, not your marketing words. Nobody asks for "comprehensive residential plumbing solutions".
 
-<Callout variant="further"><a href="/google-business-profile-optimization/">Google Business Profile Optimization: 27-Point Checklist</a></Callout>
+### Ask ChatGPT, Gemini and Perplexity
 
-<ChapterHeader n={4} title="Get mentioned on trusted sites" />
+Run each question in ChatGPT, Gemini and Perplexity. For each answer, note:
 
-### Reviews, directories and local press
+1. Were you named? (Yes or no.)
+2. Who was named instead?
+3. Which sources were cited? (Click the source links.)
+4. Was anything about you wrong? (Old address, wrong hours, services you don't offer.)
 
-Assistants trust what other sites say about you. Ask happy customers for reviews, keep your details identical on the directories that matter in your country, and look for local press, associations and supplier pages that can mention you by name.
+Use a fresh chat for each question, and if you can, ask from your own town, because answers to local questions depend on location.
 
-<Callout variant="tooltip">Track AI mentions over time with [Tool name]'s AI visibility report. <a href="/go/semrush/" rel="sponsored nofollow">Try [Tool] free</a></Callout>
+<Figure
+  placeholder="Spreadsheet: AI visibility tracker with 10 prompts as rows; columns for ChatGPT / Gemini / Perplexity (named Y/N), competitors named, sources cited, date"
+  file="ai-visibility-tracker-sheet.webp"
+  alt="Spreadsheet tracking whether a business is named by ChatGPT, Gemini and Perplexity for ten customer questions"
+  keywords="ai visibility tracker, track chatgpt mentions, chatgpt prompt tracking spreadsheet"
+  caption="A simple tracker is enough. Same questions, same tools, every month."
+/>
 
-<ChapterHeader n={5} title="Make your website easy for AI to read" />
+<Callout variant="protip">Answers change from one run to the next. Ask each question two or three times and count how often you're named. "Named in 2 of 3 runs" is a much more useful number than a single yes or no.</Callout>
 
-### One clear page per service and area
+### Read the sources, not just the answer
 
-Give each main service its own page that says what you do, where you do it and how to book. Add LocalBusiness schema so machines can read your name, address, phone and hours without guessing.
+The cited sources are your to-do list. If ChatGPT keeps citing the same local "best of" article, the same directory and the same Reddit thread, those are the pages you need to be on.
 
-<Callout variant="protip">Generate LocalBusiness schema in a minute with our free <a href="/tools/schema-generator/">Local Schema Generator</a>.</Callout>
+Write the top sources down. You'll use them in step 4 of the next chapter.
 
-<ChapterHeader n={6} title="Track your AI visibility" />
+<LeadMagnet title="Free: AI Visibility Tracker" text="10 starter prompts, columns for ChatGPT, Gemini and Perplexity, and a monthly score. [PLACEHOLDER: link to the real sheet]" href="/templates/" button="Get the tracker" />
 
-### Make it a monthly habit
+<ChapterHeader n={3} title="7 steps to get recommended by ChatGPT" />
 
-Re-run your question list once a month, record whether you're named, and compare against the competitors you noted. When you're mentioned more often, the changes you made are working.
+Here's the order we work in. The first steps are quick fixes. The later ones take longer but have the biggest effect.
+
+### Step 1: Make sure AI can read your website
+
+This is the step most people skip, and it can rule you out completely.
+
+OpenAI uses a crawler called **OAI-SearchBot** to find pages for ChatGPT search. OpenAI's own documentation says sites that block it won't be shown in ChatGPT search answers. A separate crawler, **GPTBot**, collects content for training. You can allow one and block the other.
+
+Check two things:
+
+1. **Your robots.txt file.** Open yoursite.com/robots.txt and look for `OAI-SearchBot` or a rule that blocks all bots. If you want to appear in ChatGPT search, OAI-SearchBot must be allowed.
+2. **Your host or CDN settings.** Services like Cloudflare now have AI crawler controls. Settings that block "AI training" can also block crawlers that do both search and training. If you've ever clicked a "block AI bots" button, check what it blocks.
+
+A robots.txt that welcomes ChatGPT's search crawler but blocks training looks like this:
+
+```
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+```
+
+Whether you block training is your choice. Blocking search is almost never what a local business wants.
+
+Build yours in a minute with our free <a href="/tools/robots-llms-generator/">robots.txt & llms.txt Generator</a>. OpenAI says robots.txt changes can take about 24 hours to take effect in search.
+
+<Figure
+  placeholder="Screenshot: Rankindle robots.txt & llms.txt Generator with OAI-SearchBot allowed and GPTBot blocked, showing the output file"
+  file="robots-txt-oai-searchbot-allowed.webp"
+  alt="robots.txt generator allowing OpenAI's OAI-SearchBot search crawler and blocking GPTBot"
+  keywords="oai-searchbot robots.txt, allow chatgpt crawler, robots.txt for ai search"
+  caption="Allow the search crawler. Decide separately about training."
+/>
+
+Also check that your key pages work without JavaScript tricks, load quickly and aren't hidden behind logins or pop-ups. If a crawler can't read it, AI can't use it.
+
+### Step 2: Fix your business listings
+
+ChatGPT checks facts about local businesses against listings. If your details disagree across sites, it has less reason to trust any of them.
+
+Make sure your business name, address, phone, hours and website are complete and **identical** on:
+
+- **Google Business Profile**: the most important listing for Google's AI and for the map pack. Fill in every field, add every service and post real photos.
+- **Bing Places**: often ignored, but worth 10 minutes, because ChatGPT search has been widely reported to rely on Bing.
+- **Apple Business Connect**: feeds Apple Maps and Siri.
+- **Yelp** and the **main directories for your industry and country** (Angi, Checkatrade, HomeStars, hipages, Healthgrades, Avvo and so on).
+
+Search for your old phone number and old address. Fix every listing that still shows them.
+
+<Callout variant="further"><a href="/google-business-profile-optimization/">Google Business Profile Optimization: 27-Point Checklist</a> and <a href="/local-citations/">Local Citations: What They Are and Where to Get Them</a></Callout>
+
+### Step 3: Earn more (and more detailed) reviews
+
+Reviews are one of the strongest signals we see. They show AI that real customers chose you, and their text tells AI what you're good at.
+
+- **Ask every customer, every time**, ideally on the day of the job. Send a direct link to your Google review form. Our free <a href="/tools/review-link-generator/">Review Link Generator</a> creates it in seconds.
+- **Make it easy to be specific.** "Thanks for choosing us to fix your boiler, would you mind sharing how it went?" gets more useful reviews than "please leave a review". Reviews that mention the service and the town help AI match you to those questions.
+- **Reply to every review**, good and bad. AI tools read replies too, and a calm reply to a bad review shows you care.
+- **Spread out a little.** Google comes first, but a steady trickle on Yelp, Facebook or your industry's main review site helps too.
+
+Never buy reviews or offer rewards for them. It breaks the rules of every major platform, and fake reviews are easy for both people and machines to spot.
+
+<Callout variant="further"><a href="/how-to-get-more-google-reviews/">How to Get More Google Reviews (Without Breaking the Rules)</a></Callout>
+
+### Step 4: Get onto the pages ChatGPT reads
+
+Remember the sources you wrote down in Chapter 2? Now go and get on them.
+
+For most local businesses, the cited sources fall into a few types:
+
+| Source type | Example | How to get on it |
+| --- | --- | --- |
+| Local "best of" articles | "10 best dentists in Leeds" on a local news or blog site | Email the author with a short, useful pitch: what makes you different, a few reviews, photos |
+| Directories and review sites | Yelp, Checkatrade, Healthgrades, Avvo | Claim and complete your profile; ask happy customers to review you there |
+| Industry and trade bodies | "Find a member" pages | Join, or make sure your membership listing is complete |
+| Forums and communities | Reddit threads, Nextdoor, local Facebook groups | Take part honestly as yourself; never post fake recommendations |
+| Local news and events | A story about your sponsorship or seasonal tips | Offer genuinely useful local tips or expert comment |
+
+You don't need every source. Start with the three that come up most often for your most valuable questions.
+
+<Callout variant="protip">Search Google for the exact questions you tested, too. Pages that rank on page one for "best [service] in [city]" are often the same pages ChatGPT reads. Getting onto them helps you in both places.</Callout>
+
+<Figure
+  placeholder="Screenshot: ChatGPT sources panel for 'best [service] in [city]' showing cited pages (a local best-of list, Yelp, a Reddit thread), annotated 'get on these'"
+  file="chatgpt-cited-sources-panel.webp"
+  alt="ChatGPT sources panel listing the local articles, review sites and forum threads it used for a recommendation"
+  keywords="chatgpt sources, chatgpt citations, pages chatgpt cites"
+  caption="The sources ChatGPT cites are the pages you need to be on."
+/>
+
+### Step 5: Make your website easy for AI to understand
+
+Your website is where AI checks the details. Most small business sites are vague: "quality service at great prices". AI can't recommend you for something you never clearly say.
+
+Make each important page answer these questions in plain sentences:
+
+- **Who you are**: "Smith Dental is a family dental practice in Headingley, Leeds, open since 2009."
+- **What you do**: one page per main service, not a single list.
+- **Where**: the towns and areas you serve, ideally with a page for each main one.
+- **For whom**: families, small businesses, older homes, nervous patients.
+- **How much**: prices or price ranges where you can give them. "From £X" beats "contact us for a quote" for both customers and AI.
+- **Proof**: reviews, photos of real work, qualifications, years in business.
+
+Then add the technical extras:
+
+- **LocalBusiness schema** (structured data) on your homepage and contact page, with your name, address or service area, phone, hours and services. Our free <a href="/tools/schema-generator/">Local Schema Generator</a> writes it for you.
+- **An FAQ section** on service pages, answering the questions customers ask on the phone.
+- **An up-to-date About page** with your team, history and credentials.
+
+<Callout variant="example">[PLACEHOLDER: a real before/after from a Dazzlit client or one of our own sites: the vague original service paragraph, the rewritten version, and whether the business started being named for that service]</Callout>
+
+### Step 6: Publish helpful answers to customer questions
+
+When someone asks ChatGPT "how much does a new boiler cost in Manchester?" or "is Invisalign worth it?", it looks for pages that answer clearly. If your page gives the best answer, you have a chance of being cited, and of being remembered when they ask who to hire.
+
+You don't need to blog every week. Pick the 5 to 10 questions you hear most and answer each one properly:
+
+- Give the direct answer in the first two sentences.
+- Then explain the detail: what affects the price, how long it takes, what to look out for.
+- Use real numbers and examples from your own work.
+- Add a clear next step: "Call us for a free quote in [town]".
+
+### Step 7: Keep it consistent and keep it fresh
+
+AI trusts information that is consistent across many places and recently updated. Once a month:
+
+- Post a few new photos and an update on your Business Profile.
+- Check your listings haven't been changed by someone else.
+- Update prices, hours and services on your website when they change.
+- Keep asking for reviews.
+
+None of this is glamorous. But it's exactly what the businesses ChatGPT keeps recommending are doing.
+
+<ChapterHeader n={4} title="Why ChatGPT recommends your competitor instead of you" />
+
+It's frustrating to ask ChatGPT about your own town and see a competitor named instead. Here's how to work out why.
+
+Ask ChatGPT directly: "Why did you recommend [competitor] for [question]?" and "What do you know about [your business]?" Then compare the two businesses on the signals that matter:
+
+| Check | Your business | Competitor |
+| --- | --- | --- |
+| Google reviews (count and rating) | | |
+| Reviews in the last 90 days | | |
+| In the Google map pack for this search? | | |
+| Listed on the sources ChatGPT cited? | | |
+| Dedicated page for this exact service? | | |
+| Prices or price ranges on the site? | | |
+| Mentioned in local articles or forums? | | |
+
+The gaps in that table are your plan. In our experience it's usually one of three things: far fewer reviews, missing from the cited sources, or no clear page for the exact service.
+
+<Callout variant="example">[PLACEHOLDER: a filled-in version of this comparison from a real audit (names anonymized), showing the main gap and what was done about it]</Callout>
+
+If ChatGPT says something **wrong** about your business, fix it at the source. Find where the wrong information lives (an old directory listing, an outdated article, your own old page) and correct it. ChatGPT search will pick up the change when it next reads those pages.
+
+<ChapterHeader n={5} title="Track your AI visibility" />
+
+Treat AI visibility like rankings: measure it on a schedule.
+
+### Run the same test every month
+
+Once a month, run your 10 questions in ChatGPT, Gemini and Perplexity, two or three times each. Record:
+
+- **Mention rate**: the share of runs where you were named. For example, named in 12 of 30 runs = 40%.
+- **Competitors named**: who's gaining and who's slipping.
+- **Sources cited**: new sources to target.
+- **Accuracy**: anything wrong about you.
+
+A spreadsheet is enough to start. If you track many questions or locations, AI visibility tools can automate this.
+
+<Callout variant="tooltip">Semrush's AI visibility tools track how often ChatGPT and other AI assistants mention your brand for the prompts you choose. <a href="/go/semrush/" rel="sponsored nofollow">Try Semrush free</a></Callout>
+
+### Look for AI traffic in your analytics
+
+Some people click through from AI answers. In Google Analytics, check your referral traffic for sources like chatgpt.com, perplexity.ai and gemini.google.com. The numbers will be small at first, but they show which pages AI tools send people to.
+
+Most AI influence won't show up as clicks, though. A customer may read ChatGPT's answer, then search your name on Google or call you directly. Ask new customers "How did you hear about us?" and add "ChatGPT or AI" as an option.
+
+<Figure
+  placeholder="Screenshot: Google Analytics 4 › Traffic acquisition filtered to session source containing chatgpt.com / perplexity.ai"
+  file="ga4-chatgpt-referral-traffic.webp"
+  alt="Google Analytics report showing website visits referred by ChatGPT and Perplexity"
+  keywords="chatgpt referral traffic google analytics, track ai traffic ga4, chatgpt.com referral"
+  caption="AI referrals are small but growing. Track them from day one."
+/>
+
+<Callout variant="further"><a href="/get-cited-in-google-ai-overviews/">How to Get Cited in Google AI Overviews</a> and <a href="/ai-seo-for-small-businesses/">AI SEO for Small Businesses</a></Callout>
+
+## Common mistakes to avoid
+
+- **Blocking AI crawlers by accident.** One "block AI bots" setting can hide you from ChatGPT search. Check it first.
+- **Checking once and giving up.** Answers vary. Track the same questions monthly.
+- **Chasing hacks.** Hidden text, "AI-only" pages and prompt tricks don't build the trust ChatGPT looks for, and some can hurt your Google rankings.
+- **Talking only about yourself.** Your website alone is rarely enough. ChatGPT wants to see others vouching for you.
+- **Vague pages.** If your site doesn't clearly say what you do, where and for whom, AI can't match you to the question.
+- **Fake reviews or fake forum posts.** They break platform rules and can get you removed from the very sources you need.
+
+## The bottom line
+
+Getting your business recommended by ChatGPT isn't a trick. It's the same thing that's always made a local business easy to recommend: lots of happy customers saying so, accurate details everywhere, and clear information about what you do.
+
+Here's the short version:
+
+1. Let OpenAI's search crawler read your site.
+2. Fix and complete your listings, starting with Google Business Profile and Bing Places.
+3. Earn a steady flow of detailed reviews.
+4. Get onto the pages ChatGPT cites for your category.
+5. Write plain, specific pages: who, what, where, for whom, how much.
+6. Answer the questions customers ask.
+7. Track the same questions every month.
+
+Start with your baseline today. It takes 30 minutes, and it shows you exactly where to begin.
+
+[PLACEHOLDER: CTA to a Dazzlit AI visibility audit or newsletter signup.]
