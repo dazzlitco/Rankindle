@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-030 | 2026-12-04 | 12:12 | #10 fix: Semrush data table + affiliate callout | Content | Brings #10 in line with ARTICLE_PROMPT Steps 7 and 9 |
 | R-029 | 2026-12-04 | 12:05 | Article #11 draft: How Long Does SEO Take? | Content | Full ARTICLE_PROMPT process; "different clocks" angle with Google + Ahrefs data |
 | R-028 | 2026-12-04 | 11:50 | Article #10 draft: How to Get More Google Reviews | Content | Full ARTICLE_PROMPT process; rules-first angle (Google policy, FTC, UK DMCC) |
 | R-027 | 2026-12-04 | 04:30 | Article #9 draft: GBP Optimization 27-point checklist + feature fixes | Content | Full ARTICLE_PROMPT process; Google's 2026 playbook; Q&A/messaging fixed in 5 drafts |
@@ -39,6 +40,12 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-030 · 2026-12-04 12:12 PT · #10 fix: Semrush data table + affiliate callout
+
+- **Request:** Anjam said "do it" to fixing the 2 prompt gaps found in #10.
+- **Done:** `how-to-get-more-google-reviews.mdx`: added "What people search for about Google reviews" (16-row Semrush table, source line, 3 insights) to Chapter 1; added a Semrush Local tooltip (`/go/semrush/`, sponsored nofollow) in tip 14 with a [VERIFY] note; `affiliate: true`. Body now 5,278 words. Build OK, QA clean, preview republished (version 1796386251-ce19).
+- **Pending / next:** Anjam reviews #10 and #11. Next: #12 Small Business SEO Checklist.
 
 ## R-029 · 2026-12-04 12:05 PT · Article #11 draft: How Long Does SEO Take?
 

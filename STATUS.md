@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 12:05 PT (session R-029) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 12:12 PT (session R-030) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -69,7 +69,7 @@
 6i. [ ] **Anjam:** review `/ai-seo-for-small-businesses/` (planned Wed Dec 30): 6 images, mini-study placeholder, checklist link, CTA, 4 [VERIFY] notes
 6j. [ ] **Anjam:** review `/local-seo-guide/` (planned Mon Jan 4): 7 images, client-story placeholder, checklist link, CTA, 3 [VERIFY] notes
 6k. [ ] **Anjam:** review `/google-business-profile-optimization/` (planned Wed Jan 6): 7 images, before/after placeholder, Google Sheet link, CTA, 3 [VERIFY] notes
-6l. [ ] **Anjam:** review `/how-to-get-more-google-reviews/` (planned Fri Jan 8): 8 images, review-kit doc link, CTA, 8 [VERIFY] notes (policy wording, FTC penalty, CMA, BrightLocal, tools, review tool link)
+6l. [ ] **Anjam:** review `/how-to-get-more-google-reviews/` (planned Fri Jan 8): 8 images, review-kit doc link, CTA, 9 [VERIFY] notes (policy wording, FTC penalty, CMA, BrightLocal, tools, review tool link, Semrush Local); Semrush data table + affiliate callout added (R-030)
 6m. [ ] **Anjam:** review `/how-long-does-seo-take/` (planned Mon Jan 11): 6 images, 2 [PLACEHOLDER] client stories, tracker sheet link, CTA, 8 [VERIFY] notes
 6n. [ ] Article #12 "Small Business SEO Checklist" (planned Wed Jan 13): research + draft
 7. [ ] Create the 3 templates (Google Sheets) and link them
