@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 00:25 PT (session R-015) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 01:15 PT (session R-016) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -14,7 +14,7 @@
 | Live preview | **Published** | [Rankindle Website Preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) (drafts visible, forms/APIs offline) |
 | GitHub | **Connected** | https://github.com/dazzlitco/Rankindle, `main` branch |
 | Cloudflare Pages | **Deployed** | https://rankindle.pages.dev/ (auto-deploys on every push to `main`); rankindle.com not connected yet |
-| Articles | **#1 SEO for Plumbers and #2 Recommended by ChatGPT drafted, awaiting Anjam's review** + 18 outlines, **all drafts** | Production shows no articles until one is set `draft: false` |
+| Articles | **#1 Plumbers, #2 ChatGPT and #3 Contractors drafted, awaiting Anjam's review** + 17 outlines, **all drafts** | Production shows no articles until one is set `draft: false` |
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
@@ -32,6 +32,7 @@
 - [x] Final logo package (R-005, R-006)
 - [x] Record Register and STATUS set up (R-007)
 - [x] Developer AI handoff kit (R-008)
+- [x] Article #3 "Contractor SEO" drafted (about 3,800 words, 5 image placeholders), research in `docs/research/03-contractor-seo.md` (R-016)
 - [x] Article #2 "How to Get Your Business Recommended by ChatGPT" drafted (about 3,000 words, 5 image placeholders), research in `docs/research/02-get-recommended-by-chatgpt.md` (R-015)
 - [x] Article #1 "SEO for Plumbers" drafted (about 4,200 words, 8 image placeholders) with research notes in `docs/research/01-seo-for-plumbers.md` (R-014)
 - [x] Content plan: Semrush keyword research (54 keywords × 4 countries), keyword map, 20 briefs, editorial calendar, brand voice (R-013)
@@ -51,7 +52,8 @@
 6. [x] Writing model confirmed; article #1 drafted (R-014)
 6b. [ ] **Anjam:** review `/seo-for-plumbers/` in the preview, add the 8 images, resolve the [PLACEHOLDER]/[VERIFY] notes, then approve publishing (planned Mon Dec 14)
 6c. [ ] **Anjam:** review `/get-recommended-by-chatgpt/` (planned Wed Dec 16): 5 images, 2 [PLACEHOLDER] results, CTA, 3 [VERIFY] notes (Insites/SOCi stats, ChatGPT data partners)
-6d. [ ] Article #3 "Contractor SEO" (planned Fri Dec 18): research + draft
+6d. [ ] **Anjam:** review `/seo-for-contractors/` (planned Fri Dec 18): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 1 [VERIFY] (directory table)
+6e. [ ] Article #4 "Dental SEO" (planned Mon Dec 21): research + draft
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)

@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-016 | 2026-12-04 | 01:15 | Article #3 draft: Contractor SEO | Content | Semrush + top-10 research; 3,800-word draft with 5 image briefs; preview republished |
 | R-015 | 2026-12-04 | 00:25 | Article #2 draft: Recommended by ChatGPT | Content | Semrush + top-10 research; 3,000-word draft with 5 image briefs; preview republished |
 | R-014 | 2026-12-03 | 22:55 | Article #1 draft: SEO for Plumbers | Content | Semrush + top-10 research; 4,200-word draft with 8 image briefs; preview republished |
 | R-013 | 2026-12-03 | 22:19 | Content plan: keywords, briefs, calendar | Planning | Semrush research in 4 countries; keyword map, 20 briefs, calendar, brand voice |
@@ -25,6 +26,21 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-016 · 2026-12-04 01:15 PT · Article #3 draft: Contractor SEO
+
+- **Request:** draft article #3, "Contractor SEO".
+- **Research** (Semrush read-only + web search). Saved in `docs/research/03-contractor-seo.md`:
+  - "contractor seo" 2,900/KD 19; "seo for contractors" 2,900/KD 21; "local seo for contractors" 1,600/KD 29; "seo for general contractors" 1,000/KD 16; "seo for construction companies" 2,400/KD 24.
+  - Keyword Magic: 1.9K variations and 40 questions.
+  - 19 homeowner project searches. Example: "bathroom remodel near me" gets 27,100 searches at a $22.07 CPC.
+  - The top 10, plus the keywords the Backlinko and Search Engine Land pages rank for. Those guides rank only moderately; agency pages hold many of the top spots.
+- **Done:**
+  - `seo-for-contractors.mdx` written in full: 9 chapters, about 3,800 words. Angle: project pages and photos as the ranking engine, plus cost guides, credentials, Houzz, a directory table by country, AI search, a 30-day plan and DIY vs agency.
+  - Includes a short note for commercial contractors, 6 takeaways, 6 FAQs and 5 image briefs.
+  - `draft: true`, publish date Dec 18. `articles.py` updated.
+  - Build and QA clean. Preview republished.
+- **Left for Anjam:** images, 2 real-result placeholders, the project-page template link, the CTA, 1 `[VERIFY]` note, approval.
 
 ## R-015 · 2026-12-04 00:25 PT · Article #2 draft: Recommended by ChatGPT
 
