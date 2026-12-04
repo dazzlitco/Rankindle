@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-028 | 2026-12-04 | 11:50 | Article #10 draft: How to Get More Google Reviews | Content | Full ARTICLE_PROMPT process; rules-first angle (Google policy, FTC, UK DMCC) |
 | R-027 | 2026-12-04 | 04:30 | Article #9 draft: GBP Optimization 27-point checklist + feature fixes | Content | Full ARTICLE_PROMPT process; Google's 2026 playbook; Q&A/messaging fixed in 5 drafts |
 | R-026 | 2026-12-04 | 03:55 | Article #8 draft: Local SEO for Small Businesses (pillar) | Content | Full ARTICLE_PROMPT process; 2026 ranking factors angle; 4,550-word draft |
 | R-025 | 2026-12-04 | 03:20 | Article #7 draft: AI Search Optimization (pillar) | Content | Full ARTICLE_PROMPT process; anchored on Google's Dec 2 2026 AI guidance; 4,350-word draft |
@@ -37,6 +38,21 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-028 · 2026-12-04 11:50 PT · Article #10 draft: How to Get More Google Reviews
+
+- **Request:** draft #10 following `ARTICLE_PROMPT.md`, which Anjam attached.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/10-how-to-get-more-google-reviews.md`:
+  - Keyword Magic: 905 keywords (17,450 volume, avg KD 34); 15.0K "google reviews" questions; bulk overview of 23 terms.
+  - Top 10, plus organic keywords for 2 competitor pages: Backlinko 27, Chatmeter 47 (Podium had no data).
+  - Measured length: Backlinko about 4,800, Chatmeter about 3,000, FitSmallBusiness about 3,000.
+  - Facts checked: Google Maps fake-engagement policy, Business Profile restrictions page, Google local ranking help, FTC rule (Oct 21, 2024), UK DMCC Act and CMA208 (6 Apr 2025), BrightLocal LCRS 2026.
+- **Done:**
+  - `src/content/posts/how-to-get-more-google-reviews.mdx`: 7 chapters, 4,877 body words + 7 FAQs (about 5,200 on the page), 8 Figure placeholders, allowed/not-allowed table, industry table, scripts and text/email/reply templates, 30-day plan. Still `draft: true`, publish date 2027-01-08.
+  - Primary keyword switched to "how to get more google reviews" (title match); 11 secondaries.
+  - Advice deliberately avoids tactics Google now bans (staff quotas, asking for staff names or keywords, on-premises pressure, gating).
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796384875-8236).
+- **Pending / next:** Anjam reviews #10 (images, review-kit doc link, 8 [VERIFY] notes). Next article per plan: #11.
 
 ## R-027 · 2026-12-04 04:30 PT · Article #9 draft: GBP Optimization + feature fixes
 
