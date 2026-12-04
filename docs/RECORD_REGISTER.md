@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-029 | 2026-12-04 | 12:05 | Article #11 draft: How Long Does SEO Take? | Content | Full ARTICLE_PROMPT process; "different clocks" angle with Google + Ahrefs data |
 | R-028 | 2026-12-04 | 11:50 | Article #10 draft: How to Get More Google Reviews | Content | Full ARTICLE_PROMPT process; rules-first angle (Google policy, FTC, UK DMCC) |
 | R-027 | 2026-12-04 | 04:30 | Article #9 draft: GBP Optimization 27-point checklist + feature fixes | Content | Full ARTICLE_PROMPT process; Google's 2026 playbook; Q&A/messaging fixed in 5 drafts |
 | R-026 | 2026-12-04 | 03:55 | Article #8 draft: Local SEO for Small Businesses (pillar) | Content | Full ARTICLE_PROMPT process; 2026 ranking factors angle; 4,550-word draft |
@@ -38,6 +39,20 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-029 · 2026-12-04 12:05 PT · Article #11 draft: How Long Does SEO Take?
+
+- **Request:** draft #11 following `ARTICLE_PROMPT.md`, which Anjam attached.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/11-how-long-does-seo-take.md`:
+  - Keyword Magic: 398 keywords (9,840 volume, avg KD 34); 332 "seo results" questions; bulk overview of 23 searches.
+  - Top 10, plus organic keywords for 3 competitor pages: Ahrefs 51, Search Engine Land 86, Shopify 11.
+  - Measured length: Orbit Media about 4,200, Shopify about 2,000, seo.com about 1,900, Ahrefs about 1,450 (Search Engine Land fetch failed).
+  - Facts checked: Google "Do you need an SEO?" (4–12 months), recrawl page (days to weeks), core updates page (several months), Ahrefs 2025 page-age study.
+- **Done:**
+  - `src/content/posts/how-long-does-seo-take.mdx`: 9 chapters + measurement, mistakes, bottom line; 4,292 body words + 6 FAQs (about 4,550 on the page); 6 Figures; Semrush data table with source line; Semrush tooltip; LeadMagnet; 6 further-reading callouts; links to 3 free tools. Still `draft: true`, publish date 2027-01-11.
+  - Title changed to "How Long Does SEO Take? Realistic Timelines for Small Businesses"; 9 secondary keywords.
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796385762-3298).
+- **Pending / next:** Anjam reviews #11 (images, 2 client-story placeholders, tracker sheet link, CTA, [VERIFY] notes). Next: #12 Small Business SEO Checklist.
 
 ## R-028 · 2026-12-04 11:50 PT · Article #10 draft: How to Get More Google Reviews
 
