@@ -28,7 +28,7 @@ ARTICLES = [
        proof="A real project page that ranks, with Search Console impressions/clicks; photos of a GBP before/after.",
        faqs=["Is SEO worth it for contractors?","Should I list every town I work in?","What's better for contractors: SEO or Google Ads?","How do I get reviews from past clients?"],
        links=["/local-seo-guide/","/rank-in-google-maps-3-pack/","/seo-vs-ppc/"], tool="schema-generator"),
-  dict(n=11, slug="seo-for-dentists", publish="2026-12-21", primary="dental seo", secondary=["seo for dentists","local seo for dentists","dental practice seo","seo for dental offices","dental website seo","dental seo keywords","dental local seo"],
+  dict(n=11, slug="seo-for-dentists", publish="2026-12-21", primary="dental seo", secondary=["seo for dentists","local seo for dentists","dental practice seo","seo for dental offices","dental website seo","dental seo keywords","dental local seo","dentist keywords","keywords for dental website"],
        title="Dental SEO: The Complete Playbook for Dentists", type="playbook", words="4,000–4,500",
        intent="Dental practice owners and managers comparing DIY vs agency SEO.",
        angle="Treatment pages (implants, Invisalign, emergency dentist) as the money pages, plus patient-trust signals and healthcare-specific review rules.",

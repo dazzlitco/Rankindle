@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-021 | 2026-12-04 | 02:05 | Backfill #4: Dental SEO checked and expanded | Content | Competitors measured (WebFX 2,400, Semrush 2,100, seo.com 3,000); dental keyword cluster found; article 3,350 → 4,050 words |
 | R-020 | 2026-12-04 | 01:55 | Backfill #3: Contractor SEO checked and expanded | Content | Competitors measured (WebFX 3,000, SEL 3,500); 3rd competitor keywords; article 3,600 → 4,350 words |
 | R-019 | 2026-12-04 | 01:45 | Backfill #2: ChatGPT article checked and expanded | Content | Competitors measured (WSI 2,600, Ahrefs 3,600); 2nd competitor keywords; article 2,900 → 3,600 words |
 | R-018 | 2026-12-04 | 01:35 | Article #5 draft: Law Firm SEO + writing process doc | Content | Full research incl. competitor word counts; 4,250-word draft; WRITING_PROCESS.md |
@@ -30,6 +31,23 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-021 · 2026-12-04 02:05 PT · Backfill #4: Dental SEO checked and expanded
+
+- **Request:** backfill #4 following the writing rules.
+- **Research:**
+  - Measured competitor length: WebFX about 2,400 words, Semrush blog about 2,100, seo.com about 3,000.
+  - Second competitor page in Semrush: the Semrush blog's dental SEO post (110 keywords). It revealed an easy cluster we hadn't targeted: "dentist keywords" (1.3K, KD 7), "keywords for dental website" (1K, KD 10), "most searched dental keywords" (880, KD 4).
+- **Done:**
+  - `seo-for-dentists.mdx` expanded from about 3,350 to about 4,050 words. Added:
+    - a keyword heading and a keyword-to-page table;
+    - a quarterly Search Console technical check;
+    - how to measure dental SEO, with a 6th image brief;
+    - common mistakes;
+    - what affects dental SEO cost;
+    - a new FAQ and 2 new secondary keywords.
+  - `articles.py` and the research file updated. Build and QA clean. Preview republished.
+- **Backfill for #2–#4 is complete.** #2–#5 now have measured competitor lengths and at least 2 competitor pages checked. #1 Plumbers had 3 competitor pages checked, but its competitor length was estimated from read time, not measured.
 
 ## R-020 · 2026-12-04 01:55 PT · Backfill #3: Contractor SEO checked and expanded
 

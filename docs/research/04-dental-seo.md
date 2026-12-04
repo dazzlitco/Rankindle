@@ -43,3 +43,22 @@ seo for dentists #6 (4.4K) · dentist seo #5 (2.9K) · seo for dentist #11 (1.9K
 - ADA online reviews toolkit (ada.org): 88% of surveyed dentists received online reviews; 39% said they felt unable to respond because of HIPAA.
 - Ahpra: testimonials banned in advertising a regulated health service; selectively editing reviews may be misleading; patients can still post reviews (ahpra.gov.au testimonial tool).
 - UK GDC and Canadian provincial college rules: **[VERIFY]**.
+
+## Backfill (2026-12-04, R-021)
+
+**Competitor length (measured with WebFetch):**
+- webfx.com dentist SEO guide: about 2,400 words.
+- semrush.com/blog/dental-seo: about 2,100 words. 10 steps: GBP, directories, reviews, E-E-A-T, keyword research, on-page, structured data, technical audit, backlinks, metrics.
+- seo.com/dental-seo: about 3,000 words. Case study, strategies (keywords, content, GBP, LLMs/AI Overviews, backlinks, UX), cost and pricing factors, measuring results, outsourcing FAQs, local SEO FAQs.
+
+**Second competitor page (Semrush Organic Research):** semrush.com/blog/dental-seo (110 keywords), e.g. dental seo #4 (5.4K), seo for dentists #9 (4.4K), dentist seo #6, dental website seo #8 (1.6K), dental seo keywords #11 (720). It also ranks for an easy keyword cluster we hadn't targeted: **dentist keywords (1.3K, KD 7)**, **keywords for dental website (1K, KD 10)** and **most searched dental keywords (880, KD 4)**.
+
+**Changes made:** article went from about 3,350 to about 4,050 words. Added:
+- the "The most searched dental keywords" heading;
+- a "Match dental keywords to your pages" table and on-page placement tips;
+- a quarterly Search Console technical check;
+- "How to measure dental SEO", with a new image placeholder;
+- "Common dental SEO mistakes";
+- "What affects dental SEO cost?";
+- FAQ "What are the most searched dental keywords?";
+- secondary keywords "dentist keywords" and "keywords for dental website".
