@@ -1,0 +1,26 @@
+---
+import Icon from './Icon.astro';
+import type { Tool } from '../data/site';
+interface Props { tool: Tool }
+const { tool } = Astro.props;
+const live = tool.status === 'live';
+---
+{live ? (
+  <a href={`/tools/${tool.slug}/`} class="tool">
+    <span class="icon-chip icon-chip--ink"><Icon name="search" /></span>
+    <span class="tool__body"><span class="tool__name">{tool.name}</span><span class="tool__text">{tool.short}</span></span>
+  </a>
+) : (
+  <div class="tool tool--soon">
+    <span class="icon-chip icon-chip--ink"><Icon name="spark" /></span>
+    <span class="tool__body"><span class="tool__name">{tool.name} <span class="soon">Coming soon</span></span><span class="tool__text">{tool.short}</span></span>
+  </div>
+)}
+<style>
+  .tool { display: flex; gap: 16px; padding: 22px; background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); color: var(--ink); }
+  a.tool:hover { border-color: var(--slate-300); box-shadow: 0 6px 24px rgba(15,23,42,.06); color: var(--ink); }
+  .tool__body { display: flex; flex-direction: column; gap: 4px; }
+  .tool__name { font-weight: 600; font-size: 1.0625rem; }
+  .tool__text { color: var(--slate-600); font-size: 0.875rem; line-height: 1.5; }
+  .soon { display: inline-block; margin-left: 6px; font-size: 0.75rem; font-weight: 600; color: var(--warn-ink); background: var(--peach); padding: 2px 8px; border-radius: var(--r-pill); vertical-align: middle; }
+</style>

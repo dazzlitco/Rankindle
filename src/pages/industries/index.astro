@@ -1,0 +1,28 @@
+---
+import HubLayout from '../../layouts/HubLayout.astro';
+import IndustryPills from '../../components/IndustryPills.astro';
+import { dazzlit } from '../../data/site';
+---
+<HubLayout id="industries">
+  <section class="container section" id="all">
+    <h2 class="h2">All industry playbooks</h2>
+    <p class="muted sub">Pick your industry. Playbooks marked as links are live; the rest are being written.</p>
+    <IndustryPills />
+  </section>
+  <section class="container section request" id="request">
+    <div class="box">
+      <h2 class="h2">Don't see your industry?</h2>
+      <p class="lead">We're adding new playbooks every month. Tell us your industry and we'll prioritize it, or get a plan made for your business by the Dazzlit team.</p>
+      <div class="actions">
+        <a class="btn btn--primary btn--lg" href="/contact/?topic=industry">Request a playbook</a>
+        <a class="btn btn--outline btn--lg" href={dazzlit('industries')}>Get a custom plan</a>
+      </div>
+    </div>
+  </section>
+</HubLayout>
+<style>
+  .sub { margin: 8px 0 24px; }
+  .request { padding-top: 0; }
+  .box { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 36px; display: flex; flex-direction: column; gap: 16px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+</style>

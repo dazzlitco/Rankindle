@@ -1,0 +1,12 @@
+---
+import HubLayout from '../layouts/HubLayout.astro';
+import type { CategoryId } from '../data/site';
+
+export function getStaticPaths() {
+  // industries and tools-reviews have their own routes (/industries/, /tools/reviews/)
+  const ids: CategoryId[] = ['local-seo', 'ai-search', 'seo', 'content', 'technical-seo', 'link-building', 'seo-business'];
+  return ids.map((id) => ({ params: { hub: id }, props: { id } }));
+}
+const { id } = Astro.props;
+---
+<HubLayout id={id} />

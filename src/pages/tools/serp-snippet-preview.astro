@@ -1,0 +1,86 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+const faqs = [
+  { q: 'How long should a title tag be?', a: 'Google cuts titles by pixel width, not characters. Aim for roughly 50 to 60 characters, and keep the most important words at the start.' },
+  { q: 'How long should a meta description be?', a: 'Around 150 to 160 characters on desktop. Google often rewrites descriptions, so focus on a clear summary that matches the search.' },
+  { q: 'Does Google always show my title and description?', a: 'No. Google may rewrite either one when it thinks another line on the page answers the search better.' },
+];
+---
+<ToolLayout slug="serp-snippet-preview" title="Free SERP Snippet Preview" seoTitle="Free SERP Snippet Preview: Title & Meta Description Checker" description="Preview how your title tag and meta description look in Google search results, with pixel-width warnings before they get cut off." subtitle="See how your page could look in Google before you publish, and fix titles and descriptions that get cut off." guide={{ href: '/small-business-seo-checklist/', title: 'The Small Business SEO Checklist', text: 'Titles and descriptions are step one. Here’s the rest.' }} faqs={faqs}>
+  <form slot="form" class="tool-form" id="serp" onsubmit="return false">
+    <label>Page title<input id="s-title" type="text" value="SEO for Plumbers: The Complete Playbook | Your Business" /></label>
+    <label>Meta description<textarea id="s-desc">A step-by-step SEO playbook for plumbing businesses: Google Business Profile, emergency keywords, reviews and local pages that bring in calls.</textarea></label>
+    <label>Page URL<input id="s-url" type="url" value="https://yourbusiness.com/seo-for-plumbers/" /></label>
+  </form>
+  <div slot="results" class="result" aria-live="polite">
+    <div class="result__head"><span><span class="result__label">Preview</span><br /><span class="result__title">Desktop result</span></span></div>
+    <div class="result__body">
+      <div class="g">
+        <div class="g__site"><span class="g__fav" aria-hidden="true"></span><span><span id="p-site" class="g__name">yourbusiness.com</span><br /><span id="p-crumb" class="g__url"></span></span></div>
+        <div id="p-title" class="g__title"></div>
+        <div id="p-desc" class="g__desc"></div>
+      </div>
+      <ul class="meters">
+        <li>Title: <strong id="m-title"></strong></li>
+        <li>Description: <strong id="m-desc"></strong></li>
+      </ul>
+    </div>
+  </div>
+  <Fragment slot="guide">
+    <h2>How to write titles and descriptions that get clicks</h2>
+    <p>Your title and meta description are the first thing searchers see. They don't directly push rankings much, but they decide whether people click your result or a competitor's.</p>
+    <h3>Title tips</h3>
+    <ul>
+      <li>Put the main keyword near the start: "SEO for Plumbers" beats "The Complete Guide to SEO for Plumbers".</li>
+      <li>Add your brand at the end, after a separator.</li>
+      <li>Keep it under the pixel limit so it isn't cut off with "…".</li>
+    </ul>
+    <h3>Description tips</h3>
+    <ul>
+      <li>Summarize the page in one or two sentences, and say who it's for.</li>
+      <li>Include the search phrase naturally; Google bolds matching words.</li>
+      <li>End with a reason to click, such as a checklist, price or free tool.</li>
+    </ul>
+    <p>The pixel limits used here (600px for titles, 920px for descriptions) are common estimates. Google doesn't publish exact numbers, so treat the warnings as a guide.</p>
+  </Fragment>
+</ToolLayout>
+<script>
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const ctx = document.createElement('canvas').getContext('2d')!;
+  const px = (text: string, font: string) => { ctx.font = font; return Math.round(ctx.measureText(text).width); };
+  function clip(text: string, font: string, max: number) {
+    if (px(text, font) <= max) return text;
+    let t = text;
+    while (t.length && px(t + ' …', font) > max) t = t.slice(0, -1);
+    return t.trimEnd() + ' …';
+  }
+  function update() {
+    const title = $('s-title').value.trim();
+    const desc = $('s-desc').value.trim();
+    let site = 'yourbusiness.com', crumb = '';
+    try { const u = new URL($('s-url').value); site = u.hostname.replace(/^www\./, ''); crumb = `${u.origin} › ${u.pathname.split('/').filter(Boolean).join(' › ')}`; } catch {}
+    const tf = '20px Arial', df = '14px Arial';
+    const tw = px(title, tf), dw = px(desc, df);
+    $('p-site').textContent = site;
+    $('p-crumb').textContent = crumb;
+    $('p-title').textContent = clip(title || 'Your page title', tf, 600);
+    $('p-desc').textContent = clip(desc || 'Your meta description', df, 920);
+    const rate = (w: number, max: number, low: number) => w > max ? ['bad', 'Too long, will be cut off'] : w < low ? ['warn', 'Could be longer'] : ['ok', 'Good length'];
+    const [tc, tt] = rate(tw, 600, 300), [dc, dt] = rate(dw, 920, 430);
+    const mt = $('m-title'), md = $('m-desc');
+    mt.className = tc; mt.textContent = `${title.length} characters · ${tw}px of 600px · ${tt}`;
+    md.className = dc; md.textContent = `${desc.length} characters · ${dw}px of 920px · ${dt}`;
+  }
+  ['s-title', 's-desc', 's-url'].forEach((id) => $(id).addEventListener('input', update));
+  update();
+</script>
+<style>
+  .g { max-width: 640px; font-family: Arial, sans-serif; }
+  .g__site { display: flex; gap: 10px; align-items: center; font-size: 14px; line-height: 1.3; }
+  .g__fav { width: 26px; height: 26px; border-radius: 50%; background: #e2e8f0; flex: 0 0 26px; }
+  .g__name { color: #202124; }
+  .g__url { color: #4d5156; font-size: 12px; }
+  .g__title { color: #1a0dab; font-size: 20px; line-height: 1.3; margin-top: 6px; }
+  .g__desc { color: #4d5156; font-size: 14px; line-height: 1.58; margin-top: 4px; }
+  .meters { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 6px; font-size: 0.9375rem; }
+</style>

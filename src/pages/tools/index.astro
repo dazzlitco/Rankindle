@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import NewsletterForm from '../../components/NewsletterForm.astro';
+import { TOOLS } from '../../data/site';
+import { breadcrumbSchema, abs } from '../../lib/schema';
+import { guideHref } from '../../lib/posts';
+const bestTools = await guideHref('/best-seo-tools-for-small-business/');
+const live = TOOLS.filter((t) => t.status === 'live');
+const soon = TOOLS.filter((t) => t.status === 'soon');
+const crumbs = [{ label: 'Home', href: '/' }, { label: 'Free Tools' }];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Free SEO tools', url: abs(Astro.site, '/tools/'),
+    mainEntity: { '@type': 'ItemList', itemListElement: live.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, url: abs(Astro.site, `/tools/${t.slug}/`) })) } },
+  breadcrumbSchema(Astro.site, crumbs),
+];
+---
+<BaseLayout title="Free SEO Tools for Small Businesses" description="Free SEO tools for small businesses: SERP snippet preview, local schema generator, Google review link generator, page speed checker and robots.txt/llms.txt generator." schema={schema}>
+  <section class="head on-dark">
+    <div class="container head__inner">
+      <Breadcrumbs items={crumbs} />
+      <h1>Free SEO tools</h1>
+      <p class="sub">Simple, free tools for small businesses. No signup, no upsell walls.</p>
+    </div>
+  </section>
+  <section class="container section">
+    <div class="grid grid--3">{live.map((t) => <ToolCard tool={t} />)}</div>
+  </section>
+  <section class="section section--surface" id="coming-soon">
+    <div class="container">
+      <h2 class="h2">Coming soon</h2>
+      <p class="muted sub2">Get notified when these launch, including the AI Visibility Checker.</p>
+      <div class="grid grid--4">{soon.map((t) => <ToolCard tool={t} />)}</div>
+      <div class="notify"><NewsletterForm button="Notify me" source="tools-waitlist" /></div>
+    </div>
+  </section>
+  <section class="container section">
+    <h2 class="h2">More tools we recommend</h2>
+    <p class="lead more">Our free tools cover the basics. For keyword research, rank tracking and audits, read our <a href={bestTools}>SEO tool guides</a> and <a href="/tools/reviews/">tool reviews</a>.</p>
+  </section>
+</BaseLayout>
+<style>
+  .head { background: var(--ink); color: #fff; }
+  .head__inner { padding-block: 56px; display: flex; flex-direction: column; gap: 14px; }
+  .head h1 { color: #fff; font-size: var(--fs-h1); }
+  .sub { color: var(--slate-300); font-size: var(--fs-lead); }
+  .sub2 { margin: 8px 0 24px; }
+  .notify { margin-top: 24px; }
+  .more { margin-top: 12px; max-width: 760px; }
+</style>

@@ -1,0 +1,106 @@
+---
+// Category hub — BUILD_BRIEF.md §6.4
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import GuideCard from '../components/GuideCard.astro';
+import ToolCard from '../components/ToolCard.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import Icon from '../components/Icon.astro';
+import { HUBS } from '../data/hubs';
+import { categoryById, TOOLS, type CategoryId } from '../data/site';
+import { getPosts, postUrl } from '../lib/posts';
+import { breadcrumbSchema, abs } from '../lib/schema';
+
+interface Props { id: CategoryId }
+const { id } = Astro.props;
+const hub = HUBS[id];
+const cat = categoryById(id);
+const posts = (await getPosts()).filter((p) => p.data.category === id);
+const groups = [
+  { key: 'start', title: 'Start here' },
+  { key: 'deeper', title: 'Go deeper' },
+  { key: 'advanced', title: 'Advanced' },
+].map((g) => ({ ...g, posts: posts.filter((p) => p.data.stage === g.key) })).filter((g) => g.posts.length);
+const toolSlugs = [...new Set(posts.map((p) => p.data.relatedTool).filter(Boolean))];
+const tools = TOOLS.filter((t) => toolSlugs.includes(t.slug)).slice(0, 3);
+const crumbs = [{ label: 'Home', href: '/' }, { label: cat.name }];
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `${hub.title} guides`,
+    description: hub.description,
+    url: abs(Astro.site, cat.href),
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: posts.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(Astro.site, postUrl(p)), name: p.data.title })),
+    },
+  },
+  breadcrumbSchema(Astro.site, crumbs),
+];
+---
+<BaseLayout title={`${hub.title}: Free Guides for Small Businesses`} description={hub.description} schema={schema}>
+  <section class="hub-head" style={`--tint:${cat.tint}`}>
+    <div class="container hub-head__grid">
+      <div class="hub-head__text">
+        <Breadcrumbs items={crumbs} />
+        <h1>{hub.title}</h1>
+        <p class="lead">{hub.intro}</p>
+        <p class="muted count">{posts.length} {posts.length === 1 ? 'guide' : 'guides'}</p>
+      </div>
+      <div class="learn">
+        <p class="learn__title">What you'll learn</p>
+        <ul>{hub.learn.map((l) => <li><Icon name="check" size={18} />{l}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <slot name="before" />
+
+  {groups.length ? groups.map((g) => (
+    <section class="container section group">
+      <h2 class="h2">{g.title}</h2>
+      <div class="grid grid--3 guides">{g.posts.map((p) => <GuideCard post={p} />)}</div>
+    </section>
+  )) : (
+    <section class="container section">
+      <div class="placeholder">New {hub.title} guides are on the way. Get them first in the newsletter below.</div>
+    </section>
+  )}
+
+  <slot />
+
+  {tools.length > 0 && (
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head"><h2 class="h2">Free tools for this topic</h2><a href="/tools/" class="more-link">All tools →</a></div>
+        <div class="grid grid--3">{tools.map((t) => <ToolCard tool={t} />)}</div>
+      </div>
+    </section>
+  )}
+
+  <section class="section section--peach">
+    <div class="container band">
+      <h2 class="h2">Get one {hub.title} tactic every week</h2>
+      <NewsletterForm button="Subscribe free" source={`hub:${id}`} center />
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  .hub-head { background: linear-gradient(var(--tint), var(--tint)) top / 100% 10px no-repeat, var(--surface); border-bottom: 1px solid var(--line); }
+  .hub-head__grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: center; padding-block: 56px; }
+  .hub-head__text { display: flex; flex-direction: column; gap: 16px; }
+  .hub-head h1 { font-size: var(--fs-h1); letter-spacing: -0.025em; }
+  .count { font-size: 0.9375rem; }
+  .learn { background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); padding: 28px; }
+  .learn__title { font-family: var(--font-head); font-weight: 800; font-size: 1.25rem; margin-bottom: 12px; }
+  .learn ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .learn li { display: flex; gap: 10px; align-items: flex-start; color: var(--slate-700); }
+  .learn li :global(svg) { color: var(--success); flex: 0 0 18px; margin-top: 3px; }
+  .group + .group { padding-top: 0; }
+  .group .h2 { margin-bottom: 24px; }
+  .guides { gap: 28px; }
+  .band { max-width: 760px; text-align: center; display: flex; flex-direction: column; gap: 20px; align-items: center; }
+  .band :global(form) { width: 100%; }
+  @media (max-width: 860px) { .hub-head__grid { grid-template-columns: 1fr; gap: 28px; padding-block: 36px; } }
+</style>

@@ -1,0 +1,20 @@
+---
+import { render } from 'astro:content';
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+import Callout from '../components/mdx/Callout.astro';
+import ChapterHeader from '../components/mdx/ChapterHeader.astro';
+import Figure from '../components/mdx/Figure.astro';
+import LeadMagnet from '../components/mdx/LeadMagnet.astro';
+import { getPosts, readingTime } from '../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content, headings } = await render(post);
+const minutes = readingTime(post.body);
+---
+<ArticleLayout post={post} headings={headings} minutes={minutes}>
+  <Content components={{ Callout, ChapterHeader, Figure, LeadMagnet }} />
+</ArticleLayout>

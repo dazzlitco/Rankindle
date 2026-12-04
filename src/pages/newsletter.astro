@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import Icon from '../components/Icon.astro';
+---
+<BaseLayout title="The Rankindle Newsletter: One SEO Tactic a Week" description="One tactic, one tool, one result. A free weekly email for small business owners who want more customers from Google, Maps and AI.">
+  <section class="section section--peach">
+    <div class="container nl">
+      <p class="eyebrow">Free weekly email</p>
+      <h1>One tactic. One tool. One result.</h1>
+      <p class="lead">The Rankindle newsletter for business owners, freelancers and small agencies who want more customers from search. Five minutes to read, something to do today.</p>
+      <NewsletterForm button="Subscribe free" source="newsletter-page" center />
+      <p class="small muted">Unsubscribe anytime. We never share your email.</p>
+      <p class="status" id="nl-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="container section">
+    <div class="grid grid--3">
+      <div class="card"><span class="icon-chip icon-chip--peach"><Icon name="bulb" /></span><span class="card__title">One tactic</span><span class="card__text">A single, specific thing to try this week, with the steps.</span></div>
+      <div class="card"><span class="icon-chip icon-chip--peach"><Icon name="tool" /></span><span class="card__title">One tool</span><span class="card__text">A free or paid tool we actually use, and how to use it.</span></div>
+      <div class="card"><span class="icon-chip icon-chip--peach"><Icon name="trend" /></span><span class="card__title">One result</span><span class="card__text">A real result from a client or one of our own sites.</span></div>
+    </div>
+    <div class="placeholder sample">[PLACEHOLDER: sample issue preview, added after issue #1 is sent]</div>
+  </section>
+</BaseLayout>
+<script>
+  const q = new URLSearchParams(location.search);
+  const el = document.getElementById('nl-status');
+  if (el && q.has('subscribed')) el.textContent = 'You\u2019re in. Check your inbox to confirm.';
+  if (el && q.has('error')) el.textContent = 'Something went wrong. Please try again.';
+</script>
+<style>
+  .nl { max-width: 760px; text-align: center; display: flex; flex-direction: column; gap: 18px; align-items: center; padding-block: 24px; }
+  .nl h1 { font-size: var(--fs-hero); line-height: 1.04; }
+  .nl :global(form) { width: 100%; }
+  .small { font-size: 0.875rem; }
+  .status { font-weight: 600; color: var(--success-ink); }
+  .sample { margin-top: 28px; text-align: center; }
+</style>

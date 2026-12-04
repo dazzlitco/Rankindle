@@ -1,0 +1,44 @@
+/* Rankindle design tokens — BUILD_BRIEF.md §4 */
+:root {
+  --ink: #0f172a;
+  --ink-2: #1e293b;
+  --ink-3: #334155;
+  --slate-700: #334155;
+  --slate-600: #475569;
+  --slate-300: #cbd5e1;
+  --line: #e2e8f0;
+  --surface: #f8fafc;
+  --white: #ffffff;
+  --spark: #ff6a1a;      /* flame orange — never behind white text */
+  --action: #c2410c;     /* buttons/links that carry white text */
+  --action-hover: #9a3412;
+  --peach: #fff1e8;
+  --success: #15803d;
+  --success-bg: #f0fdf4;
+  --success-ink: #14532d;
+  --info: #1d4ed8;
+  --info-ink: #1e3a8a;
+  --warn-bg: #fff7ed;
+  --warn-ink: #7c2d12;
+  --danger: #b91c1c;
+  --amber: #b45309;
+
+  --font-head: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-hero: clamp(2.5rem, 1.55rem + 3.7vw, 4rem);
+  --fs-h1: clamp(2.25rem, 1.7rem + 2.2vw, 3.25rem);
+  --fs-h2: clamp(1.75rem, 1.45rem + 1.1vw, 2.25rem);
+  --fs-lead: clamp(1.125rem, 1.02rem + 0.4vw, 1.25rem);
+
+  --container: 1200px;
+  --gutter: 24px;
+  --article: 760px;
+  --sidebar: 260px;
+  --section-y: clamp(48px, 3vw + 28px, 80px);
+
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-pill: 999px;
+  --control-h: 52px;
+}

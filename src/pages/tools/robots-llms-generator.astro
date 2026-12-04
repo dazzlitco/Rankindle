@@ -1,0 +1,78 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+const faqs = [
+  { q: 'Should I block AI crawlers?', a: 'Blocking AI search crawlers (like OAI-SearchBot or PerplexityBot) can stop those assistants from finding and recommending you. Blocking training-only crawlers is a separate choice. If you want AI visibility, keep search crawlers allowed.' },
+  { q: 'What is llms.txt?', a: 'llms.txt is a proposed plain-text file that points AI tools to your most important pages with short descriptions. It is new and not an official standard, but it is cheap to add.' },
+  { q: 'Where do these files go?', a: 'Both go in the root of your site: yourbusiness.com/robots.txt and yourbusiness.com/llms.txt.' },
+];
+---
+<ToolLayout slug="robots-llms-generator" title="Free robots.txt & llms.txt Generator" seoTitle="Free robots.txt & llms.txt Generator for Small Business Sites" description="Create a robots.txt and llms.txt file for your website. Choose which search and AI crawlers can read your site and point AI tools to your key pages." subtitle="Decide which search engines and AI crawlers can read your site, and point AI tools to your most important pages." guide={{ href: '/geo-vs-aeo-vs-seo/', title: 'GEO vs AEO vs SEO', text: 'How AI search changes what you publish.' }} faqs={faqs}>
+  <form slot="form" class="tool-form" id="gen" onsubmit="return false">
+    <div class="row">
+      <label>Site URL<input name="site" type="url" value="https://yourbusiness.com" /></label>
+      <label>Business name<input name="name" value="Your Business" /></label>
+    </div>
+    <label>Preset
+      <select name="preset">
+        <option value="open">Allow everything (recommended for most small businesses)</option>
+        <option value="no-training">Allow search and AI search, block AI training crawlers</option>
+        <option value="no-ai">Block all AI crawlers (not recommended if you want AI visibility)</option>
+      </select>
+    </label>
+    <label>Folders to keep out of search <span class="hint">(one per line, e.g. /wp-admin/ or /cart/)</span><textarea name="disallow">/wp-admin/</textarea></label>
+    <label>One-sentence summary for llms.txt<input name="summary" value="Licensed plumbers serving Austin, TX with 24/7 emergency repairs." /></label>
+    <label>Key pages for llms.txt <span class="hint">(one per line: Title | URL | short description)</span><textarea name="pages" rows="5">Services | https://yourbusiness.com/services/ | What we do and prices
+Emergency plumbing | https://yourbusiness.com/emergency/ | 24/7 call-outs and response times
+Contact | https://yourbusiness.com/contact/ | Phone, address and hours</textarea></label>
+  </form>
+  <div slot="results" class="out2">
+    <div class="result">
+      <div class="result__head"><span class="result__title">robots.txt</span><button type="button" class="btn btn--outline" data-copy="robots">Copy</button></div>
+      <div class="result__body"><pre class="codeout" id="robots" tabindex="0"></pre></div>
+    </div>
+    <div class="result">
+      <div class="result__head"><span class="result__title">llms.txt</span><button type="button" class="btn btn--outline" data-copy="llms">Copy</button></div>
+      <div class="result__body"><pre class="codeout" id="llms" tabindex="0"></pre></div>
+    </div>
+    <p class="status-msg" id="copied" role="status" aria-live="polite"></p>
+  </div>
+  <Fragment slot="guide">
+    <h2>robots.txt in plain English</h2>
+    <p>robots.txt tells crawlers which parts of your site they may read. It isn't a security tool: anything public can still be visited directly. Use it to keep crawlers out of admin, cart and search-result pages.</p>
+    <h2>Search crawlers vs AI training crawlers</h2>
+    <p>Some AI crawlers fetch pages to answer questions in real time (search). Others collect data to train models. The "block AI training" preset keeps search and AI search crawlers allowed while asking known training crawlers to stay out. Crawler names change, so review your file every few months.</p>
+    <h2>llms.txt</h2>
+    <p>llms.txt is a simple Markdown file that summarizes your site and links your most useful pages for AI tools. It's a proposal, not a standard yet, so treat it as a low-cost extra rather than a ranking factor.</p>
+  </Fragment>
+</ToolLayout>
+<script>
+  const form = document.getElementById('gen') as HTMLFormElement;
+  const TRAINING = ['GPTBot', 'Google-Extended', 'CCBot', 'ClaudeBot', 'anthropic-ai', 'Applebot-Extended', 'Bytespider', 'meta-externalagent'];
+  const AI_SEARCH = ['OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'Claude-SearchBot', 'Claude-User'];
+  function build() {
+    const f = new FormData(form);
+    const v = (k: string) => String(f.get(k) ?? '').trim();
+    let site = v('site').replace(/\/+$/, '');
+    const dis = v('disallow').split('\n').map((s) => s.trim()).filter(Boolean);
+    const preset = v('preset');
+    const lines = ['User-agent: *', ...(dis.length ? dis.map((d) => `Disallow: ${d}`) : ['Disallow:']), ''];
+    const block = preset === 'no-training' ? TRAINING : preset === 'no-ai' ? [...TRAINING, ...AI_SEARCH] : [];
+    block.forEach((b) => lines.push(`User-agent: ${b}`, 'Disallow: /', ''));
+    if (site) lines.push(`Sitemap: ${site}/sitemap.xml`);
+    document.getElementById('robots')!.textContent = lines.join('\n');
+    const pages = v('pages').split('\n').map((l) => l.split('|').map((s) => s.trim())).filter((p) => p[0] && p[1]);
+    const llms = [`# ${v('name') || 'Your Business'}`, '', `> ${v('summary')}`, '', '## Key pages', '', ...pages.map(([t, u, d]) => `- [${t}](${u})${d ? `: ${d}` : ''}`)];
+    document.getElementById('llms')!.textContent = llms.join('\n');
+  }
+  form.addEventListener('input', build);
+  build();
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+    const msg = document.getElementById('copied')!;
+    try { await navigator.clipboard.writeText(document.getElementById(b.dataset.copy!)!.textContent || ''); msg.textContent = `${b.dataset.copy}.txt copied.`; }
+    catch { msg.textContent = 'Select the text and copy it manually.'; }
+  }));
+</script>
+<style>
+  .out2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 18px; }
+  .out2 .status-msg { grid-column: 1 / -1; }
+</style>

@@ -1,0 +1,30 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { breadcrumbSchema } from '../lib/schema';
+
+interface Props { title: string; description: string; h1?: string; lead?: string; noindex?: boolean; schema?: Record<string, unknown>[]; wide?: boolean }
+const { title, description, h1 = title, lead, noindex, schema = [], wide = false } = Astro.props;
+const crumbs = [{ label: 'Home', href: '/' }, { label: h1 }];
+---
+<BaseLayout title={title} description={description} noindex={noindex} schema={[...schema, breadcrumbSchema(Astro.site, crumbs)]}>
+  <section class="page-head">
+    <div class="container"><div class="page-head__inner">
+      <Breadcrumbs items={crumbs} />
+      <h1>{h1}</h1>
+      {lead && <p class="lead">{lead}</p>}
+    </div></div>
+  </section>
+  <div class:list={['container page-body', { wide }]}>
+    <div class:list={[{ prose: !wide }]}>
+      <slot />
+    </div>
+  </div>
+</BaseLayout>
+<style>
+  .page-head { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .page-head__inner { padding-block: 48px; display: flex; flex-direction: column; gap: 16px; max-width: 860px; }
+  .page-head h1 { font-size: var(--fs-h1); letter-spacing: -0.025em; }
+  .page-body { padding-block: 48px 80px; }
+  .page-body:not(.wide) > div { max-width: var(--article); }
+</style>

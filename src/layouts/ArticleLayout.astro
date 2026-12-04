@@ -1,0 +1,193 @@
+---
+// BUILD_BRIEF.md §6.2 — article template (design-reference/Article.png)
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import KeyTakeaways from '../components/mdx/KeyTakeaways.astro';
+import LeadMagnet from '../components/mdx/LeadMagnet.astro';
+import FAQ from '../components/mdx/FAQ.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import { getEntry } from 'astro:content';
+import { categoryById, TOOLS, dazzlit } from '../data/site';
+import { fmtDate, getPosts, postUrl, type Post } from '../lib/posts';
+import { breadcrumbSchema, faqSchema, personSchema, abs } from '../lib/schema';
+
+interface Props { post: Post; headings: { depth: number; slug: string; text: string }[]; minutes: number }
+const { post, headings, minutes } = Astro.props;
+const d = post.data;
+const cat = categoryById(d.category);
+const author = (await getEntry('authors', d.author))!.data;
+const updated = d.updated ?? d.published;
+const tool = TOOLS.find((t) => t.slug === (d.relatedTool ?? 'page-speed-checker')) ?? TOOLS[3];
+const isPlaybook = d.type === 'playbook';
+const crumbs = [{ label: 'Home', href: '/' }, { label: cat.name, href: cat.href }, { label: d.title }];
+const toc = headings.filter((h) => h.depth === 2);
+const related = (await getPosts()).filter((p) => p.data.category === d.category && p.id !== post.id).slice(0, 3);
+
+const url = abs(Astro.site, postUrl(post));
+const schema: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    '@id': `${url}#article`,
+    headline: d.title,
+    description: d.description,
+    datePublished: d.published.toISOString(),
+    dateModified: updated.toISOString(),
+    mainEntityOfPage: url,
+    image: abs(Astro.site, '/og-default.png'),
+    author: personSchema(Astro.site, author),
+    publisher: { '@id': `${Astro.site}#organization` },
+    articleSection: cat.name,
+    inLanguage: 'en',
+  },
+  breadcrumbSchema(Astro.site, crumbs),
+  ...(d.faqs.length ? [faqSchema(d.faqs)] : []),
+];
+---
+<BaseLayout title={d.seoTitle ?? d.title} description={d.description} type="article" schema={schema} publishedTime={d.published} modifiedTime={updated} draft={d.draft}>
+  <section class="art-head">
+    <div class="container art-head__grid">
+      <div class="art-head__text">
+        <Breadcrumbs items={crumbs} />
+        {isPlaybook && <span class="playbook">Industry playbook</span>}
+        <h1>{d.title}</h1>
+        <p class="lead">{d.promise}</p>
+        <div class="chip">
+          <span class="avatar" aria-hidden="true">AJ</span>
+          <span>By <a href="/author/anjam-javed/" rel="author">{author.name}</a></span>
+          <span aria-hidden="true">·</span>
+          <span>Updated <time datetime={updated.toISOString()}>{fmtDate(updated)}</time></span>
+          <span aria-hidden="true">·</span>
+          <span>{minutes} min read</span>
+        </div>
+      </div>
+      <div class="art-head__art ph-box" style={`background:${cat.tint}`}>[Custom hero illustration: {cat.name}]</div>
+    </div>
+  </section>
+
+  <div class="container art-body">
+    <aside class="art-side">
+      <nav class="toc" aria-label="Contents" data-toc>
+        <p class="toc__title">Contents</p>
+        <ol>
+          {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+          {d.faqs.length > 0 && <li><a href="#faq">FAQ</a></li>}
+        </ol>
+      </nav>
+      <div class="tool-cta">
+        <strong>{tool.status === 'live' ? `Try the free ${tool.name}` : `${tool.name} (coming soon)`}</strong>
+        <span>{tool.short}</span>
+        <a href={tool.status === 'live' ? `/tools/${tool.slug}/` : '/tools/#coming-soon'} class="btn btn--spark">{tool.status === 'live' ? 'Use it free' : 'Get notified'}</a>
+      </div>
+    </aside>
+
+    <article class="prose" data-article>
+      {d.affiliate && (
+        <p class="disclosure">Some links in this guide are affiliate links. We only recommend tools we use. <a href="/affiliate-disclosure/">Disclosure</a></p>
+      )}
+      <KeyTakeaways items={d.takeaways} />
+      <slot />
+      {d.leadMagnet && <LeadMagnet {...d.leadMagnet} />}
+      <FAQ items={d.faqs} />
+
+      <div class="author-box">
+        <span class="author-box__photo ph-box">[Photo]</span>
+        <div>
+          <p class="author-box__name">{author.name}</p>
+          <p>{author.shortBio} <a href="/editorial-policy/">How we test</a></p>
+        </div>
+      </div>
+
+      {related.length > 0 && (
+        <nav class="more" aria-label={`More ${cat.name} guides`}>
+          <p class="more__title">More {cat.name} guides</p>
+          <ul>{related.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
+          <a href={cat.href} class="more__hub">All {cat.name} guides →</a>
+        </nav>
+      )}
+
+      <div class="end-ctas">
+        <div class="end-cta end-cta--peach">
+          <p class="end-cta__title">Get one tactic a week</p>
+          <p>The Rankindle newsletter. Free.</p>
+          <NewsletterForm button="Subscribe" source={`article:${post.id}`} />
+        </div>
+        <div class="end-cta end-cta--dark">
+          <p class="end-cta__title">Want us to do it for you?</p>
+          <p>The Dazzlit team can run your SEO and AI visibility.</p>
+          <a href={dazzlit('article-end')} class="btn btn--spark">Get a free audit</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</BaseLayout>
+
+<script>
+  // Build the contents list from the rendered h2s (includes chapter headers) and highlight the current section.
+  const nav = document.querySelector('[data-toc] ol');
+  const heads = Array.from(document.querySelectorAll<HTMLElement>('[data-article] h2[id]'));
+  if (nav && heads.length) {
+    nav.innerHTML = '';
+    heads.forEach((h) => {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = `#${h.id}`;
+      a.textContent = h.textContent;
+      li.appendChild(a);
+      nav.appendChild(li);
+    });
+    const links = Array.from(nav.querySelectorAll('a'));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) links.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === `#${e.target.id}`));
+      });
+    }, { rootMargin: '0px 0px -70% 0px' });
+    heads.forEach((h) => io.observe(h));
+  }
+</script>
+
+<style>
+  .art-head { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .art-head__grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; padding-block: 48px 56px; }
+  .art-head__text { display: flex; flex-direction: column; gap: 18px; }
+  .art-head h1 { font-size: var(--fs-h1); line-height: 1.06; letter-spacing: -0.025em; }
+  .playbook { align-self: flex-start; background: var(--ink); color: #fff; font-size: 0.8125rem; font-weight: 600; padding: 6px 10px; border-radius: 6px; }
+  .chip { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; font-size: 0.875rem; color: var(--slate-600); }
+  .chip a { font-weight: 600; }
+  .avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--slate-300); display: inline-flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 600; color: var(--ink-3); }
+  .art-head__art { min-height: 300px; border-radius: var(--r-lg); color: var(--ink-3); }
+  .art-body { display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start; padding-block: 48px 80px; }
+  .art-side { flex: 0 1 var(--sidebar); display: flex; flex-direction: column; gap: 24px; position: sticky; top: 24px; }
+  .toc { border: 1px solid var(--line); border-radius: var(--r-md); padding: 22px; }
+  .toc__title { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate-600); }
+  .toc ol { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 4px; counter-reset: toc; }
+  .toc :global(a) { display: block; padding: 4px 0; color: var(--slate-600); font-size: 0.9375rem; line-height: 1.4; }
+  .toc :global(a:hover), .toc :global(a.active) { color: var(--ink); font-weight: 600; }
+  .tool-cta { background: var(--ink); color: #fff; border-radius: var(--r-md); padding: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .tool-cta strong { font-family: var(--font-head); font-size: 1.1875rem; line-height: 1.25; }
+  .tool-cta span { font-size: 0.875rem; color: var(--slate-300); line-height: 1.5; }
+  .prose { flex: 999 1 560px; min-width: 0; max-width: var(--article); }
+  .disclosure { font-size: 0.8125rem !important; color: var(--slate-600); background: var(--surface); padding: 10px 14px; border-radius: var(--r-sm); line-height: 1.5 !important; }
+  .author-box { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; background: var(--surface); border-radius: 16px; padding: 26px; margin-top: 16px; font-size: 1rem !important; line-height: 1.6; }
+  .author-box__photo { flex: 0 0 80px; width: 80px; height: 80px; border-radius: 50%; font-size: 0.8125rem; padding: 0; }
+  .author-box > div { flex: 1 1 300px; }
+  .author-box p { margin: 0 !important; font-size: 1rem !important; }
+  .author-box__name { font-family: var(--font-head); font-weight: 800; font-size: 1.25rem !important; color: var(--ink); }
+  .more { border-top: 1px solid var(--line); padding-top: 20px; }
+  .more__title { font-family: var(--font-head); font-weight: 800; font-size: 1.25rem !important; color: var(--ink); margin: 0 0 8px !important; }
+  .more ul { margin: 0 0 8px; }
+  .more__hub { font-weight: 600; font-size: 1rem; }
+  .end-ctas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+  .end-cta { border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px; font-size: 1rem !important; }
+  .end-cta p { margin: 0 !important; font-size: 1rem !important; line-height: 1.5 !important; }
+  .end-cta--peach { background: var(--peach); }
+  .end-cta--dark { background: var(--ink); color: var(--slate-300); align-items: flex-start; }
+  .end-cta__title { font-family: var(--font-head); font-weight: 800; font-size: 1.25rem !important; color: var(--ink); }
+  .end-cta--dark .end-cta__title { color: #fff; }
+  @media (max-width: 900px) {
+    .art-head__grid { grid-template-columns: 1fr; gap: 28px; padding-block: 32px 40px; }
+    .art-head__art { min-height: 180px; }
+    .art-side { position: static; flex-basis: 100%; }
+    .art-body { gap: 32px; }
+  }
+</style>

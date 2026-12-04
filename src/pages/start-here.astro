@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import GuideCard from '../components/GuideCard.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import { CATEGORIES } from '../data/site';
+import { getPosts } from '../lib/posts';
+
+const posts = await getPosts();
+const pick = (ids: string[]) => ids.map((id) => posts.find((p) => p.id === id)).filter((p) => p !== undefined);
+const paths = [
+  { id: 'owners', title: 'I run a local business', text: 'Get more calls from Google, Maps and AI, without becoming an SEO expert.', ids: ['local-seo-guide', 'google-business-profile-optimization', 'how-to-get-more-google-reviews', 'get-recommended-by-chatgpt'] },
+  { id: 'pros', title: 'I’m a freelancer or small agency', text: 'Checklists, comparisons and AI search tactics to get results for clients.', ids: ['small-business-seo-checklist', 'rank-in-google-maps-3-pack', 'geo-vs-aeo-vs-seo', 'semrush-vs-se-ranking'] },
+  { id: 'new', title: 'I’m new to SEO', text: 'The basics, in plain English, with realistic timelines.', ids: ['small-business-seo-checklist', 'how-long-does-seo-take', 'seo-vs-ppc', 'seo-pricing'] },
+].map((p) => ({ ...p, posts: pick(p.ids) }));
+---
+<BaseLayout title="Start Here: SEO for Small Businesses" description="New to Rankindle? Pick your path: local business owner, freelancer or agency, or new to SEO, and start with the right guides.">
+  <section class="head">
+    <div class="container head__inner">
+      <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Start Here' }]} />
+      <h1>Start here</h1>
+      <p class="lead">Pick the path that fits you. Each one starts with the guides that make the biggest difference first.</p>
+      <nav class="jump" aria-label="Paths">{paths.map((p) => <a class="pill" href={`#${p.id}`}>{p.title}</a>)}</nav>
+    </div>
+  </section>
+  {paths.map((p) => (
+    <section class="container section path" id={p.id}>
+      <h2 class="h2">{p.title}</h2>
+      <p class="muted sub">{p.text}</p>
+      {p.posts.length ? <div class="grid grid--4">{p.posts.map((x) => <GuideCard post={x} />)}</div> : <div class="placeholder">Guides for this path are on the way.</div>}
+    </section>
+  ))}
+  <section class="section section--surface">
+    <div class="container">
+      <h2 class="h2">Browse by topic</h2>
+      <div class="grid grid--3 topics">
+        {CATEGORIES.map((c) => (
+          <a href={c.href} class="card"><span class="card__title">{c.name}</span><span class="card__text">{c.blurb}</span></a>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="section section--peach">
+    <div class="container band">
+      <h2 class="h2">Get one tactic every week</h2>
+      <NewsletterForm button="Subscribe free" source="start-here" center />
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  .head { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .head__inner { padding-block: 48px; display: flex; flex-direction: column; gap: 16px; }
+  .head h1 { font-size: var(--fs-h1); }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; }
+  .path + .path { padding-top: 0; }
+  .sub { margin: 8px 0 28px; }
+  .topics { margin-top: 28px; }
+  .band { max-width: 760px; text-align: center; display: flex; flex-direction: column; gap: 20px; align-items: center; }
+  .band :global(form) { width: 100%; }
+</style>

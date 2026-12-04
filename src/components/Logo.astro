@@ -1,0 +1,14 @@
+---
+interface Props { variant?: 'default' | 'reversed'; height?: number }
+const { variant = 'default', height = 34 } = Astro.props;
+const src = variant === 'reversed' ? '/brand/rankindle-logo-reversed.svg' : '/brand/rankindle-logo.svg';
+const width = Math.round((278.69 / 64) * height);
+---
+<a href="/" class="logo" aria-label="Rankindle home">
+  <img src={src} alt="Rankindle" width={width} height={height} />
+</a>
+<style>
+  .logo { display: inline-flex; align-items: center; flex: 0 0 auto; }
+  .logo img { width: auto; height: var(--logo-h, auto); }
+  @media (max-width: 600px) { .logo img { height: 28px; } }
+</style>

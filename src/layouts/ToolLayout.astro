@@ -1,0 +1,107 @@
+---
+// Tool page — BUILD_BRIEF.md §6.3, design-reference/Tool.png
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import FAQ from '../components/mdx/FAQ.astro';
+import { TOOLS, dazzlit } from '../data/site';
+import { breadcrumbSchema, faqSchema, abs } from '../lib/schema';
+import { guideHref } from '../lib/posts';
+
+interface Props {
+  slug: string;
+  title: string;          // H1
+  seoTitle: string;
+  description: string;
+  subtitle: string;
+  guide: { href: string; title: string; text: string };
+  faqs: { q: string; a: string }[];
+}
+const { slug, title, seoTitle, description, subtitle, guide, faqs } = Astro.props;
+const guideLink = await guideHref(guide.href);
+const crumbs = [{ label: 'Home', href: '/' }, { label: 'Free Tools', href: '/tools/' }, { label: title.replace(/^Free /, '') }];
+const others = TOOLS.filter((t) => t.status === 'live' && t.slug !== slug);
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: title,
+    description,
+    url: abs(Astro.site, `/tools/${slug}/`),
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    publisher: { '@id': `${Astro.site}#organization` },
+  },
+  breadcrumbSchema(Astro.site, crumbs),
+  ...(faqs.length ? [faqSchema(faqs)] : []),
+];
+---
+<BaseLayout title={seoTitle} description={description} schema={schema}>
+  <section class="tool-hero on-dark">
+    <div class="container tool-hero__inner">
+      <Breadcrumbs items={crumbs} />
+      <h1>{title}</h1>
+      <p class="sub">{subtitle}</p>
+      <div class="tool-card"><slot name="form" /></div>
+      <p class="note">Free · No signup needed</p>
+    </div>
+  </section>
+
+  <section class="container results-wrap">
+    <slot name="results" />
+    <div class="ctas">
+      <a href={guideLink} class="cta"><span class="cta__k">Fix it yourself</span><span class="cta__t">{guide.title}</span><span class="cta__x">{guide.text}</span></a>
+      <a href={dazzlit(`tool:${slug}`)} class="cta cta--dark"><span class="cta__k">Have experts fix it</span><span class="cta__t">Get a free audit from Dazzlit</span><span class="cta__x">We'll review your site and send a plan.</span></a>
+    </div>
+  </section>
+
+  <section class="container guide">
+    <div class="prose">
+      <slot name="guide" />
+      <FAQ items={faqs} />
+      <h2>Related free tools</h2>
+      <div class="pills">{others.map((t) => <a class="pill" href={`/tools/${t.slug}/`}>{t.name}</a>)}</div>
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  .tool-hero { background: var(--ink); color: #fff; }
+  .tool-hero__inner { max-width: 1000px; padding-block: 56px 64px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; }
+  .tool-hero h1 { color: #fff; font-size: var(--fs-h1); letter-spacing: -0.025em; }
+  .sub { font-size: var(--fs-lead); color: var(--slate-300); max-width: 660px; line-height: 1.6; }
+  .tool-card { width: 100%; background: #fff; color: var(--ink); border-radius: 16px; padding: 22px; text-align: left; }
+  .note { font-size: 0.875rem; color: var(--slate-300); }
+  .results-wrap { max-width: 1000px; padding-block: 48px 24px; display: flex; flex-direction: column; gap: 24px; }
+  .ctas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 18px; }
+  .cta { border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px; color: var(--ink); }
+  .cta:hover { border-color: var(--slate-300); color: var(--ink); }
+  .cta--dark { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .cta--dark:hover { color: #fff; background: var(--ink-2); }
+  .cta__k { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--action); }
+  .cta--dark .cta__k { color: var(--spark); }
+  .cta__t { font-family: var(--font-head); font-weight: 800; font-size: 1.25rem; }
+  .cta__x { font-size: 0.9375rem; color: var(--slate-600); }
+  .cta--dark .cta__x { color: var(--slate-300); }
+  .guide { max-width: 1000px; padding-block: 24px 80px; }
+  .guide .prose { max-width: var(--article); margin-inline: auto; }
+</style>
+<style is:global>
+  /* Shared tool UI */
+  .tool-form { display: grid; gap: 14px; }
+  .tool-form .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; }
+  .tool-form label, .lbl { display: flex; flex-direction: column; gap: 6px; font-size: 0.8125rem; font-weight: 600; color: var(--ink-3); }
+  .tool-form input, .tool-form select, .tool-form textarea { min-height: 48px; padding: 10px 14px; border: 1.5px solid var(--slate-300); border-radius: var(--r-sm); font-size: 1rem; font-weight: 400; color: var(--ink); background: #fff; }
+  .tool-form textarea { min-height: 96px; resize: vertical; font-family: inherit; }
+  .tool-form .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .hint { font-size: 0.8125rem; font-weight: 400; color: var(--slate-600); }
+  .result { border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
+  .result__head { padding: 20px 26px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+  .result__label { font-size: 0.8125rem; color: var(--slate-600); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; }
+  .result__title { font-family: var(--font-head); font-weight: 800; font-size: 1.375rem; }
+  .result__body { padding: 24px 26px; }
+  .score { background: var(--peach); color: var(--action-hover); padding: 8px 14px; border-radius: var(--r-pill); font-weight: 700; }
+  .codeout { background: var(--ink); color: #e2e8f0; border-radius: var(--r-md); padding: 18px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.875rem; line-height: 1.6; white-space: pre-wrap; word-break: break-word; max-height: 460px; overflow: auto; margin: 0; }
+  .status-msg { font-size: 0.9375rem; color: var(--slate-600); }
+  .status-msg.err { color: var(--danger); }
+  .ok { color: var(--success); } .warn { color: var(--amber); } .bad { color: var(--danger); }
+</style>

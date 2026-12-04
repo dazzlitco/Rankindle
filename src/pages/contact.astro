@@ -1,0 +1,13 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { dazzlit } from '../data/site';
+---
+<PageLayout title="Contact Rankindle" description="Contact Rankindle with questions, corrections, playbook requests or partnership ideas." h1="Contact" lead="Questions, corrections, playbook requests or partnerships.">
+  <p>The fastest way to reach us is by email: <a href="mailto:hello@rankindle.com">hello@rankindle.com</a> [PLACEHOLDER: confirm this mailbox once the domain email is set up].</p>
+  <ul>
+    <li><strong>Corrections:</strong> tell us the page and what's wrong. We fix errors quickly.</li>
+    <li><strong>Industry playbook requests:</strong> tell us your industry and country.</li>
+    <li><strong>Need SEO done for you?</strong> Contact the <a href={dazzlit('contact')}>Dazzlit team</a>.</li>
+  </ul>
+  <p>We don't accept paid guest posts or paid links.</p>
+</PageLayout>

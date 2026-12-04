@@ -1,0 +1,14 @@
+---
+interface Props { title: string; text: string; href: string; button?: string }
+const { title, text, href, button = 'Download free' } = Astro.props;
+---
+<div class="lm">
+  <div class="lm__text"><strong>{title}</strong><span>{text}</span></div>
+  <a href={href} class="btn btn--spark btn--lg">{button}</a>
+</div>
+<style>
+  .lm { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; background: var(--ink); color: #fff; border-radius: 16px; padding: 26px 28px; }
+  .lm__text { flex: 1 1 300px; display: flex; flex-direction: column; gap: 6px; }
+  .lm__text strong { font-family: var(--font-head); font-size: 1.375rem; color: #fff; line-height: 1.25; }
+  .lm__text span { color: var(--slate-300); font-size: 1rem; line-height: 1.5; }
+</style>

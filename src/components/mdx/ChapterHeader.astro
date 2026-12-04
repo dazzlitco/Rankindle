@@ -1,0 +1,19 @@
+---
+interface Props { n: number; title: string; id?: string }
+const { n, title, id } = Astro.props;
+const slug = id ?? title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+---
+<div class="chapter">
+  <span class="chapter__n" aria-hidden="true">{n}</span>
+  <span class="chapter__text">
+    <span class="chapter__label">Chapter {n}</span>
+    <h2 class="chapter__title" id={slug}>{title}</h2>
+  </span>
+</div>
+<style>
+  .chapter { display: flex; align-items: center; gap: 20px; min-height: 140px; padding: 24px 32px; margin-top: 24px; border-radius: 16px; background: var(--peach); scroll-margin-top: 24px; }
+  .chapter__n { font-family: var(--font-head); font-weight: 800; font-size: 3.5rem; line-height: 1; color: var(--action); }
+  .chapter__text { display: flex; flex-direction: column; gap: 2px; }
+  .chapter__label { font-size: 0.8125rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--action-hover); font-weight: 600; }
+  .chapter__title { font-size: clamp(1.5rem, 1.2rem + 1vw, 1.75rem) !important; margin: 0 !important; line-height: 1.2; }
+</style>

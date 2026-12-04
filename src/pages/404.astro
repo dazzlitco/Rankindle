@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CATEGORIES } from '../data/site';
+---
+<BaseLayout title="Page not found" description="The page you're looking for doesn't exist." noindex>
+  <section class="container section nf">
+    <p class="eyebrow">404</p>
+    <h1>We couldn't find that page.</h1>
+    <p class="lead">It may have moved. Try a search or one of these topics.</p>
+    <form action="/search/" method="get" class="inline-form">
+      <label for="nf-q" class="sr-only">Search Rankindle</label>
+      <input id="nf-q" class="field" type="search" name="q" placeholder="Search guides and tools" />
+      <button class="btn btn--primary btn--lg" type="submit">Search</button>
+    </form>
+    <div class="pills">{CATEGORIES.map((c) => <a class="pill" href={c.href}>{c.name}</a>)}</div>
+  </section>
+</BaseLayout>
+<style>
+  .nf { display: flex; flex-direction: column; gap: 20px; max-width: 760px; }
+  .nf h1 { font-size: var(--fs-h1); }
+  .nf form { max-width: 560px; }
+</style>

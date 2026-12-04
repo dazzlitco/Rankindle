@@ -1,0 +1,19 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+---
+<PageLayout title="Search Rankindle" description="Search Rankindle guides and free SEO tools." h1="Search" noindex wide>
+  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+  <div id="search"></div>
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', () => {
+      if (!window.PagefindUI) { document.getElementById('search').textContent = 'Search is available on the live site.'; return; }
+      const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: false });
+      const q = new URLSearchParams(location.search).get('q');
+      if (q) ui.triggerSearch(q);
+    });
+  </script>
+</PageLayout>
+<style is:global>
+  #search { --pagefind-ui-primary: #C2410C; --pagefind-ui-text: #0F172A; --pagefind-ui-border: #CBD5E1; --pagefind-ui-border-radius: 8px; --pagefind-ui-font: 'Inter Variable', system-ui, sans-serif; max-width: 760px; }
+</style>

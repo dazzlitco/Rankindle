@@ -1,0 +1,30 @@
+---
+import Icon from '../Icon.astro';
+interface Props { variant?: 'protip' | 'note' | 'example' | 'further' | 'tooltip'; title?: string }
+const { variant = 'note', title } = Astro.props;
+const meta = {
+  protip: { label: 'Pro tip:', icon: 'bulb' },
+  note: { label: 'Note:', icon: 'list' },
+  example: { label: 'Real example:', icon: 'trend' },
+  further: { label: 'Further reading:', icon: 'list' },
+  tooltip: { label: 'Tool tip:', icon: 'tool' },
+} as const;
+const m = meta[variant];
+---
+<div class:list={['callout', `callout--${variant}`]}>
+  <Icon name={m.icon} size={24} class="callout__icon" />
+  <div><strong>{title ?? m.label}</strong> <slot /></div>
+</div>
+<style>
+  .callout { display: flex; gap: 14px; padding: 20px 24px; border-radius: var(--r-md); font-size: 1.0625rem; line-height: 1.65; }
+  .callout :global(.callout__icon) { flex: 0 0 24px; margin-top: 3px; }
+  .callout :global(p) { display: inline; margin: 0; }
+  .callout--protip { background: var(--success-bg); }
+  .callout--protip strong, .callout--protip :global(.callout__icon) { color: var(--success-ink); }
+  .callout--example { background: var(--warn-bg); }
+  .callout--example strong, .callout--example :global(.callout__icon) { color: var(--warn-ink); }
+  .callout--note { background: var(--surface); }
+  .callout--further, .callout--tooltip { border: 1px solid var(--line); }
+  .callout--further strong, .callout--further :global(.callout__icon) { color: var(--info-ink); }
+  .callout--tooltip strong, .callout--tooltip :global(.callout__icon) { color: var(--ink); }
+</style>

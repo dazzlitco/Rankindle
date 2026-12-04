@@ -1,0 +1,41 @@
+---
+import Logo from './Logo.astro';
+import { FOOTER, dazzlit, SITE } from '../data/site';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container cols">
+    <div class="brand">
+      <Logo variant="reversed" height={32} />
+      <p>{SITE.tagline}</p>
+      <p class="small">From the team behind <a href={dazzlit('footer')} rel="noopener">Dazzlit</a>.</p>
+    </div>
+    {FOOTER.map((col) => (
+      <nav aria-label={col.title}>
+        <h2>{col.title}</h2>
+        <ul>
+          {col.links.map((l) => <li><a href={l.href === 'DAZZLIT' ? dazzlit('footer') : l.href}>{l.label}</a></li>)}
+        </ul>
+      </nav>
+    ))}
+  </div>
+  <div class="container legal">
+    <p>© {year} Rankindle. All rights reserved.</p>
+    <p><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <button type="button" class="linklike" data-consent-open>Cookie settings</button></p>
+  </div>
+</footer>
+<style>
+  .site-footer { background: var(--ink); color: var(--slate-300); font-size: 0.9375rem; }
+  .cols { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 32px; padding-block: 56px 40px; }
+  .brand { display: flex; flex-direction: column; gap: 14px; }
+  .small { font-size: 0.875rem; }
+  h2 { font-family: var(--font-body); font-size: 0.9375rem; font-weight: 600; color: #fff; margin-bottom: 12px; letter-spacing: 0; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  a { color: var(--slate-300); }
+  a:hover { color: #fff; }
+  .brand a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+  .legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 20px 32px; border-top: 1px solid #1e293b; font-size: 0.8125rem; }
+  .linklike { background: none; border: 0; padding: 0; color: var(--slate-300); cursor: pointer; font-size: inherit; }
+  .linklike:hover { color: #fff; }
+  @media (max-width: 860px) { .cols { grid-template-columns: 1fr 1fr; } .brand { grid-column: 1 / -1; } }
+</style>

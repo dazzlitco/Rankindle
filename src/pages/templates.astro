@@ -1,0 +1,17 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+const templates = [
+  { title: 'Google Business Profile Checklist', text: 'Every field and setting from the 27-point guide, in a Google Sheet.' },
+  { title: 'AI Visibility Tracker', text: 'Log the questions you ask AI assistants each month and who gets named.' },
+  { title: 'Local SEO Audit Template', text: 'A one-page audit for any local business site.' },
+];
+---
+<PageLayout title="Free SEO Templates and Checklists" description="Free SEO templates and checklists for small businesses: Google Business Profile, AI visibility tracking and local SEO audits." h1="Templates" lead="Free checklists and spreadsheets you can copy and use today." wide>
+  <div class="grid grid--3">
+    {templates.map((t) => (
+      <div class="card"><span class="card__title">{t.title}</span><span class="card__text">{t.text}</span><span class="card__link">Coming soon</span></div>
+    ))}
+  </div>
+  <p class="muted note">[PLACEHOLDER: link each template once the Google Sheets are created. New templates go out to newsletter subscribers first.]</p>
+</PageLayout>
+<style>.note { margin-top: 24px; }</style>

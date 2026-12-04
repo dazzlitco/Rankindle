@@ -1,0 +1,10 @@
+---
+import { INDUSTRIES } from '../data/site';
+import { getPosts } from '../lib/posts';
+const ids = new Set((await getPosts()).map((p) => p.id));
+---
+<div class="pills">
+  {INDUSTRIES.map((i) => (
+    <a class="pill" href={ids.has(i.slug) ? `/${i.slug}/` : '/industries/#request'}>SEO for {i.name}</a>
+  ))}
+</div>

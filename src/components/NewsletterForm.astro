@@ -1,0 +1,49 @@
+---
+// Posts to /api/subscribe (functions/api/subscribe.ts). Works without JS (form POST + redirect) and with JS (inline states).
+interface Props { button?: string; source?: string; variant?: 'light' | 'dark'; center?: boolean }
+const { button = 'Get the newsletter', source = 'site', variant = 'light', center = false } = Astro.props;
+const id = `nl-${Math.random().toString(36).slice(2, 8)}`;
+const turnstile = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
+---
+<form class:list={['nl', variant, { center }]} action="/api/subscribe" method="post" data-newsletter>
+  <label for={id} class="sr-only">Email address</label>
+  <input id={id} class="field" type="email" name="email" required autocomplete="email" placeholder="Your email address" />
+  <input type="hidden" name="source" value={source} />
+  <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company" tabindex="-1" autocomplete="off" /></label></div>
+  {turnstile && <div class="cf-turnstile" data-sitekey={turnstile} data-size="flexible" data-appearance="interaction-only"></div>}
+  <button type="submit" class:list={['btn btn--lg', variant === 'dark' ? 'btn--spark' : 'btn--primary']}>{button}</button>
+  <p class="nl__msg" role="status" aria-live="polite"></p>
+</form>
+{turnstile && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+<script>
+  document.querySelectorAll<HTMLFormElement>('[data-newsletter]').forEach((form) => {
+    if (form.dataset.bound) return;
+    form.dataset.bound = '1';
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const msg = form.querySelector<HTMLElement>('.nl__msg')!;
+      const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+      btn.disabled = true;
+      msg.textContent = 'Subscribing…';
+      try {
+        const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok) { msg.textContent = data.message || 'You’re in. Check your inbox to confirm.'; form.reset(); }
+        else msg.textContent = data.message || 'Something went wrong. Please try again.';
+      } catch {
+        msg.textContent = 'The newsletter isn’t connected yet on this preview. Please try again later.';
+      }
+      btn.disabled = false;
+    });
+  });
+</script>
+<style>
+  .nl { display: flex; flex-wrap: wrap; gap: 10px; max-width: 540px; }
+  .nl.center { margin-inline: auto; justify-content: center; }
+  .nl .field { flex: 1 1 250px; }
+  .nl.dark .field { border-color: transparent; }
+  .hp { position: absolute; left: -9999px; }
+  .nl__msg { flex: 1 1 100%; font-size: 0.875rem; min-height: 1.2em; }
+  .nl.dark .nl__msg { color: var(--slate-300); }
+  .cf-turnstile { flex: 1 1 100%; }
+</style>

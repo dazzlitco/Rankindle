@@ -1,0 +1,17 @@
+---
+import { categoryById } from '../data/site';
+import { postUrl, type Post } from '../lib/posts';
+interface Props { post: Post; headingLevel?: 'h2' | 'h3' }
+const { post, headingLevel: H = 'h3' } = Astro.props;
+const cat = categoryById(post.data.category);
+---
+<a href={postUrl(post)} class="guide">
+  <div class="guide__cover" style={`background:${cat.tint}`}><span class="badge">{cat.name}</span>{post.data.draft && <span class="badge badge--draft">Draft</span>}</div>
+  <H class="guide__title">{post.data.title}</H>
+</a>
+<style>
+  .guide { display: flex; flex-direction: column; gap: 14px; color: var(--ink); }
+  .guide:hover { color: var(--action); }
+  .guide__cover { height: 190px; border-radius: var(--r-md); display: flex; align-items: flex-end; gap: 8px; padding: 20px; }
+  .guide__title { font-family: var(--font-head); font-weight: 800; font-size: 1.375rem; line-height: 1.25; color: inherit; margin: 0; }
+</style>

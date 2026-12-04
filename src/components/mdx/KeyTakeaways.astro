@@ -1,0 +1,15 @@
+---
+interface Props { items: string[] }
+const { items } = Astro.props;
+---
+{items.length > 0 && (
+  <aside class="takeaways" aria-label="Key takeaways">
+    <p class="takeaways__title">Key takeaways</p>
+    <ul>{items.map((t) => <li>{t}</li>)}</ul>
+  </aside>
+)}
+<style>
+  .takeaways { border: 2px solid var(--ink); border-radius: 16px; padding: 24px 28px; }
+  .takeaways__title { font-family: var(--font-head); font-weight: 800; font-size: 1.25rem; color: var(--ink); }
+  ul { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 6px; font-size: 1.0625rem; }
+</style>

@@ -1,0 +1,27 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { getEntry } from 'astro:content';
+import { dazzlit } from '../data/site';
+import { personSchema } from '../lib/schema';
+const a = (await getEntry('authors', 'anjam-javed'))!.data;
+const schema = [{ '@context': 'https://schema.org', '@type': 'AboutPage', mainEntity: personSchema(Astro.site, a) }];
+---
+<PageLayout title="About Rankindle and Anjam Javed" description="Rankindle is written by Anjam Javed, founder of the Dazzlit marketing agency. Every tactic is tested on real business sites first." h1="About Rankindle" lead="SEO and AI search playbooks for small businesses, tested on real sites before they're published." schema={schema}>
+  <div class="ph-box photo">[Photo of Anjam Javed]</div>
+  <h2>Hi, I'm Anjam.</h2>
+  <p>I run <a href={dazzlit('about')}>Dazzlit</a>, a marketing agency, and my own lead-generation sites for local businesses. Rankindle is where I write down what actually works, so small business owners, freelancers and small agencies can use it too.</p>
+  <p>{a.bio}</p>
+  <h2>Why Rankindle exists</h2>
+  <p>Most SEO advice is written for big brands with big budgets. Small businesses have different problems: getting into the map pack, earning reviews, and now being the business that AI assistants recommend. Rankindle focuses on those problems.</p>
+  <h2>How we work</h2>
+  <ul>
+    <li>Every tactic is tested on real client or owned sites before we recommend it.</li>
+    <li>We show real screenshots and results, and say clearly when something is our opinion.</li>
+    <li>We only review tools we use. Some links are affiliate links; see our <a href="/affiliate-disclosure/">disclosure</a>.</li>
+    <li>Guides are updated when things change, and the "Updated" date only changes when the content does.</li>
+  </ul>
+  <p>Read the full <a href="/editorial-policy/">editorial policy and how we test</a>.</p>
+  <h2>Work with us</h2>
+  <p>Prefer to have it done for you? The <a href={dazzlit('about')}>Dazzlit team</a> runs SEO and AI visibility for small businesses. You can also connect with me on <a href="https://www.linkedin.com/in/anjamjaved/" rel="me">LinkedIn</a>.</p>
+</PageLayout>
+<style>.photo { height: 320px; max-width: 420px; }</style>

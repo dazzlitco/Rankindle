@@ -1,0 +1,96 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+const faqs = [
+  { q: 'What are Core Web Vitals?', a: 'Three measurements Google uses for page experience: Largest Contentful Paint (how fast the main content shows), Interaction to Next Paint (how fast the page reacts) and Cumulative Layout Shift (how much things jump around).' },
+  { q: 'Why are the field and lab results different?', a: 'Field data comes from real Chrome users over the last 28 days. Lab data is a single test run on a simulated device. Google uses field data for rankings when there is enough of it.' },
+  { q: 'Does page speed affect rankings?', a: 'It is a small ranking factor, but a slow site loses visitors and calls. For small businesses, the bigger win is usually conversions.' },
+];
+---
+<ToolLayout slug="page-speed-checker" title="Free Page Speed Checker" seoTitle="Free Page Speed Checker: Core Web Vitals in Plain English" description="Check your website's speed and Core Web Vitals on mobile and desktop, with plain-English explanations of what to fix first." subtitle="Check your site's speed and Core Web Vitals, explained in plain English." guide={{ href: '/small-business-seo-checklist/', title: 'The Small Business SEO Checklist', text: 'Speed is one item. Work through the rest.' }} faqs={faqs}>
+  <form slot="form" class="tool-form" id="psi">
+    <div class="row">
+      <label class="wide">Website URL<input name="url" id="url" type="url" required placeholder="https://yourbusiness.com" /></label>
+      <label>Device<select name="strategy"><option value="mobile">Mobile</option><option value="desktop">Desktop</option></select></label>
+    </div>
+    <div class="actions"><button type="submit" class="btn btn--primary btn--lg">Check speed</button><span class="status-msg" id="msg" role="status" aria-live="polite"></span></div>
+  </form>
+  <div slot="results" class="result" id="result" hidden>
+    <div class="result__head"><span><span class="result__label">Results</span><br /><span class="result__title" id="r-url"></span></span><span class="score" id="r-score"></span></div>
+    <div class="cells" id="cells"></div>
+    <div class="result__body"><p class="hint" id="r-note"></p></div>
+  </div>
+  <Fragment slot="guide">
+    <h2>What the numbers mean</h2>
+    <ul>
+      <li><strong>Largest Contentful Paint (LCP):</strong> how long until the main content appears. Good is under 2.5 seconds.</li>
+      <li><strong>Interaction to Next Paint (INP):</strong> how quickly the page reacts to taps and clicks. Good is under 200 milliseconds.</li>
+      <li><strong>Cumulative Layout Shift (CLS):</strong> how much the layout jumps while loading. Good is under 0.1.</li>
+    </ul>
+    <h2>The usual fixes for small business sites</h2>
+    <ul>
+      <li>Compress and resize images, and use modern formats like WebP or AVIF.</li>
+      <li>Remove plugins, widgets and scripts you don't use, especially chat widgets and sliders.</li>
+      <li>Use good hosting with a CDN, and turn on caching.</li>
+      <li>Set width and height on images and embeds so the layout doesn't jump.</li>
+    </ul>
+    <p>Results come from Google's PageSpeed Insights. Lab scores change a little between runs, so test two or three times before deciding.</p>
+  </Fragment>
+</ToolLayout>
+<script>
+  const $ = (id: string) => document.getElementById(id)!;
+  const form = $('psi') as HTMLFormElement;
+  const pre = new URLSearchParams(location.search).get('url');
+  if (pre) ($('url') as HTMLInputElement).value = pre;
+  type Metric = { label: string; value: string; rating: 'ok' | 'warn' | 'bad' | ''; note: string };
+  const rate = (v: number, good: number, poor: number): Metric['rating'] => (v <= good ? 'ok' : v <= poor ? 'warn' : 'bad');
+  const words = { ok: 'Good', warn: 'Needs work', bad: 'Poor', '': '' };
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = new FormData(form);
+    let url = String(f.get('url') || '').trim();
+    if (!/^https?:\/\//.test(url)) url = `https://${url}`;
+    const msg = $('msg'); msg.className = 'status-msg'; msg.textContent = 'Testing… this takes about 20 to 40 seconds.';
+    $('result').hidden = true;
+    try {
+      const res = await fetch(`/api/pagespeed?url=${encodeURIComponent(url)}&strategy=${f.get('strategy')}`);
+      const d = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(d.message || 'unavailable');
+      const m: Metric[] = [];
+      const field = d.field || {};
+      if (field.lcp != null) m.push({ label: 'LCP (real users)', value: `${(field.lcp / 1000).toFixed(1)} s`, rating: rate(field.lcp, 2500, 4000), note: 'Main content load time' });
+      if (field.inp != null) m.push({ label: 'INP (real users)', value: `${field.inp} ms`, rating: rate(field.inp, 200, 500), note: 'Response to taps and clicks' });
+      if (field.cls != null) m.push({ label: 'CLS (real users)', value: (field.cls / 100).toFixed(2), rating: rate(field.cls / 100, 0.1, 0.25), note: 'Layout jumping' });
+      const lab = d.lab || {};
+      if (lab.lcp != null) m.push({ label: 'LCP (lab test)', value: `${(lab.lcp / 1000).toFixed(1)} s`, rating: rate(lab.lcp, 2500, 4000), note: 'Simulated device' });
+      if (lab.tbt != null) m.push({ label: 'Total Blocking Time', value: `${Math.round(lab.tbt)} ms`, rating: rate(lab.tbt, 200, 600), note: 'Main thread busy time' });
+      if (lab.cls != null) m.push({ label: 'CLS (lab test)', value: lab.cls.toFixed(2), rating: rate(lab.cls, 0.1, 0.25), note: 'Simulated device' });
+      $('r-url').textContent = d.url || url;
+      $('r-score').textContent = d.score != null ? `Performance: ${d.score}/100` : '';
+      const cells = $('cells'); cells.innerHTML = '';
+      m.forEach((x) => {
+        const c = document.createElement('div'); c.className = 'cell';
+        c.innerHTML = '<span class="cell__l"></span><span class="cell__v"></span><span class="cell__r"></span><span class="cell__n"></span>';
+        c.querySelector('.cell__l')!.textContent = x.label;
+        c.querySelector('.cell__v')!.textContent = x.value;
+        const r = c.querySelector('.cell__r')!; r.textContent = words[x.rating]; r.className = `cell__r ${x.rating}`;
+        c.querySelector('.cell__n')!.textContent = x.note;
+        cells.appendChild(c);
+      });
+      $('r-note').textContent = field.lcp == null ? 'Not enough real-user data for this page yet, so only lab results are shown.' : 'Real-user data covers the last 28 days of Chrome visits.';
+      $('result').hidden = false; msg.textContent = '';
+    } catch {
+      msg.className = 'status-msg err';
+      msg.textContent = 'The speed checker is temporarily unavailable. Try again later, or run the test on Google PageSpeed Insights.';
+    }
+  });
+</script>
+<style>
+  .wide { grid-column: span 2; }
+  @media (max-width: 640px) { .wide { grid-column: auto; } }
+  .cells { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); border-bottom: 1px solid var(--line); }
+  .cells :global(.cell) { padding: 20px 26px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px; }
+  .cells :global(.cell__l) { font-weight: 600; }
+  .cells :global(.cell__v) { font-family: var(--font-head); font-weight: 800; font-size: 1.75rem; }
+  .cells :global(.cell__r) { font-weight: 700; font-size: 0.875rem; }
+  .cells :global(.cell__n) { color: var(--slate-600); font-size: 0.875rem; }
+</style>

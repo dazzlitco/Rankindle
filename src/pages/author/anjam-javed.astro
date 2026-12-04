@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import { getEntry } from 'astro:content';
+import { getPosts } from '../../lib/posts';
+import { personSchema } from '../../lib/schema';
+import { dazzlit } from '../../data/site';
+const a = (await getEntry('authors', 'anjam-javed'))!.data;
+const posts = (await getPosts()).filter((p) => p.data.author === 'anjam-javed');
+const schema = [{ '@context': 'https://schema.org', '@type': 'ProfilePage', mainEntity: personSchema(Astro.site, a) }];
+---
+<BaseLayout title={`${a.name}, ${a.role}`} description={a.shortBio} schema={schema}>
+  <section class="head">
+    <div class="container head__grid">
+      <div class="ph-box photo">[Photo]</div>
+      <div class="head__text">
+        <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: a.name }]} />
+        <h1>{a.name}</h1>
+        <p class="role">{a.role}</p>
+        <p class="lead">{a.shortBio}</p>
+        <p class="links"><a href="https://www.linkedin.com/in/anjamjaved/" rel="me">LinkedIn</a> · <a href={dazzlit('author')}>Dazzlit</a> · <a href="/about/">Full story</a></p>
+      </div>
+    </div>
+  </section>
+  <section class="container section">
+    <h2 class="h2">Guides by {a.name}</h2>
+    <div class="grid grid--3 list">{posts.map((p) => <GuideCard post={p} />)}</div>
+  </section>
+</BaseLayout>
+<style>
+  .head { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .head__grid { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; padding-block: 48px; }
+  .photo { width: 160px; height: 160px; border-radius: 50%; flex: 0 0 160px; }
+  .head__text { flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px; }
+  .head h1 { font-size: var(--fs-h1); }
+  .role { font-weight: 600; color: var(--action); }
+  .list { margin-top: 28px; gap: 28px; }
+</style>

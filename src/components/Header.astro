@@ -1,0 +1,97 @@
+---
+import Logo from './Logo.astro';
+import Icon from './Icon.astro';
+import { NAV, CATEGORIES } from '../data/site';
+import { getPosts, postUrl } from '../lib/posts';
+
+const posts = await getPosts();
+const mega = CATEGORIES.map((c) => ({
+  ...c,
+  top: posts.filter((p) => p.data.category === c.id).sort((a, b) => Number(b.data.featured) - Number(a.data.featured)).slice(0, 3),
+}));
+const path = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="container bar">
+    <Logo />
+    <nav class="nav" aria-label="Main">
+      <ul>
+        {NAV.map((item) => item.mega ? (
+          <li class="has-mega">
+            <details class="mega" data-mega>
+              <summary>Learn <Icon name="chevron" size={16} /></summary>
+              <div class="mega__panel">
+                <div class="container mega__grid">
+                  {mega.map((c) => (
+                    <div class="mega__col">
+                      <a class="mega__cat" href={c.href}>{c.name}</a>
+                      <ul>
+                        {c.top.map((p) => <li><a href={postUrl(p)}>{p.data.title}</a></li>)}
+                      </ul>
+                    </div>
+                  ))}
+                  <div class="mega__foot"><a href="/start-here/">New to SEO? Start here →</a></div>
+                </div>
+              </div>
+            </details>
+          </li>
+        ) : (
+          <li><a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>{item.label}</a></li>
+        ))}
+      </ul>
+    </nav>
+    <a href="/tools/page-speed-checker/" class="btn btn--primary cta">Free SEO Check</a>
+    <details class="mnav">
+      <summary aria-label="Open menu"><Icon name="menu" size={24} /></summary>
+      <div class="mnav__panel">
+        <ul>
+          <li><a href="/start-here/">Start Here</a></li>
+          {CATEGORIES.map((c) => <li><a href={c.href}>{c.name}</a></li>)}
+          {NAV.filter((n) => !n.mega).map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+        </ul>
+        <a href="/tools/page-speed-checker/" class="btn btn--primary btn--lg">Free SEO Check</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<script>
+  // Close the Learn menu on outside click or Escape
+  const mega = document.querySelector<HTMLDetailsElement>('[data-mega]');
+  if (mega) {
+    document.addEventListener('click', (e) => { if (mega.open && !mega.contains(e.target as Node)) mega.open = false; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && mega.open) { mega.open = false; mega.querySelector('summary')?.focus(); } });
+  }
+</script>
+
+<style>
+  .site-header { position: relative; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+  .bar { display: flex; align-items: center; gap: 28px; min-height: 72px; }
+  .nav { flex: 1 1 auto; }
+  .nav > ul { list-style: none; display: flex; gap: 6px; margin: 0; padding: 0; align-items: center; }
+  .nav a, .nav summary { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 10px; font-weight: 500; font-size: 0.9375rem; color: var(--ink); border-radius: 6px; cursor: pointer; list-style: none; }
+  .nav summary::-webkit-details-marker { display: none; }
+  .nav a:hover, .nav summary:hover, .nav a[aria-current='page'] { color: var(--action); }
+  .mega[open] summary { color: var(--action); }
+  .mega[open] summary :global(svg) { transform: rotate(180deg); }
+  .mega__panel { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); box-shadow: 0 18px 40px rgba(15,23,42,.08); }
+  .mega__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 40px; padding-block: 32px; }
+  .mega__cat { font-family: var(--font-head); font-weight: 800; font-size: 1.0625rem; color: var(--ink) !important; padding: 0 !important; min-height: 0 !important; }
+  .mega__col ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; }
+  .mega__col li a { display: block; min-height: 0; padding: 4px 0; font-size: 0.875rem; color: var(--slate-600); line-height: 1.4; }
+  .mega__col li a:hover { color: var(--action); }
+  .mega__foot { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 18px; }
+  .mega__foot a { padding: 0; font-weight: 600; color: var(--action); }
+  .cta { white-space: nowrap; }
+  .mnav { display: none; margin-left: auto; }
+  .mnav summary { list-style: none; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: var(--r-sm); border: 1px solid var(--line); cursor: pointer; }
+  .mnav summary::-webkit-details-marker { display: none; }
+  .mnav__panel { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--line); padding: 16px var(--gutter) 24px; box-shadow: 0 18px 40px rgba(15,23,42,.08); }
+  .mnav__panel ul { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 16px; }
+  .mnav__panel a:not(.btn) { display: block; padding: 10px 0; color: var(--ink); font-weight: 500; }
+  .mnav__panel .btn { width: 100%; }
+  @media (max-width: 1020px) {
+    .nav, .cta { display: none; }
+    .mnav { display: block; }
+  }
+</style>

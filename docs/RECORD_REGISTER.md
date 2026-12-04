@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-009 | 2026-12-03 | 19:54 | Website build 1 | Build | Full Astro site built, QA passed, preview published, pushed to GitHub |
 | R-008 | 2026-11-17 | 23:39 | Developer AI handoff kit | Handoff | BUILD_BRIEF.md, PROMPTS.md (9 prompts + helpers), design-reference HTML/PNG |
 | R-007 | 2026-11-04 | 10:51 | Record Register and STATUS set up | Admin | Register, STATUS.md and project folder created; GitHub push pending until the repo is provided |
 | R-006 | 2026-11-04 | 10:38 | Final logo package | Brand | Logo 7 approved; 39-file package built |
@@ -18,6 +19,26 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-009 · 2026-12-03 19:54 PT · Website build 1
+
+- **Request:** build the website according to the plan, without drifting from it or from the Backlinko inspiration; keep the Record Register and STATUS.md updated; push every build/update session to GitHub (https://github.com/dazzlitco/Rankindle). Semrush isn't connected; Anjam will provide browser access when it's needed.
+- **Done:**
+  - Connected the GitHub repo (it was empty) and pushed the earlier history (R-001 to R-008).
+  - Built the Astro 5 + MDX site from `BUILD_BRIEF.md` and the approved designs:
+    - Design tokens, self-hosted fonts, header with Learn mega menu and mobile menu, footer, cookie consent banner.
+    - Homepage matching the approved Final design.
+    - Article template: key takeaways, chapter headers, contents list, 5 callout types, figures, lead magnet, FAQ, author box, related guides, newsletter + Dazzlit CTAs.
+    - 20 launch articles: #7 "How to Get Your Business Recommended by ChatGPT" fully laid out as the demo; 19 outlines. All are drafts.
+    - 9 topic hubs, Industries page, Start Here, About, Editorial Policy, Newsletter, Contact, Templates, Privacy, Terms, Affiliate Disclosure, author page, search (Pagefind), 404.
+    - 5 wave-1 tools: SERP Snippet Preview, Local Schema Generator, robots.txt & llms.txt Generator (work offline), Google Review Link Generator and Page Speed Checker (need API keys), plus the tools index with 4 "coming soon" tools.
+    - Cloudflare Pages Functions: `/api/subscribe` (Beehiiv), `/api/places`, `/api/pagespeed`, `/go/<partner>/` affiliate redirects; Turnstile and rate limits ready.
+    - SEO: titles, descriptions, canonical tags, Open Graph, JSON-LD (Organization, WebSite, BlogPosting, Person, BreadcrumbList, FAQPage, CollectionPage, SoftwareApplication), sitemap, RSS, robots.txt, llms.txt.
+  - QA: production Lighthouse mobile 100/100/100/100 on home, hub and tool pages; 0 serious accessibility issues; 0 broken links; no duplicate titles or descriptions; type check 0 errors.
+  - Published a click-through preview: https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE
+  - Updated README (development, writing articles, Cloudflare deploy steps), `.env.example`, STATUS.md.
+- **Decisions (mine, within the plan):** header "Free SEO Check" and the homepage URL bar open the Page Speed Checker until the SEO Checker exists; links to unpublished articles fall back to their topic hub; drafts are visible only in dev and preview builds.
+- **Pending / next:** Anjam to review the preview; domain + Cloudflare Pages connection; API keys and Beehiiv; real photo, bio and results; keyword pass (Semrush); writing the launch articles.
 
 ## R-008 · 2026-11-17 23:39 PT · Developer AI handoff kit
 

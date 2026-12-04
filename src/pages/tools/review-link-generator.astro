@@ -1,0 +1,121 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+const faqs = [
+  { q: 'Is it OK to send customers a review link?', a: 'Yes. Google allows you to ask customers for reviews and share a direct link. What isn’t allowed is offering rewards for reviews or only asking happy customers (review gating).' },
+  { q: 'What is a Place ID?', a: 'A unique ID Google gives every business listing. The review link uses it to open the review box for your exact business.' },
+  { q: 'Does the link work on phones?', a: 'Yes. On phones it opens the review form in the browser or the Google Maps app.' },
+];
+---
+<ToolLayout slug="review-link-generator" title="Free Google Review Link Generator" seoTitle="Free Google Review Link Generator + QR Code" description="Create a direct link (and QR code) that opens the Google review box for your business. Share it by text, email or on receipts." subtitle="Get a direct link and QR code that opens the Google review box for your business." guide={{ href: '/how-to-get-more-google-reviews/', title: 'How to Get More Google Reviews', text: 'When and how to ask, with templates.' }} faqs={faqs}>
+  <div slot="form">
+    <form class="tool-form" id="find">
+      <div class="row">
+        <label>Business name<input name="name" required placeholder="Your Business Name" /></label>
+        <label>City or postcode<input name="city" required placeholder="Austin, TX" /></label>
+      </div>
+      <div class="actions"><button type="submit" class="btn btn--primary btn--lg">Find my business</button><span class="status-msg" id="find-msg" role="status" aria-live="polite"></span></div>
+    </form>
+    <details class="manual">
+      <summary>Already have your Place ID?</summary>
+      <form class="tool-form" id="manual">
+        <label>Place ID<input name="pid" required placeholder="ChIJ..." /></label>
+        <div class="actions"><button type="submit" class="btn btn--outline">Create link</button></div>
+      </form>
+      <p class="hint">Find it with Google's <a href="https://developers.google.com/maps/documentation/places/web-service/place-id" rel="noopener" target="_blank">Place ID Finder</a>.</p>
+    </details>
+  </div>
+  <div slot="results">
+    <ul id="matches" class="matches" hidden></ul>
+    <div class="result" id="result" hidden>
+      <div class="result__head"><span><span class="result__label">Your review link</span><br /><span class="result__title" id="r-name"></span></span></div>
+      <div class="result__body linkout">
+        <div>
+          <pre class="codeout" id="r-link" tabindex="0"></pre>
+          <div class="actions"><button type="button" class="btn btn--primary" id="copy">Copy link</button><a class="btn btn--outline" id="open" target="_blank" rel="noopener">Test the link</a><button type="button" class="btn btn--outline" id="dl">Download QR code</button></div>
+          <p class="status-msg" id="copied" role="status" aria-live="polite"></p>
+        </div>
+        <div id="qr" class="qr" aria-label="QR code for the review link" role="img"></div>
+      </div>
+    </div>
+  </div>
+  <Fragment slot="guide">
+    <h2>How to use your review link</h2>
+    <ul>
+      <li>Text it to customers right after a job is done, while they're still happy.</li>
+      <li>Add it to invoices, receipts and your email signature.</li>
+      <li>Print the QR code on cards for your van, counter or front desk.</li>
+    </ul>
+    <h2>Stay within Google's rules</h2>
+    <p>Ask every customer, not just the happy ones, and never offer discounts or gifts in exchange for reviews. Reply to every review, good or bad, in a calm and helpful way.</p>
+  </Fragment>
+</ToolLayout>
+<script>
+  import qrcode from 'qrcode-generator';
+  const $ = (id: string) => document.getElementById(id)!;
+  let qrSvg = '';
+  function show(name: string, pid: string) {
+    const link = `https://search.google.com/local/writereview?placeid=${encodeURIComponent(pid)}`;
+    $('r-name').textContent = name;
+    $('r-link').textContent = link;
+    ($('open') as HTMLAnchorElement).href = link;
+    const qr = qrcode(0, 'M'); qr.addData(link); qr.make();
+    qrSvg = qr.createSvgTag({ cellSize: 6, margin: 2, scalable: true });
+    $('qr').innerHTML = qrSvg;
+    $('result').hidden = false;
+    $('result').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  $('find').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = new FormData(e.target as HTMLFormElement);
+    const msg = $('find-msg'); msg.className = 'status-msg'; msg.textContent = 'Searching…';
+    const list = $('matches'); list.hidden = true; list.innerHTML = '';
+    try {
+      const res = await fetch(`/api/places?q=${encodeURIComponent(`${f.get('name')} ${f.get('city')}`)}`);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.message || 'unavailable');
+      if (!data.results?.length) { msg.textContent = 'No matches. Try the exact name on your Google listing, or use your Place ID.'; return; }
+      msg.textContent = `Pick your business (${data.results.length} found):`;
+      data.results.forEach((r: { name: string; address: string; placeId: string }) => {
+        const li = document.createElement('li');
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'match';
+        b.innerHTML = `<strong></strong><span></span>`;
+        b.querySelector('strong')!.textContent = r.name; b.querySelector('span')!.textContent = r.address;
+        b.addEventListener('click', () => show(r.name, r.placeId));
+        li.appendChild(b); list.appendChild(li);
+      });
+      list.hidden = false;
+    } catch {
+      msg.className = 'status-msg err';
+      msg.textContent = 'Business search is temporarily unavailable. Use "Already have your Place ID?" below instead.';
+    }
+  });
+  $('manual').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const pid = String(new FormData(e.target as HTMLFormElement).get('pid') || '').trim();
+    if (pid) show('Your business', pid);
+  });
+  $('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText($('r-link').textContent || ''); $('copied').textContent = 'Link copied.'; }
+    catch { $('copied').textContent = 'Select the link and copy it manually.'; }
+  });
+  $('dl').addEventListener('click', () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([qrSvg], { type: 'image/svg+xml' }));
+    a.download = 'google-review-qr.svg'; a.click();
+  });
+</script>
+<style>
+  .manual { margin-top: 16px; }
+  .manual summary { cursor: pointer; font-weight: 600; color: var(--action); min-height: 32px; }
+  .manual .tool-form { margin-top: 12px; }
+  .manual .hint { margin-top: 8px; }
+  .matches { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .match { width: 100%; text-align: left; display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); cursor: pointer; }
+  .match:hover { border-color: var(--ink); }
+  .match span { color: var(--slate-600); font-size: 0.875rem; }
+  .linkout { display: grid; grid-template-columns: 1fr 200px; gap: 24px; align-items: start; }
+  .linkout .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .qr :global(svg) { width: 200px; height: 200px; }
+  @media (max-width: 640px) { .linkout { grid-template-columns: 1fr; } }
+</style>

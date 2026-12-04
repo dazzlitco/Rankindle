@@ -1,0 +1,64 @@
+---
+// BUILD_BRIEF.md §8 — titles, canonical, robots, OG/Twitter, JSON-LD
+import { SITE } from '../data/site';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+  schema?: Record<string, unknown>[];
+  publishedTime?: Date;
+  modifiedTime?: Date;
+}
+const { title, description, image = '/og-default.png', type = 'website', noindex = false, schema = [], publishedTime, modifiedTime } = Astro.props;
+const fullTitle = title.includes('Rankindle') ? title : `${title} | Rankindle`;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL(image, Astro.site).href;
+
+const org = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': `${Astro.site}#organization`,
+  name: 'Rankindle',
+  url: Astro.site?.href,
+  logo: new URL('/icon-512.png', Astro.site).href,
+  sameAs: [SITE.social.linkedin],
+  parentOrganization: { '@type': 'Organization', name: 'Dazzlit', url: 'https://dazzlit.com/' },
+};
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${Astro.site}#website`,
+  name: 'Rankindle',
+  url: Astro.site?.href,
+  publisher: { '@id': `${Astro.site}#organization` },
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: `${Astro.site}search/?q={search_term_string}`,
+    'query-input': 'required name=search_term_string',
+  },
+};
+const allSchema = [org, website, ...schema];
+---
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+<meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'} />
+<meta property="og:site_name" content="Rankindle" />
+<meta property="og:locale" content={SITE.locale} />
+<meta property="og:type" content={type} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={ogImage} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+{publishedTime && <meta property="article:published_time" content={publishedTime.toISOString()} />}
+{modifiedTime && <meta property="article:modified_time" content={modifiedTime.toISOString()} />}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={ogImage} />
+{allSchema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}

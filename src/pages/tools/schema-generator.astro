@@ -1,0 +1,107 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+const types = [
+  ['LocalBusiness', 'Local business (general)'], ['Plumber', 'Plumber'], ['Electrician', 'Electrician'], ['HVACBusiness', 'HVAC'],
+  ['RoofingContractor', 'Roofer'], ['GeneralContractor', 'General contractor'], ['HomeAndConstructionBusiness', 'Home services'],
+  ['Dentist', 'Dentist'], ['Attorney', 'Lawyer / attorney'], ['MedicalBusiness', 'Medical practice'], ['HealthAndBeautyBusiness', 'Med spa / beauty'],
+  ['RealEstateAgent', 'Real estate agent'], ['Restaurant', 'Restaurant'], ['AutoRepair', 'Auto repair'], ['ProfessionalService', 'Professional service'],
+];
+const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const faqs = [
+  { q: 'What is LocalBusiness schema?', a: 'It is structured data that tells search engines and AI tools your business name, type, address, phone number, hours and links in a format machines can read without guessing.' },
+  { q: 'Where do I put the code?', a: 'Paste it into the <head> of your homepage or contact page. Most site builders and SEO plugins have a field for custom code or structured data.' },
+  { q: 'Will schema make me rank higher?', a: 'Schema is not a magic ranking boost, but it removes doubt about who you are and where you work. That helps search engines and AI assistants describe you correctly.' },
+];
+---
+<ToolLayout slug="schema-generator" title="Free Local Business Schema Generator" seoTitle="Free Local Business Schema Generator (JSON-LD)" description="Generate LocalBusiness schema markup (JSON-LD) for your small business in a minute: name, address, phone, hours and social profiles." subtitle="Fill in your details and copy ready-to-use LocalBusiness structured data for your website." guide={{ href: '/local-seo-guide/', title: 'Local SEO: The Complete Guide', text: 'Where schema fits in your local SEO plan.' }} faqs={faqs}>
+  <form slot="form" class="tool-form" id="schema" onsubmit="return false">
+    <div class="row">
+      <label>Business name<input name="name" required placeholder="Your Business Name" /></label>
+      <label>Business type<select name="type">{types.map(([v, l]) => <option value={v}>{l}</option>)}</select></label>
+    </div>
+    <div class="row">
+      <label>Website URL<input name="url" type="url" placeholder="https://yourbusiness.com/" /></label>
+      <label>Phone<input name="telephone" type="tel" placeholder="+1 555 123 4567" /></label>
+    </div>
+    <div class="row">
+      <label>Street address<input name="streetAddress" placeholder="123 Main St" /></label>
+      <label>City<input name="addressLocality" placeholder="Austin" /></label>
+    </div>
+    <div class="row">
+      <label>State / region<input name="addressRegion" placeholder="TX" /></label>
+      <label>Postcode<input name="postalCode" placeholder="78701" /></label>
+      <label>Country code<input name="addressCountry" placeholder="US" maxlength="2" /></label>
+    </div>
+    <div class="row">
+      <label>Logo or photo URL<input name="image" type="url" placeholder="https://yourbusiness.com/logo.png" /></label>
+      <label>Price range<input name="priceRange" placeholder="$$" /></label>
+    </div>
+    <label>Areas served <span class="hint">(optional, comma separated, for service-area businesses)</span><input name="areaServed" placeholder="Austin, Round Rock, Cedar Park" /></label>
+    <fieldset class="hours">
+      <legend class="lbl">Opening hours <span class="hint">(leave a day blank if closed)</span></legend>
+      {days.map((d) => (
+        <div class="day"><span>{d.slice(0, 3)}</span>
+          <label class="sr-only" for={`o-${d}`}>{d} opens</label><input id={`o-${d}`} name={`open-${d}`} type="time" value={['Saturday', 'Sunday'].includes(d) ? '' : '08:00'} />
+          <label class="sr-only" for={`c-${d}`}>{d} closes</label><input id={`c-${d}`} name={`close-${d}`} type="time" value={['Saturday', 'Sunday'].includes(d) ? '' : '17:00'} />
+        </div>
+      ))}
+    </fieldset>
+    <label>Social profiles <span class="hint">(one URL per line: Facebook, LinkedIn, Yelp…)</span><textarea name="sameAs" placeholder="https://www.facebook.com/yourbusiness"></textarea></label>
+  </form>
+  <div slot="results" class="result">
+    <div class="result__head"><span><span class="result__label">Your code</span><br /><span class="result__title">LocalBusiness JSON-LD</span></span>
+      <span class="actions"><button type="button" class="btn btn--primary" id="copy">Copy code</button></span></div>
+    <div class="result__body">
+      <pre class="codeout" id="out" tabindex="0"></pre>
+      <p class="status-msg" id="copied" role="status" aria-live="polite"></p>
+      <p class="hint">Test it in Google's <a href="https://search.google.com/test/rich-results" rel="noopener" target="_blank">Rich Results Test</a> after you add it to your site.</p>
+    </div>
+  </div>
+  <Fragment slot="guide">
+    <h2>How to add LocalBusiness schema to your site</h2>
+    <ol>
+      <li>Fill in the form using the exact name, address and phone that appear on your Google Business Profile.</li>
+      <li>Copy the code and paste it into the <code>&lt;head&gt;</code> of your homepage (or your contact page).</li>
+      <li>Check it with Google's Rich Results Test and fix any warnings.</li>
+    </ol>
+    <h2>Why it matters for local and AI search</h2>
+    <p>Search engines and AI assistants try to match your website to your Business Profile and directory listings. Schema states your details in a format machines can read, so there is less room for mix-ups.</p>
+    <p>Keep the details identical everywhere you are listed. Even small differences, such as "St" vs "Street", are worth fixing on your main listings.</p>
+  </Fragment>
+</ToolLayout>
+<script>
+  const form = document.getElementById('schema') as HTMLFormElement;
+  const out = document.getElementById('out')!;
+  const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+  function build() {
+    const f = new FormData(form);
+    const v = (k: string) => String(f.get(k) ?? '').trim();
+    const data: Record<string, unknown> = { '@context': 'https://schema.org', '@type': v('type') || 'LocalBusiness', name: v('name') || 'Your Business Name' };
+    if (v('url')) { data.url = v('url'); data['@id'] = v('url').replace(/\/?$/, '/') + '#business'; }
+    if (v('telephone')) data.telephone = v('telephone');
+    if (v('image')) data.image = v('image');
+    if (v('priceRange')) data.priceRange = v('priceRange');
+    const addr = ['streetAddress', 'addressLocality', 'addressRegion', 'postalCode', 'addressCountry'].filter((k) => v(k));
+    if (addr.length) data.address = Object.fromEntries([['@type', 'PostalAddress'], ...addr.map((k) => [k, k === 'addressCountry' ? v(k).toUpperCase() : v(k)])]);
+    const areas = v('areaServed').split(',').map((s) => s.trim()).filter(Boolean);
+    if (areas.length) data.areaServed = areas.map((name) => ({ '@type': 'City', name }));
+    const groups: Record<string, string[]> = {};
+    days.forEach((d) => { const o = v(`open-${d}`), c = v(`close-${d}`); if (o && c) (groups[`${o}-${c}`] ||= []).push(d); });
+    const hours = Object.entries(groups).map(([k, ds]) => { const [opens, closes] = k.split('-'); return { '@type': 'OpeningHoursSpecification', dayOfWeek: ds, opens, closes }; });
+    if (hours.length) data.openingHoursSpecification = hours;
+    const same = v('sameAs').split(/\s+/).filter((s) => /^https?:\/\//.test(s));
+    if (same.length) data.sameAs = same;
+    out.textContent = `<script type="application/ld+json">\n${JSON.stringify(data, null, 2)}\n<\/script>`;
+  }
+  form.addEventListener('input', build);
+  build();
+  document.getElementById('copy')!.addEventListener('click', async () => {
+    const msg = document.getElementById('copied')!;
+    try { await navigator.clipboard.writeText(out.textContent || ''); msg.textContent = 'Copied to clipboard.'; }
+    catch { msg.textContent = 'Select the code and copy it manually.'; }
+  });
+</script>
+<style>
+  .hours { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .day { display: grid; grid-template-columns: 48px 1fr 1fr; gap: 10px; align-items: center; font-size: 0.875rem; font-weight: 600; color: var(--ink-3); }
+</style>

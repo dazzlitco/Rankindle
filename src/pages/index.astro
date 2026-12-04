@@ -1,0 +1,166 @@
+---
+// Homepage — BUILD_BRIEF.md §6.1, design-reference/Final.png
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import GuideCard from '../components/GuideCard.astro';
+import ToolCard from '../components/ToolCard.astro';
+import IndustryPills from '../components/IndustryPills.astro';
+import Icon from '../components/Icon.astro';
+import { SITE, GOALS, TOOLS, dazzlit } from '../data/site';
+import { getPosts, guideHref } from '../lib/posts';
+
+const posts = await getPosts();
+const guides = [...posts.filter((p) => p.data.featured), ...posts.filter((p) => !p.data.featured)].slice(0, 6);
+const goals = await Promise.all(GOALS.map(async (g) => ({ ...g, href: await guideHref(g.href) })));
+const aiGuide = await guideHref('/ai-seo-for-small-businesses/');
+const tools = [...TOOLS.filter((t) => t.status === 'live'), TOOLS.find((t) => t.slug === 'ai-visibility-checker')!].slice(0, 6);
+---
+<BaseLayout title="Rankindle: SEO for Small Businesses | Get Found on Google, Maps and AI" description={SITE.description}>
+  <section class="container hero">
+    <div class="hero__text">
+      <p class="eyebrow">SEO for small businesses</p>
+      <h1>Get found on Google, Maps and AI.</h1>
+      <p class="lead">Practical, tested SEO playbooks for local businesses, freelancers and small agencies. One tactic every week, straight to your inbox.</p>
+      <NewsletterForm source="home-hero" />
+      <p class="small muted">Free. No spam. From the team behind <a href={dazzlit('home-hero')}><strong>Dazzlit</strong></a>.</p>
+    </div>
+    <div class="author-card">
+      <div class="ph-box author-card__photo">[Photo of Anjam Javed]</div>
+      <p class="author-card__hi">Hi, I'm Anjam.</p>
+      <p>I run Dazzlit, a marketing agency, and my own lead-gen sites. Everything here is tested on real businesses first.</p>
+      <a href="/about/" class="more-link">My story →</a>
+    </div>
+  </section>
+
+  <section class="container ai">
+    <div class="ai__card">
+      <p class="ai__label">What customers see when they ask AI</p>
+      <p class="ai__q">"Who is the best emergency plumber near me?"</p>
+      <ol class="ai__list">
+        <li><span class="n n--top">1</span><span><strong>[Your business]</strong>, cited for its reviews and same-day service</span></li>
+        <li><span class="n">2</span><span>[Competitor]</span></li>
+        <li><span class="n">3</span><span>[Competitor]</span></li>
+      </ol>
+    </div>
+    <div class="ai__text">
+      <p class="eyebrow">Rank in search. Get cited by AI.</p>
+      <h2 class="h2">Search changed. Your playbook should too.</h2>
+      <p class="lead">Customers now ask ChatGPT, Gemini and Google's AI before they click. We show you how to rank on Google, win the map pack, and get named in AI answers, with real tests behind every tactic.</p>
+      <a href={aiGuide} class="more-link">Read the AI SEO guide →</a>
+    </div>
+  </section>
+
+  <section class="section--dark checkbar">
+    <div class="container checkbar__inner">
+      <div>
+        <h2>How visible is your business?</h2>
+        <p>Free check of your site's speed and Core Web Vitals. Full SEO and AI visibility checks are coming soon.</p>
+      </div>
+      <form class="inline-form checkbar__form" action="/tools/page-speed-checker/" method="get">
+        <label for="home-url" class="sr-only">Website URL</label>
+        <input id="home-url" class="field" type="url" name="url" placeholder="https://yourbusiness.com" required />
+        <button type="submit" class="btn btn--spark btn--lg">Check my site</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2 class="h2">What do you need help with?</h2>
+    <p class="muted sub">Start with your goal. We'll show you the steps.</p>
+    <div class="grid grid--4">
+      {goals.map((g) => (
+        <a href={g.href} class="card">
+          <span class="icon-chip icon-chip--peach"><Icon name="check" /></span>
+          <span class="card__title">{g.title}</span>
+          <span class="card__text">{g.text}</span>
+          <span class="card__link">{g.link} →</span>
+        </a>
+      ))}
+    </div>
+    <p class="muted pro">Run an agency or freelance? <a href="/start-here/#pros"><strong>See the pro toolkit →</strong></a></p>
+  </section>
+
+  {guides.length > 0 && (
+    <section class="container section section--tight">
+      <div class="section-head">
+        <h2 class="h2">Definitive guides</h2>
+        <a href="/start-here/" class="more-link">All guides →</a>
+      </div>
+      <div class="grid grid--3 guides">
+        {guides.map((p) => <GuideCard post={p} />)}
+      </div>
+    </section>
+  )}
+
+  <section class="section section--surface">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="h2">Free SEO tools</h2>
+        <a href="/tools/" class="more-link">View all tools →</a>
+      </div>
+      <div class="grid grid--3">
+        {tools.map((t) => <ToolCard tool={t} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2 class="h2">SEO playbooks by industry</h2>
+    <p class="muted sub">Step-by-step plans written for your kind of business.</p>
+    <IndustryPills />
+  </section>
+
+  <section class="container proof" aria-label="Results">
+    <div class="grid grid--3">
+      <div class="placeholder">[Real result #1: screenshot + number from a client or own site]</div>
+      <div class="placeholder">[Real result #2]</div>
+      <div class="placeholder">[Real result #3]</div>
+    </div>
+  </section>
+
+  <section class="section section--peach">
+    <div class="container nl-band">
+      <h2 class="h2">One tactic. One tool. One result.</h2>
+      <p class="lead">The weekly Rankindle email for business owners who want more customers from search.</p>
+      <NewsletterForm button="Subscribe free" source="home-band" center />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px; align-items: center; padding-block: 88px 72px; }
+  .hero__text { display: flex; flex-direction: column; gap: 22px; }
+  .hero h1 { font-size: var(--fs-hero); line-height: 1.02; letter-spacing: -0.03em; }
+  .hero .lead { max-width: 540px; }
+  .small { font-size: 0.875rem; }
+  .author-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 32px; display: flex; flex-direction: column; gap: 10px; }
+  .author-card__photo { height: 280px; margin-bottom: 10px; }
+  .author-card__hi { font-family: var(--font-head); font-weight: 800; font-size: 1.375rem; }
+  .author-card p { line-height: 1.6; color: var(--slate-700); }
+
+  .ai { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; padding-bottom: 72px; }
+  .ai__card { background: var(--ink); color: #e2e8f0; border-radius: var(--r-lg); padding: 30px; display: flex; flex-direction: column; gap: 14px; }
+  .ai__label { font-size: 0.8125rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; color: var(--slate-300); }
+  .ai__q { font-size: 1.0625rem; color: #fff; }
+  .ai__list { list-style: none; margin: 0; padding: 18px; background: var(--ink-2); border-radius: 12px; display: grid; gap: 12px; font-size: 0.9375rem; color: var(--slate-300); }
+  .ai__list li { display: flex; gap: 12px; align-items: center; }
+  .ai__list strong { color: #fff; }
+  .n { flex: 0 0 26px; height: 26px; border-radius: 6px; background: #334155; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+  .n--top { background: var(--spark); color: var(--ink); }
+  .ai__text { display: flex; flex-direction: column; gap: 16px; justify-content: center; }
+
+  .checkbar__inner { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; padding-block: 40px; }
+  .checkbar__inner > div { flex: 1 1 320px; }
+  .checkbar h2 { font-size: 1.75rem; margin-bottom: 6px; }
+  .checkbar p { color: var(--slate-300); }
+  .checkbar__form { flex: 1 1 460px; }
+  .checkbar .field { border-color: transparent; }
+
+  .sub { margin: 8px 0 32px; font-size: 1.0625rem; }
+  .pro { margin-top: 24px; font-size: 0.9375rem; }
+  .section--tight { padding-top: 0; }
+  .guides { gap: 28px; }
+  .proof { padding-bottom: 72px; }
+  .nl-band { max-width: 760px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  .nl-band :global(form) { width: 100%; }
+</style>

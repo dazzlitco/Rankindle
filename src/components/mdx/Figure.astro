@@ -1,0 +1,14 @@
+---
+interface Props { placeholder?: string; src?: string; alt?: string; caption?: string; width?: number; height?: number }
+const { placeholder, src, alt = '', caption, width = 1200, height = 675 } = Astro.props;
+---
+<figure class="fig">
+  {src ? <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" /> : <div class="ph-box fig__ph">{placeholder ?? '[Screenshot placeholder]'}</div>}
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
+<style>
+  .fig { margin: 0; }
+  .fig img { border-radius: var(--r-md); border: 1px solid var(--line); }
+  .fig__ph { min-height: 280px; background: var(--surface); border: 1px solid var(--line); }
+  figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--slate-600); text-align: center; }
+</style>
