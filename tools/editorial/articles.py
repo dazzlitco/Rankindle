@@ -52,7 +52,7 @@ ARTICLES = [
        proof="Seasonal search-trend chart plus a client's leads by month.",
        faqs=["When should HVAC companies start SEO for summer?","How much does HVAC SEO cost?","Do I need separate heating and cooling pages?","What directories matter for HVAC?"],
        links=["/local-seo-guide/","/rank-in-google-maps-3-pack/","/how-long-does-seo-take/"], tool="review-link-generator"),
-  dict(n=6, slug="ai-seo-for-small-businesses", publish="2026-12-30", primary="ai search optimization", secondary=["ai seo","ai seo for small business"],
+  dict(n=6, slug="ai-seo-for-small-businesses", publish="2026-12-30", primary="ai search optimization", secondary=["ai seo","ai seo for small business","ai search optimization for local business","how to optimize for ai search","ai search optimization checklist","how to rank in ai search","generative engine optimization","answer engine optimization"],
        title="AI Search Optimization for Small Businesses: Get Found in ChatGPT and AI Overviews", type="pillar", words="4,000–5,000",
        intent="Owners and marketers who want to understand what AI search changes and what to do first.",
        angle="'AI SEO' has KD 72; 'ai search optimization' (US KD 23) is the realistic target. Plain-English pillar that links every AI Search guide.",

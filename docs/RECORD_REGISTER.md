@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-025 | 2026-12-04 | 03:20 | Article #7 draft: AI Search Optimization (pillar) | Content | Full ARTICLE_PROMPT process; anchored on Google's Dec 2 2026 AI guidance; 4,350-word draft |
 | R-024 | 2026-12-04 | 02:45 | Article #6 draft: HVAC SEO | Content | Full ARTICLE_PROMPT process; 3 competitors measured (Jobber 6,000–6,500); 6,000-word draft |
 | R-023 | 2026-12-04 | 02:20 | Article prompt documented | Docs | docs/ARTICLE_PROMPT.md: reusable research + writing prompt |
 | R-022 | 2026-12-04 | 02:15 | Backfill #1: Plumbers checked and expanded | Content | Competitors measured (Backlinko ~4,000, SEL ~4,250, WebFX 2,900); article 4,350 → 5,000 words |
@@ -34,6 +35,24 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-025 · 2026-12-04 03:20 PT · Article #7 draft: AI Search Optimization (pillar)
+
+- **Request:** draft #7 following `ARTICLE_PROMPT.md`, which Anjam attached.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/07-ai-search-optimization.md`:
+  - Keyword Magic: 12.1K keywords; "ai search optimization" 4,400/KD 23.
+  - 859 questions (including budget and hiring questions), 25 audience searches ("google ai mode" 135K), and the top 10 for 2 phrasings.
+  - Organic keywords for 3 competitor pages: Semrush 416, Backlinko 94, HubSpot 8.
+  - Measured length: Backlinko about 4,000, Semrush about 3,000, Ahrefs about 3,100.
+  - Read Google's official AI optimization guide (updated 2026-12-02).
+- **Done:**
+  - `ai-seo-for-small-businesses.mdx` written in full as a pillar: 9 chapters plus budget, hiring and mistakes sections, about 4,350 words.
+  - Angle: Google's guidance (what matters and what to ignore) plus a small-business, local-first plan, with a business-type table linking to the industry playbooks.
+  - 6 takeaways, 6 FAQs, 6 image briefs. `draft: true`; publish date Dec 30.
+  - Checklist written as plain bullets: GFM task-list checkboxes failed the axe label check.
+  - Build and QA clean. Preview republished.
+- **Left for Anjam:** images, the mini-study placeholder, the checklist link, CTA, 4 `[VERIFY]` notes, approval.
+- **Note:** this pillar says llms.txt is optional and low priority, matching Google's guidance. #2 only uses the tool for robots.txt, so it doesn't conflict.
 
 ## R-024 · 2026-12-04 02:45 PT · Article #6 draft: HVAC SEO
 
