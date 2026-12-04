@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-03 22:35 PT (session R-013) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-03 22:55 PT (session R-014) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -14,14 +14,14 @@
 | Live preview | **Published** | [Rankindle Website Preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) (drafts visible, forms/APIs offline) |
 | GitHub | **Connected** | https://github.com/dazzlitco/Rankindle, `main` branch |
 | Cloudflare Pages | **Deployed** | https://rankindle.pages.dev/ (auto-deploys on every push to `main`); rankindle.com not connected yet |
-| Articles | 1 full demo + 19 outlines, **all drafts** | Production shows no articles until one is set `draft: false` |
+| Articles | **#1 SEO for Plumbers drafted, awaiting Anjam's review** + 1 demo + 18 outlines, **all drafts** | Production shows no articles until one is set `draft: false` |
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
 | Search indexing | **Blocked until launch (noindex)** | Every page: `noindex, nofollow` meta + `X-Robots-Tag` header; no sitemap in robots.txt. Launch = set `PUBLIC_SITE_LIVE=true` and redeploy |
 | Quality | Passing | Lighthouse mobile 100/100/100/100 (production), 0 serious axe issues, 0 broken links |
 | Name / domain | Rankindle; **domain purchase not confirmed** | |
-| Writing model | **Open** | Hybrid (option C) recommended; calendar assumes 3 posts/week |
+| Writing model | **Agreed (R-014)** | Claude researches (Semrush questions, top 10, competitor keywords) and writes; image placeholders with file name, alt and keywords; Anjam reviews, adds images and approves before `draft: false` |
 
 ## Done
 
@@ -32,6 +32,7 @@
 - [x] Final logo package (R-005, R-006)
 - [x] Record Register and STATUS set up (R-007)
 - [x] Developer AI handoff kit (R-008)
+- [x] Article #1 "SEO for Plumbers" drafted (about 4,200 words, 8 image placeholders) with research notes in `docs/research/01-seo-for-plumbers.md` (R-014)
 - [x] Content plan: Semrush keyword research (54 keywords × 4 countries), keyword map, 20 briefs, editorial calendar, brand voice (R-013)
 - [x] Homepage rebuilt in Backlinko's section order: hero + signup + testimonial, featured guide, 4-guide row, Editor's Picks, Free SEO Tools band, Latest How-To Guides, Resource Hubs; header search icon (R-012)
 - [x] Deployed to Cloudflare Pages: https://rankindle.pages.dev/ (R-011)
@@ -46,7 +47,9 @@
 3. [ ] **Anjam:** create accounts/keys: Beehiiv, Google Places API, PageSpeed Insights API, Cloudflare Turnstile; add them as env vars
 4. [ ] **Anjam:** send real assets: photo, bio and credentials, 3 real results (screenshots + numbers), social profile URLs, affiliate links
 5. [x] Keyword research, keyword map, 20 briefs, editorial calendar, brand voice guide (R-013)
-6. [ ] **Anjam:** confirm the writing model, then start article #1 (SEO for Plumbers, planned Mon Dec 14)
+6. [x] Writing model confirmed; article #1 drafted (R-014)
+6b. [ ] **Anjam:** review `/seo-for-plumbers/` in the preview, add the 8 images, resolve the [PLACEHOLDER]/[VERIFY] notes, then approve publishing (planned Mon Dec 14)
+6c. [ ] Article #2 "How to Get Your Business Recommended by ChatGPT": run the same research, then rewrite the demo draft to full length
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)

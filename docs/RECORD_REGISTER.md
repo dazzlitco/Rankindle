@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-014 | 2026-12-03 | 22:55 | Article #1 draft: SEO for Plumbers | Content | Semrush + top-10 research; 4,200-word draft with 8 image briefs; preview republished |
 | R-013 | 2026-12-03 | 22:19 | Content plan: keywords, briefs, calendar | Planning | Semrush research in 4 countries; keyword map, 20 briefs, calendar, brand voice |
 | R-012 | 2026-12-03 | 21:45 | Backlinko-style homepage | Design / Build | Homepage rebuilt in backlinko.com's section order and layout |
 | R-011 | 2026-12-03 | 21:32 | Cloudflare Pages deployment | Deploy | Live at rankindle.pages.dev, checked; small accessibility fix |
@@ -23,6 +24,27 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-014 · 2026-12-03 22:55 PT · Article #1 draft: SEO for Plumbers
+
+- **Request:** agree the writing model and draft the first article for review. Claude researches each article in Semrush (long-tail questions, current top 10, competitors' top pages and organic keywords) and writes it at competitive length with image placeholders. Anjam reviews, adds images and approves before anything is published.
+- **Research** (Semrush, read-only; web search for the top 10). Saved to `docs/research/01-seo-for-plumbers.md`:
+  - "seo for plumbers": US 2,900/month, KD 19. Secondaries: "local seo for plumbers" (1,300, KD 13), "plumbing seo" (1,600), "seo for plumbing companies" (880).
+  - 11 question keywords from Keyword Magic.
+  - Organic keywords for Backlinko (54), WebFX (16) and Ahrefs (4) on this topic.
+  - US volume, KD and CPC for 25 customer searches (e.g. "emergency plumber" 246,000, CPC $42.60).
+- **Done:**
+  - `src/content/posts/seo-for-plumbers.mdx` written in full: 9 chapters plus a summary, about 4,200 words of body text.
+    - Covers keyword data, Google Business Profile, Local Services Ads, service, emergency and town pages, technical basics and schema, reviews, directories by country, links, AI search, a 30-day plan, and DIY vs agency with costs.
+    - 6 takeaways and 6 FAQs.
+    - Still `draft: true`; publish date set to Dec 14.
+  - `Figure` component upgraded: a placeholder now shows what the image should be, plus a suggested file name, alt text and image keywords. 8 placeholders in the article.
+  - Build and QA: 0 broken links, 0 accessibility issues. Preview republished.
+- **Left for Anjam:**
+  - 8 images.
+  - Two `[PLACEHOLDER]` client results and the closing CTA.
+  - Two `[VERIFY]` notes: the directory list and the cost ranges.
+  - Approval to publish.
 
 ## R-013 · 2026-12-03 22:19 PT · Content plan: keywords, briefs, calendar
 
