@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-032 | 2026-12-04 | 14:05 | Article #13 draft: SEO vs PPC | Content | Full ARTICLE_PROMPT process; real CPC/CPL data, four Google placements, decision guide |
 | R-031 | 2026-12-04 | 13:10 | Article #12 draft: SEO Checklist for Small Businesses | Content | Full ARTICLE_PROMPT process; 60 prioritized items, 20-minute audit, local + AI chapters |
 | R-030 | 2026-12-04 | 12:12 | #10 fix: Semrush data table + affiliate callout | Content | Brings #10 in line with ARTICLE_PROMPT Steps 7 and 9 |
 | R-029 | 2026-12-04 | 12:05 | Article #11 draft: How Long Does SEO Take? | Content | Full ARTICLE_PROMPT process; "different clocks" angle with Google + Ahrefs data |
@@ -41,6 +42,19 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-032 · 2026-12-04 14:05 PT · Article #13 draft: SEO vs PPC
+
+- **Request:** "Draft next article#12: SEO vs PPC" following `ARTICLE_PROMPT.md`. Logged as #13 because #12 was the SEO Checklist (R-031).
+- **Research** (Semrush read-only + web search). Saved in `docs/research/13-seo-vs-ppc.md`:
+  - Keyword Magic: 308 keywords (6,860 volume, avg KD 31); questions for "ppc" (5,461) and "seo ppc" (231); bulk overview of 24 searches + CPC for 20 local-service searches.
+  - Top 10, plus organic keywords for 3 competitor pages: Semrush 152, WebFX 113, Ahrefs 68.
+  - Measured length: Search Engine Land guide about 4,000, WebFX about 3,000, Semrush about 2,800 (Ahrefs fetch refused).
+  - Facts checked: Google Ads Help (ads don't affect organic; $5–$50/day), Google LSA help (pay per lead), WordStream 2026 benchmarks via SEJ.
+- **Done:**
+  - `src/content/posts/seo-vs-ppc.mdx`: 9 chapters + measurement, mistakes, DIY-or-hire, bottom line; 2 Semrush tables (search topics; CPC by industry) with source lines; cost-per-lead formula and conversion-rate table; decision guide, situation table, 3 worked examples, budget split. 3,986 body words + 6 FAQs (about 4,300 on the page); 6 Figures; Semrush tooltip; LeadMagnet; 5 further-reading callouts. Still `draft: true`, publish date 2027-01-15.
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796393032-87aa).
+- **Pending / next:** Anjam reviews #13 (images, client CPL placeholder, calculator sheet link, CTA, [VERIFY] notes). Next: #14 Local Citations.
 
 ## R-031 · 2026-12-04 13:10 PT · Article #12 draft: SEO Checklist for Small Businesses
 
