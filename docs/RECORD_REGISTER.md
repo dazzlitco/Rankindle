@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-012 | 2026-12-03 | 21:45 | Backlinko-style homepage | Design / Build | Homepage rebuilt in backlinko.com's section order and layout |
 | R-011 | 2026-12-03 | 21:32 | Cloudflare Pages deployment | Deploy | Live at rankindle.pages.dev, checked; small accessibility fix |
 | R-010 | 2026-12-03 | 21:01 | Pre-launch noindex | Build | Whole site noindex until launch; one switch turns indexing on |
 | R-009 | 2026-12-03 | 19:54 | Website build 1 | Build | Full Astro site built, QA passed, preview published, pushed to GitHub |
@@ -21,6 +22,21 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-012 · 2026-12-03 21:45 PT · Backlinko-style homepage
+
+- **Request:** design the homepage like https://backlinko.com/, matching its sections and page layout.
+- **Research:** fetched backlinko.com's homepage. Its order: hero (welcome eyebrow, H1, email signup, testimonial), a large featured article, a row of 4 article cards, Editor's Picks (intro + 5 cards), a wave divider into a Free SEO Tools section (6 tool cards + "View all"), Latest How-To Guides (6 cards), Resource Hubs (4 blocks with "What you'll learn", "Featured resources" and a "Start now" button), footer. The header has a search icon.
+- **Done:**
+  - Rebuilt `src/pages/index.astro` in that order, with Rankindle's own brand, colors, copy and articles. Nothing is copied from Backlinko except the structure.
+  - Hero: "Welcome to Rankindle", H1, "Join free" signup, a testimonial card (a placeholder until a real, permitted quote is supplied).
+  - Featured guide (image left, text right, byline), 4-guide row, Editor's Picks (1 large + 4), peach Free SEO Tools band with a wave divider, Latest How-To Guides (3×2), Resource Hubs (Local SEO, AI Search, SEO by Industry, SEO Basics). Hubs list their learning goals until guides are published.
+  - Added a search icon to the header.
+  - Noted the change in `BUILD_BRIEF.md` §6.1, so the old Final homepage design is marked as superseded and other AI tools don't drift back to it.
+  - QA: production and preview builds have 0 broken links and 0 accessibility issues; Lighthouse 100 for performance, accessibility and best practices (SEO is held back only by the pre-launch noindex).
+  - Republished the click-through preview.
+- **Decisions:** removed the old homepage-only blocks (AI answer card, goal cards, industry pills, proof row, bottom newsletter band) to match Backlinko's structure. Their topics are still covered by the hubs, tools and Start Here pages.
+- **Pending / next:** a real testimonial; the rest as in R-011.
 
 ## R-011 · 2026-12-03 21:32 PT · Cloudflare Pages deployment
 

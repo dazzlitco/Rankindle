@@ -1,166 +1,232 @@
 ---
-// Homepage — BUILD_BRIEF.md §6.1, design-reference/Final.png
+// Homepage — section order and layout follow backlinko.com (R-012), with Rankindle's own brand, copy and content:
+// hero + signup + proof card · featured guide · 4-card row · Editor's Picks (5) · wave → Free SEO Tools (6)
+// · Latest How-To Guides (6) · Resource Hubs (4) · footer
 import BaseLayout from '../layouts/BaseLayout.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
-import GuideCard from '../components/GuideCard.astro';
 import ToolCard from '../components/ToolCard.astro';
-import IndustryPills from '../components/IndustryPills.astro';
 import Icon from '../components/Icon.astro';
-import { SITE, GOALS, TOOLS, dazzlit } from '../data/site';
-import { getPosts, guideHref } from '../lib/posts';
+import { SITE, TOOLS, categoryById, dazzlit } from '../data/site';
+import { HUBS } from '../data/hubs';
+import { getPosts, postUrl, fmtDate, type Post } from '../lib/posts';
 
 const posts = await getPosts();
-const guides = [...posts.filter((p) => p.data.featured), ...posts.filter((p) => !p.data.featured)].slice(0, 6);
-const goals = await Promise.all(GOALS.map(async (g) => ({ ...g, href: await guideHref(g.href) })));
-const aiGuide = await guideHref('/ai-seo-for-small-businesses/');
+const used = new Set<string>();
+const take = (pool: Post[], n: number) => {
+  const out: Post[] = [];
+  for (const p of pool) { if (out.length >= n) break; if (!used.has(p.id)) { out.push(p); used.add(p.id); } }
+  return out;
+};
+const featured = take([...posts.filter((p) => p.id === 'get-recommended-by-chatgpt'), ...posts.filter((p) => p.data.featured), ...posts], 1)[0];
+const row = take([...posts.filter((p) => ['pillar', 'explainer', 'review'].includes(p.data.type)), ...posts], 4);
+const picks = take([...posts.filter((p) => p.data.featured), ...posts.filter((p) => p.data.stage === 'start'), ...posts], 5);
+const howtos = take([...posts.filter((p) => ['how-to', 'playbook'].includes(p.data.type)), ...posts], 6);
 const tools = [...TOOLS.filter((t) => t.status === 'live'), TOOLS.find((t) => t.slug === 'ai-visibility-checker')!].slice(0, 6);
+
+const hubIds = ['local-seo', 'ai-search', 'industries', 'seo'] as const;
+const hubs = hubIds.map((id) => ({ id, cat: categoryById(id), hub: HUBS[id], items: posts.filter((p) => p.data.category === id).slice(0, 6) }));
+const tint = (p: Post) => categoryById(p.data.category).tint;
 ---
 <BaseLayout title="Rankindle: SEO for Small Businesses | Get Found on Google, Maps and AI" description={SITE.description}>
-  <section class="container hero">
-    <div class="hero__text">
-      <p class="eyebrow">SEO for small businesses</p>
-      <h1>Get found on Google, Maps and AI.</h1>
-      <p class="lead">Practical, tested SEO playbooks for local businesses, freelancers and small agencies. One tactic every week, straight to your inbox.</p>
-      <NewsletterForm source="home-hero" />
-      <p class="small muted">Free. No spam. From the team behind <a href={dazzlit('home-hero')}><strong>Dazzlit</strong></a>.</p>
-    </div>
-    <div class="author-card">
-      <div class="ph-box author-card__photo">[Photo of Anjam Javed]</div>
-      <p class="author-card__hi">Hi, I'm Anjam.</p>
-      <p>I run Dazzlit, a marketing agency, and my own lead-gen sites. Everything here is tested on real businesses first.</p>
-      <a href="/about/" class="more-link">My story →</a>
-    </div>
-  </section>
 
-  <section class="container ai">
-    <div class="ai__card">
-      <p class="ai__label">What customers see when they ask AI</p>
-      <p class="ai__q">"Who is the best emergency plumber near me?"</p>
-      <ol class="ai__list">
-        <li><span class="n n--top" aria-hidden="true">1</span><span><strong>[Your business]</strong>, cited for its reviews and same-day service</span></li>
-        <li><span class="n" aria-hidden="true">2</span><span>[Competitor]</span></li>
-        <li><span class="n" aria-hidden="true">3</span><span>[Competitor]</span></li>
-      </ol>
-    </div>
-    <div class="ai__text">
-      <p class="eyebrow">Rank in search. Get cited by AI.</p>
-      <h2 class="h2">Search changed. Your playbook should too.</h2>
-      <p class="lead">Customers now ask ChatGPT, Gemini and Google's AI before they click. We show you how to rank on Google, win the map pack, and get named in AI answers, with real tests behind every tactic.</p>
-      <a href={aiGuide} class="more-link">Read the AI SEO guide →</a>
-    </div>
-  </section>
-
-  <section class="section--dark checkbar">
-    <div class="container checkbar__inner">
-      <div>
-        <h2>How visible is your business?</h2>
-        <p>Free check of your site's speed and Core Web Vitals. Full SEO and AI visibility checks are coming soon.</p>
+  <!-- 1. Hero: welcome, promise, signup, proof card -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow">Welcome to Rankindle</p>
+        <h1>Get found on Google, Maps and AI.</h1>
+        <p class="lead">Tested SEO and AI search playbooks for small businesses, freelancers and small agencies. Join the free weekly newsletter: one tactic, one tool, one result.</p>
+        <NewsletterForm button="Join free" source="home-hero" />
+        <p class="small muted">Free. No spam. From the team behind <a href={dazzlit('home-hero')}><strong>Dazzlit</strong></a>.</p>
       </div>
-      <form class="inline-form checkbar__form" action="/tools/page-speed-checker/" method="get">
-        <label for="home-url" class="sr-only">Website URL</label>
-        <input id="home-url" class="field" type="url" name="url" placeholder="https://yourbusiness.com" required />
-        <button type="submit" class="btn btn--spark btn--lg">Check my site</button>
-      </form>
+      <figure class="proof">
+        <blockquote>[PLACEHOLDER: a short testimonial from a Dazzlit client or a respected marketer about Anjam's SEO work. Use a real quote with permission.]</blockquote>
+        <figcaption>
+          <span class="proof__avatar ph-box" aria-hidden="true"></span>
+          <span><strong>[Name]</strong><br /><span class="muted">[Role, Company]</span></span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="container section">
-    <h2 class="h2">What do you need help with?</h2>
-    <p class="muted sub">Start with your goal. We'll show you the steps.</p>
-    <div class="grid grid--4">
-      {goals.map((g) => (
-        <a href={g.href} class="card">
-          <span class="icon-chip icon-chip--peach"><Icon name="check" /></span>
-          <span class="card__title">{g.title}</span>
-          <span class="card__text">{g.text}</span>
-          <span class="card__link">{g.link} →</span>
-        </a>
-      ))}
-    </div>
-    <p class="muted pro">Run an agency or freelance? <a href="/start-here/#pros"><strong>See the pro toolkit →</strong></a></p>
-  </section>
+  {featured && (
+    <section class="container block">
+      <!-- 2. Featured guide -->
+      <a href={postUrl(featured)} class="feature">
+        <div class="feature__img" style={`background:${tint(featured)}`}>
+          <span class="badge">{categoryById(featured.data.category).name}</span>
+          {featured.data.draft && <span class="badge badge--draft">Draft</span>}
+        </div>
+        <div class="feature__text">
+          <p class="eyebrow">Featured guide</p>
+          <h2 class="feature__title">{featured.data.title}</h2>
+          <p class="feature__desc">{featured.data.description}</p>
+          <span class="byline"><span class="avatar" aria-hidden="true">AJ</span><span><strong>Anjam Javed</strong> · Updated {fmtDate(featured.data.updated ?? featured.data.published)}</span></span>
+        </div>
+      </a>
 
-  {guides.length > 0 && (
-    <section class="container section section--tight">
+      <!-- 3. Row of four guides -->
+      {row.length > 0 && (
+        <div class="row4">
+          {row.map((p) => (
+            <a href={postUrl(p)} class="tile">
+              <div class="tile__img" style={`background:${tint(p)}`}><span class="badge">{categoryById(p.data.category).name}</span></div>
+              <h3 class="tile__title">{p.data.title}</h3>
+            </a>
+          ))}
+        </div>
+      )}
+    </section>
+  )}
+
+  <!-- 4. Editor's Picks -->
+  {picks.length > 0 && (
+    <section class="container block">
       <div class="section-head">
-        <h2 class="h2">Definitive guides</h2>
-        <a href="/start-here/" class="more-link">All guides →</a>
+        <div>
+          <h2 class="h2">Editor's Picks</h2>
+          <p class="muted intro">Our most useful guides for getting more customers from search. Start with these.</p>
+        </div>
+        <a href="/start-here/" class="more-link">Start here →</a>
       </div>
-      <div class="grid grid--3 guides">
-        {guides.map((p) => <GuideCard post={p} />)}
+      <div class="picks">
+        {picks.map((p, i) => (
+          <a href={postUrl(p)} class:list={['tile', { 'tile--big': i === 0 }]}>
+            <div class="tile__img" style={`background:${tint(p)}`}><span class="badge">{categoryById(p.data.category).name}</span></div>
+            <h3 class="tile__title">{p.data.title}</h3>
+            {i === 0 && <p class="tile__desc">{p.data.description}</p>}
+          </a>
+        ))}
       </div>
     </section>
   )}
 
-  <section class="section section--surface">
+  <!-- 5. Free SEO Tools on a tinted band with a wave divider -->
+  <div class="wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 48 C 240 8, 480 8, 720 40 S 1200 80, 1440 32 L1440 80 L0 80 Z" fill="currentColor" /></svg>
+  </div>
+  <section class="tools-band">
     <div class="container">
       <div class="section-head">
-        <h2 class="h2">Free SEO tools</h2>
-        <a href="/tools/" class="more-link">View all tools →</a>
+        <div>
+          <h2 class="h2">Free SEO Tools</h2>
+          <p class="muted intro">Check your speed, create schema and get a Google review link in seconds. No signup.</p>
+        </div>
       </div>
-      <div class="grid grid--3">
-        {tools.map((t) => <ToolCard tool={t} />)}
-      </div>
+      <div class="grid grid--3">{tools.map((t) => <ToolCard tool={t} />)}</div>
+      <p class="view-all"><a href="/tools/" class="btn btn--outline btn--lg">View all tools</a></p>
     </div>
   </section>
 
-  <section class="container section">
-    <h2 class="h2">SEO playbooks by industry</h2>
-    <p class="muted sub">Step-by-step plans written for your kind of business.</p>
-    <IndustryPills />
-  </section>
+  <!-- 6. Latest How-To Guides -->
+  {howtos.length > 0 && (
+    <section class="container block">
+      <div class="section-head">
+        <h2 class="h2">Latest How-To Guides</h2>
+        <a href="/start-here/" class="more-link">All guides →</a>
+      </div>
+      <div class="grid grid--3 guides">
+        {howtos.map((p) => (
+          <a href={postUrl(p)} class="tile">
+            <div class="tile__img" style={`background:${tint(p)}`}><span class="badge">{categoryById(p.data.category).name}</span>{p.data.draft && <span class="badge badge--draft">Draft</span>}</div>
+            <h3 class="tile__title">{p.data.title}</h3>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 
-  <section class="container proof" aria-label="Results">
-    <div class="grid grid--3">
-      <div class="placeholder">[Real result #1: screenshot + number from a client or own site]</div>
-      <div class="placeholder">[Real result #2]</div>
-      <div class="placeholder">[Real result #3]</div>
-    </div>
-  </section>
-
-  <section class="section section--peach">
-    <div class="container nl-band">
-      <h2 class="h2">One tactic. One tool. One result.</h2>
-      <p class="lead">The weekly Rankindle email for business owners who want more customers from search.</p>
-      <NewsletterForm button="Subscribe free" source="home-band" center />
+  <!-- 7. Resource Hubs -->
+  <section class="section section--surface hubs-wrap">
+    <div class="container">
+      <h2 class="h2 hubs-title">Resource Hubs</h2>
+      <div class="hubs">
+        {hubs.map(({ cat, hub, items }) => (
+          <div class="hub">
+            <h3 class="hub__title">{hub.title}</h3>
+            <p class="hub__label">What you'll learn</p>
+            <p class="hub__intro">{hub.intro}</p>
+            <p class="hub__label">Featured resources</p>
+            {items.length ? (
+              <ul class="hub__list">{items.map((p) => <li><Icon name="arrow" size={16} /><a href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
+            ) : (
+              <ul class="hub__list">{hub.learn.map((l) => <li><Icon name="check" size={16} /><span>{l}</span></li>)}</ul>
+            )}
+            <a href={cat.href} class="btn btn--primary">Start now</a>
+          </div>
+        ))}
+      </div>
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  .hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 56px; align-items: center; padding-block: 88px 72px; }
-  .hero__text { display: flex; flex-direction: column; gap: 22px; }
-  .hero h1 { font-size: var(--fs-hero); line-height: 1.02; letter-spacing: -0.03em; }
-  .hero .lead { max-width: 540px; }
   .small { font-size: 0.875rem; }
-  .author-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 32px; display: flex; flex-direction: column; gap: 10px; }
-  .author-card__photo { height: 280px; margin-bottom: 10px; }
-  .author-card__hi { font-family: var(--font-head); font-weight: 800; font-size: 1.375rem; }
-  .author-card p { line-height: 1.6; color: var(--slate-700); }
+  .hero { border-bottom: 1px solid var(--line); }
+  .hero__grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 56px; align-items: center; padding-block: 80px 72px; }
+  .hero__text { display: flex; flex-direction: column; gap: 20px; }
+  .hero h1 { font-size: var(--fs-hero); line-height: 1.02; letter-spacing: -0.03em; max-width: 13ch; }
+  .hero .lead { max-width: 560px; }
+  .proof { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 28px; display: flex; flex-direction: column; gap: 18px; }
+  .proof blockquote { margin: 0; font-size: 1.0625rem; line-height: 1.6; color: var(--ink-3); }
+  .proof figcaption { display: flex; gap: 12px; align-items: center; font-size: 0.9375rem; }
+  .proof__avatar { width: 48px; height: 48px; border-radius: 50%; padding: 0; flex: 0 0 48px; }
 
-  .ai { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; padding-bottom: 72px; }
-  .ai__card { background: var(--ink); color: #e2e8f0; border-radius: var(--r-lg); padding: 30px; display: flex; flex-direction: column; gap: 14px; }
-  .ai__label { font-size: 0.8125rem; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; color: var(--slate-300); }
-  .ai__q { font-size: 1.0625rem; color: #fff; }
-  .ai__list { list-style: none; margin: 0; padding: 18px; background: var(--ink-2); border-radius: 12px; display: grid; gap: 12px; font-size: 0.9375rem; color: var(--slate-300); }
-  .ai__list li { display: flex; gap: 12px; align-items: center; }
-  .ai__list strong { color: #fff; }
-  .n { flex: 0 0 26px; height: 26px; border-radius: 6px; background: #334155; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
-  .n--top { background: var(--spark); color: var(--ink); }
-  .ai__text { display: flex; flex-direction: column; gap: 16px; justify-content: center; }
+  .block { padding-top: var(--section-y); }
+  .intro { margin-top: 8px; font-size: 1.0625rem; max-width: 560px; }
 
-  .checkbar__inner { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; padding-block: 40px; }
-  .checkbar__inner > div { flex: 1 1 320px; }
-  .checkbar h2 { font-size: 1.75rem; margin-bottom: 6px; }
-  .checkbar p { color: var(--slate-300); }
-  .checkbar__form { flex: 1 1 460px; }
-  .checkbar .field { border-color: transparent; }
+  .feature { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; color: var(--ink); }
+  .feature:hover { color: var(--ink); }
+  .feature:hover .feature__title { color: var(--action); }
+  .feature__img { aspect-ratio: 16 / 10; border-radius: var(--r-lg); display: flex; align-items: flex-end; gap: 8px; padding: 22px; }
+  .feature__text { display: flex; flex-direction: column; gap: 14px; }
+  .feature__title { font-size: clamp(1.75rem, 1.4rem + 1.3vw, 2.5rem); line-height: 1.1; }
+  .feature__desc { color: var(--slate-700); font-size: 1.0625rem; line-height: 1.6; }
+  .byline { display: flex; gap: 10px; align-items: center; font-size: 0.875rem; color: var(--slate-600); }
+  .byline strong { color: var(--ink); }
+  .avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--slate-300); display: inline-flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 600; color: var(--ink-3); flex: 0 0 36px; }
 
-  .sub { margin: 8px 0 32px; font-size: 1.0625rem; }
-  .pro { margin-top: 24px; font-size: 0.9375rem; }
-  .section--tight { padding-top: 0; }
-  .guides { gap: 28px; }
-  .proof { padding-bottom: 72px; }
-  .nl-band { max-width: 760px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; }
-  .nl-band :global(form) { width: 100%; }
+  .row4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 48px; }
+  .tile { display: flex; flex-direction: column; gap: 12px; color: var(--ink); }
+  .tile:hover { color: var(--action); }
+  .tile__img { aspect-ratio: 16 / 10; border-radius: var(--r-md); display: flex; align-items: flex-end; gap: 6px; padding: 14px; }
+  .tile__title { font-family: var(--font-head); font-weight: 800; font-size: 1.1875rem; line-height: 1.25; color: inherit; }
+  .tile__desc { color: var(--slate-600); font-size: 1rem; line-height: 1.55; }
+
+  .picks { display: grid; grid-template-columns: 1.4fr 1fr 1fr; grid-template-rows: auto auto; gap: 28px 24px; }
+  .tile--big { grid-row: span 2; }
+  .tile--big .tile__img { aspect-ratio: 4 / 3; }
+  .tile--big .tile__title { font-size: 1.625rem; }
+
+  .wave { color: var(--peach); margin-top: var(--section-y); line-height: 0; }
+  .wave svg { width: 100%; height: 64px; display: block; }
+  .tools-band { background: var(--peach); padding-bottom: var(--section-y); }
+  .view-all { margin-top: 28px; text-align: center; }
+
+  .guides { gap: 32px 24px; }
+  .hubs-wrap { margin-top: var(--section-y); }
+  .hubs-title { margin-bottom: 28px; }
+  .hubs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .hub { background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); padding: 32px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .hub__title { font-size: 1.75rem; }
+  .hub__label { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--action); margin-top: 8px; }
+  .hub__intro { color: var(--slate-700); line-height: 1.6; }
+  .hub__list { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; width: 100%; }
+  .hub__list li { display: flex; gap: 8px; align-items: flex-start; line-height: 1.45; }
+  .hub__list :global(svg) { flex: 0 0 16px; margin-top: 3px; color: var(--action); }
+  .hub__list a { color: var(--ink); font-weight: 500; }
+  .hub__list a:hover { color: var(--action); }
+  .hub .btn { margin-top: auto; }
+
+  @media (max-width: 960px) {
+    .hero__grid { grid-template-columns: 1fr; gap: 32px; padding-block: 48px; }
+    .feature { grid-template-columns: 1fr; gap: 20px; }
+    .row4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .picks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tile--big { grid-column: 1 / -1; grid-row: auto; }
+    .hubs { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    .row4, .picks { grid-template-columns: 1fr; }
+  }
 </style>

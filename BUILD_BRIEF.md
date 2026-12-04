@@ -146,7 +146,11 @@ Home · Start Here · About (Anjam) · Editorial Policy & How We Test · Newslet
 
 ## 6. Page templates
 
-### 6.1 Homepage (`design-reference/Final.png`)
+### 6.1 Homepage (updated R-012: follows backlinko.com's section order)
+
+> **Current homepage (Anjam's decision, 2026-12-03):** the section order and layout follow backlinko.com, using Rankindle's own brand, copy and content: (1) hero with a "Welcome to Rankindle" eyebrow, H1, email signup and a testimonial card; (2) a large featured guide (image left, text right, byline); (3) a row of 4 guide tiles; (4) Editor's Picks (1 large + 4 tiles); (5) a wave divider into a tinted Free SEO Tools band (6 tool cards + "View all tools"); (6) Latest How-To Guides (3×2); (7) Resource Hubs (4 blocks: What you'll learn, Featured resources, Start now); footer. The header has a search icon. This replaces the earlier `design-reference/Final.png` layout below, which is kept for history only.
+
+#### Previous homepage spec (superseded) — `design-reference/Final.png`
 
 In order:
 1. Header.

@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-03 21:35 PT (session R-011) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-03 21:55 PT (session R-012) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -8,7 +8,7 @@
 | Area | Status | Notes |
 | --- | --- | --- |
 | Master plan | Done | [Plan doc](https://claude.ai/artifact/29KwBcPED95ZXYFmcjUYBC) |
-| Design | Approved, **built** | Matches `design-reference/` (home, article, tool) |
+| Design | Approved, **built** | Homepage now follows **backlinko.com's section order and layout** (R-012); article and tool pages match `design-reference/` |
 | Logo | Final, **in the site** | Header, footer, favicons, manifest, OG image |
 | Website code | **Build 1 done** | Astro 5 + MDX, 28 production pages (48 with drafts) |
 | Live preview | **Published** | [Rankindle Website Preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) (drafts visible, forms/APIs offline) |
@@ -31,6 +31,7 @@
 - [x] Final logo package (R-005, R-006)
 - [x] Record Register and STATUS set up (R-007)
 - [x] Developer AI handoff kit (R-008)
+- [x] Homepage rebuilt in Backlinko's section order: hero + signup + testimonial, featured guide, 4-guide row, Editor's Picks, Free SEO Tools band, Latest How-To Guides, Resource Hubs; header search icon (R-012)
 - [x] Deployed to Cloudflare Pages: https://rankindle.pages.dev/ (R-011)
 - [x] Pre-launch noindex switch on the whole site (R-010)
 - [x] **Website build 1 (R-009):** design system, header/mega menu/footer, homepage, article template with all MDX components, 9 topic hubs, industries page, tools index, 5 wave-1 tools, About, Start Here, Editorial Policy, Newsletter, Contact, Templates, Privacy, Terms, Affiliate Disclosure, author page, search, 404, SEO setup (schema, sitemap, RSS, robots.txt, llms.txt), API functions, consent banner, QA, preview, GitHub
@@ -66,7 +67,7 @@
 | --- | --- |
 | Home, About, author page, article author box | `[Photo of Anjam Javed]` |
 | About, author page | Full bio (`src/content/authors/anjam-javed.json`) |
-| Home proof row | `[Real result #1–#3]` |
+| Home hero | Testimonial quote, name, role and photo |
 | Articles | Hero illustrations, screenshots, "Real example" callouts |
 | Article #7 | Checklist link, tool name in the Tool tip |
 | Contact | Confirm hello@rankindle.com mailbox |

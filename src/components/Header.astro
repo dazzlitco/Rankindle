@@ -40,6 +40,7 @@ const path = Astro.url.pathname;
         ))}
       </ul>
     </nav>
+    <a href="/search/" class="search-link" aria-label="Search Rankindle"><Icon name="search" size={22} /></a>
     <a href="/tools/page-speed-checker/" class="btn btn--primary cta">Free SEO Check</a>
     <details class="mnav">
       <summary aria-label="Open menu"><Icon name="menu" size={24} /></summary>
@@ -83,6 +84,8 @@ const path = Astro.url.pathname;
   .mega__foot { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 18px; }
   .mega__foot a { padding: 0; font-weight: 600; color: var(--action); }
   .cta { white-space: nowrap; }
+  .search-link { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: var(--r-sm); color: var(--ink); }
+  .search-link:hover { background: var(--surface); color: var(--action); }
   .mnav { display: none; margin-left: auto; }
   .mnav summary { list-style: none; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: var(--r-sm); border: 1px solid var(--line); cursor: pointer; }
   .mnav summary::-webkit-details-marker { display: none; }
@@ -92,6 +95,8 @@ const path = Astro.url.pathname;
   .mnav__panel .btn { width: 100%; }
   @media (max-width: 1020px) {
     .nav, .cta { display: none; }
+    .search-link { margin-left: auto; }
+    .mnav { margin-left: 0; }
     .mnav { display: block; }
   }
 </style>
