@@ -58,7 +58,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 - **Done:**
   - `src/content/posts/get-cited-in-google-ai-overviews.mdx`: 8 chapters + 30-day plan, mistakes, bottom line; Semrush table with source line; CTR-by-position table; triggers; 10 citation steps with answer-first template and before/after rewrite; Search Console tracking; opt-out decision table; AI Mode; local question table by industry. 3,652 body words + 6 FAQs (about 4,080 on the page); 6 Figures; Semrush tooltip; LeadMagnet; 5 further-reading callouts; SERP preview and schema links. Still `draft: true`, publish date 2027-01-25.
   - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796395603-e4f4).
-- **Pending / next:** Anjam reviews #17 (images, cited-page example, rewrite price placeholder, checklist link, CTA, [VERIFY] notes).
+- **Pending / next:** Anjam reviews #17 (images, cited-page example, rewrite price placeholder, checklist link, CTA, [VERIFY] notes). Next: #18 SEO Pricing.
 
 ## R-035 · 2026-12-04 14:35 PT · Article #16 draft: GEO vs AEO vs SEO
 

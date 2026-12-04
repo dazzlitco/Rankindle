@@ -83,7 +83,7 @@
 6q. [ ] **Anjam:** review `/rank-in-google-maps-3-pack/` (planned Wed Jan 20): 5 images, rank-grid before/after placeholder, audit sheet link, CTA, 6 [VERIFY] notes
 6r. [ ] **Anjam:** review `/geo-vs-aeo-vs-seo/` (planned Fri Jan 22): 5 images, three-places example placeholder, checklist sheet link, CTA, 5 [VERIFY] notes
 6s. [ ] **Anjam:** review `/get-cited-in-google-ai-overviews/` (planned Mon Jan 25): 6 images, cited-page example placeholder, price placeholder in rewrite example, checklist link, CTA, 8 [VERIFY] notes
-6t. [ ] Next article per plan: research + draft
+6t. [ ] Article #18 "SEO Pricing" (planned Wed Jan 27): research + draft
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)
