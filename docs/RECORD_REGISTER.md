@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-036 | 2026-12-04 | 14:50 | Article #17 draft: AI Overviews SEO | Content | Full ARTICLE_PROMPT process; late-2026 Search Console AI data and opt-out control |
 | R-035 | 2026-12-04 | 14:35 | Article #16 draft: GEO vs AEO vs SEO | Content | Full ARTICLE_PROMPT process; Google position, GEO paper, geo-targeting trap |
 | R-034 | 2026-12-04 | 14:25 | Article #15 draft: How to Rank in Google Maps | Content | Full ARTICLE_PROMPT process; 2026 top-15 factors by control, spam reporting, grid tracking |
 | R-033 | 2026-12-04 | 14:15 | Article #14 draft: Local Citations | Content | Full ARTICLE_PROMPT process; country tables, Google third-party data angle, audit process |
@@ -45,6 +46,19 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-036 · 2026-12-04 14:50 PT · Article #17 draft: AI Overviews SEO
+
+- **Request:** draft #17 "AI Overviews SEO" following `ARTICLE_PROMPT.md`, which Anjam attached.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/17-get-cited-in-google-ai-overviews.md`:
+  - Keyword Magic: "ai overviews" 24,694 keywords (432,180 volume, mostly consumer); "ai overview seo" 1,336 keywords (18,550 volume, avg KD 38); 2,664 AI Overview questions; bulk overview of 24 searches.
+  - Top 10, plus organic keywords for 2 competitor pages: Semrush 155, HubSpot 22 (Ahrefs and seo.com had no data).
+  - Measured length: HubSpot about 4,000, Semrush about 3,000, seo.com about 2,100, Ahrefs about 2,000.
+  - Facts checked: Google AI features documentation, Ahrefs 58% CTR update (Feb 2026), Pew Research (July 2025), Search Console Generative AI reports (June 2026), global AI control (Aug 31, 2026), clicks/CTR and query groups (Dec 1, 2026).
+- **Done:**
+  - `src/content/posts/get-cited-in-google-ai-overviews.mdx`: 8 chapters + 30-day plan, mistakes, bottom line; Semrush table with source line; CTR-by-position table; triggers; 10 citation steps with answer-first template and before/after rewrite; Search Console tracking; opt-out decision table; AI Mode; local question table by industry. 3,652 body words + 6 FAQs (about 4,080 on the page); 6 Figures; Semrush tooltip; LeadMagnet; 5 further-reading callouts; SERP preview and schema links. Still `draft: true`, publish date 2027-01-25.
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796395603-e4f4).
+- **Pending / next:** Anjam reviews #17 (images, cited-page example, rewrite price placeholder, checklist link, CTA, [VERIFY] notes).
 
 ## R-035 · 2026-12-04 14:35 PT · Article #16 draft: GEO vs AEO vs SEO
 

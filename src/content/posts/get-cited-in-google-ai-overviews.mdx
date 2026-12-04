@@ -1,41 +1,432 @@
 ---
 title: "AI Overviews SEO: How to Get Cited in Google's AI Overviews"
 seoTitle: "AI Overviews SEO: How to Get Cited in Google's AI Overviews"
-description: "How Google picks the sources it cites in AI Overviews, and how to make your pages more likely to be one of them."
-promise: "Make your pages the clearest, most trusted answer on the topic."
+description: "AI Overviews SEO for small businesses: how Google picks sources, how to get cited, how to track it in Search Console's new AI report, and whether to opt out."
+promise: "How Google chooses the sources it cites, what to change on your pages, and how to measure it with the new Search Console data."
 category: ai-search
 type: how-to
 stage: deeper
 author: anjam-javed
-published: 2026-12-03
-takeaways: []
-faqs: []
-affiliate: false
+published: 2027-01-25
+heroAlt: "Google AI Overview at the top of search results with cited source links highlighted on the right"
+takeaways:
+  - "AI Overviews appear mainly for informational questions, and they reduce clicks to the top organic result. Ahrefs measured a 58% lower clickthrough rate for position one."
+  - "Google says there are no extra requirements to appear in AI Overviews: a page must be indexed and eligible to show a snippet, and normal SEO best practices apply."
+  - "Pages that rank well organically are far more likely to be cited, so AI Overviews SEO starts with ranking."
+  - "Structure pages so they're easy to quote: question headings, direct answers, specific facts, and coverage of the follow-up questions people ask next."
+  - "Search Console now has a Generative AI performance report with impressions, and since December 2026, clicks and CTR from AI features."
+  - "You can opt out of AI Overviews with a Search Console control, but most small businesses shouldn't: being cited is visibility you'd otherwise lose."
+faqs:
+  - q: "How do I get my website cited in AI Overviews?"
+    a: "Make sure your page is indexed and allowed to show a snippet, rank well for the question in normal search, and structure the page so it's easy to quote: a question-style heading, a direct one- or two-sentence answer, specific facts, and sections that answer the follow-up questions people ask next. Keep the content accurate, up to date and clearly written by someone with real experience."
+  - q: "Do AI Overviews reduce clicks?"
+    a: "Usually, yes. Ahrefs found that when an AI Overview appears, the top-ranking page gets about 58% fewer clicks on average. A Pew Research Center study found people clicked a regular search result less often when an AI summary appeared. Being cited inside the Overview helps you keep some of that visibility."
+  - q: "How do I know if my site is cited in AI Overviews?"
+    a: "Use the Generative AI performance report in Google Search Console, which shows impressions from AI Overviews and AI Mode and, since December 2026, clicks and click-through rate. You can also check your key questions manually or use a rank tracker that monitors AI Overview citations."
+  - q: "Can I opt out of AI Overviews?"
+    a: "Yes. Search Console has a control that stops your content appearing in AI Overviews, AI Mode and AI features in Discover, and Google says it doesn't affect your regular rankings. You can also limit what Google shows with nosnippet or max-snippet rules, but those affect normal snippets too."
+  - q: "Does schema help with AI Overviews?"
+    a: "Structured data helps Google understand your page, and Google recommends making sure it matches the visible content. It isn't a requirement for AI Overviews and won't get you cited on its own, but it's part of good SEO that supports AI features."
+  - q: "What is the difference between AI Overviews and AI Mode?"
+    a: "AI Overviews are AI-generated summaries shown at the top of some normal Google results. AI Mode is a separate, conversational search experience where people ask follow-up questions. Both use Google's search index and may use different models, so the sources they cite can differ."
+affiliate: true
+leadMagnet:
+  title: "Free: AI Overviews Page Checklist (Google Sheet)"
+  text: "A page-by-page checklist for AI Overview eligibility, answer structure and follow-up questions, plus a monthly tracker for AI impressions, clicks and citations. [PLACEHOLDER: link to the real sheet]"
+  href: "/templates/"
 relatedTool: serp-snippet-preview
 featured: true
 draft: true
 primaryKeyword: "ai overviews seo"
-secondaryKeywords: ["how to get cited in ai overviews", "google ai overviews"]
+secondaryKeywords: ["ai overview seo", "how to rank in ai overviews", "how to optimize for ai overviews", "ai overview optimization", "how to show up in ai overviews", "ai overview tracker", "google ai overviews", "ai mode seo"]
 ---
 
-<Callout variant="note">This guide is an outline. It will be written, tested and published soon.</Callout>
+Search for almost any question on Google and you'll see it: an AI-generated summary at the top of the page, with a few small source links beside it. That's an **AI Overview**, and it's changed how people use search.
 
-## What AI Overviews are
+For website owners, the news is mixed. AI Overviews take clicks away from regular results. But the businesses Google **cites** inside them get visibility that sits above everything else on the page.
 
-[DRAFT: section to be written. Add real examples, screenshots or data from our own sites.]
+"AI overview optimization" and "how to rank in AI Overviews" each get around **1,000 searches a month** in the US. Most guides answering them were written before Google added AI data to Search Console, so they say you can't measure it. You now can.
 
-## How sources get chosen
+In this guide you'll learn how AI Overviews choose their sources, how to structure your pages to get cited, how to track citations with Search Console's new Generative AI report, and whether you should opt out.
 
-[DRAFT: section to be written. Add real examples, screenshots or data from our own sites.]
+Let's dive in.
 
-## Structuring pages for citation
+<Figure
+  placeholder="Annotated screenshot: a Google AI Overview for a service question (e.g., 'how often should a boiler be serviced'), labeled: AI summary text, cited source cards/links on the right, 'Show more', and the organic results pushed below"
+  file="ai-overviews-seo-labeled-example.webp"
+  alt="Google AI Overview with the AI summary and cited source links labeled above the organic results"
+  keywords="ai overviews seo, google ai overviews, ai overview citations"
+  caption="Being one of the cited sources is the new 'position zero'."
+/>
 
-[DRAFT: section to be written. Add real examples, screenshots or data from our own sites.]
+<ChapterHeader n={1} title="What are AI Overviews?" />
 
-## Trust signals that help
+**AI Overviews** are AI-generated summaries that Google shows at the top of some search results. They answer the question directly and link to a small number of sources the AI used.
 
-[DRAFT: section to be written. Add real examples, screenshots or data from our own sites.]
+Google says AI Overviews appear only when its systems decide they add something beyond the normal results, so they often don't show. When they do, they sit above the organic results and often push them well down the page, especially on mobile.
 
-## Tracking AI Overview citations
+### How AI Overviews build an answer
 
-[DRAFT: section to be written. Add real examples, screenshots or data from our own sites.]
+Google says AI Overviews and **AI Mode** may use a technique called **query fan-out**: issuing several related searches across subtopics and sources to build a response. So for "how often should I service my boiler?", Google might also look at related questions like boiler service cost, signs a boiler needs servicing and what a service includes.
+
+That matters for you: a page that answers the main question **and** the likely follow-ups gives Google more reasons to cite it.
+
+<Callout variant="note">[VERIFY before publishing: link Google's "AI features and your website" (developers.google.com/search/docs/appearance/ai-features) for query fan-out and when AI Overviews appear.]</Callout>
+
+### AI Overviews vs AI Mode
+
+**AI Mode** is a separate, conversational search experience where people ask follow-up questions in a chat-style view. Google says AI Overviews and AI Mode may use different models and techniques, so the responses and links they show can differ. The way to appear in both is the same.
+
+### What people search for
+
+| Search | US searches/month | KD | CPC |
+| --- | --- | --- | --- |
+| google ai mode | 135,000 | 78 | $12.09 |
+| ai overview | 60,500 | 87 | $1.88 |
+| google ai overview | 8,100 | 70 | $5.37 |
+| how to turn off ai overview | 6,600 | 62 | n/a |
+| people also ask | 6,600 | 58 | $5.03 |
+| featured snippets | 2,400 | 70 | $11.80 |
+| ai overview tracker | 1,300 | 23 | $13.62 |
+| ai overview checker | 1,300 | 33 | $6.79 |
+| zero click searches | 1,300 | 50 | $9.63 |
+| ai overview optimization | 1,000 | 46 | $18.57 |
+| how to rank in ai overviews | 1,000 | 43 | $11.90 |
+| how to optimize for ai overviews | 880 | 51 | $9.93 |
+| how to show up in ai overviews seo | 720 | 39 | n/a |
+| ai overview seo | 590 | 44 | $7.56 |
+| ai overviews seo | 480 | 45 | $7.56 |
+| query fan-out | 480 | 47 | $5.49 |
+| ai mode seo | 260 | 37 | n/a |
+
+*Source: Semrush, US database, December 2026. KD is keyword difficulty (0 to 100). CPC is the average advertisers pay per click.*
+
+Three things stand out:
+
+1. **Users and businesses want different things.** "How to turn off AI Overview" gets 6,600 searches a month from users, while businesses search for how to get *into* them.
+2. **Tracking is the big gap.** "AI overview tracker" and "AI overview checker" together get 2,600 searches. Owners want to know whether they're cited. (Chapter 5 shows how.)
+3. **AI Mode is huge.** "Google AI mode" gets 135,000 searches a month, so plan for both AI Overviews and AI Mode.
+
+<ChapterHeader n={2} title="How AI Overviews affect clicks and SEO" />
+
+Let's be honest about the impact before we get to the fixes.
+
+### AI Overviews take clicks from top results
+
+Ahrefs compared clickthrough rates for 300,000 keywords before AI Overviews (December 2023) and after (December 2025). When an AI Overview appeared, the top-ranking page got about **58% fewer clicks** than expected. Lower positions lost clicks too:
+
+| Position | Change in clickthrough rate when an AI Overview appears |
+| --- | --- |
+| 1 | -58.0% |
+| 2 | -50.8% |
+| 3 | -46.4% |
+| 5 | -32.6% |
+| 10 | -19.4% |
+
+A **Pew Research Center** study of real browsing data from 900 US adults (March 2025) found the same pattern: people were less likely to click a regular result when an AI summary appeared, and they **very rarely clicked the sources** cited inside the summary itself.
+
+<Callout variant="note">[VERIFY before publishing: link Ahrefs' "Update: AI Overviews Reduce Clicks by 58%" (February 2026) and Pew Research Center's "Google users are less likely to click on links when an AI summary appears in the results" (July 2025), and re-check each figure.]</Callout>
+
+### Which searches are affected
+
+Ahrefs found that **99.2%** of keywords that trigger AI Overviews are **informational**: questions like "how", "what" and "why". Searches with clear buying or local intent ("emergency plumber near me", "book a dentist") are much less likely to show one. Those are usually dominated by ads, the map pack and organic results.
+
+For a small business, that means:
+
+- **Your money searches** (service plus town) are mostly unaffected. Keep focusing on your Business Profile and service pages.
+- **Your informational content** (blog posts, guides, FAQs) is where AI Overviews hit hardest, and where being cited matters most.
+
+<Figure
+  placeholder="Simple bar chart (our design, data from Ahrefs Dec 2025): change in CTR by position when an AI Overview appears, positions 1–10. Source line under the chart."
+  file="ai-overviews-seo-ctr-impact-by-position.webp"
+  alt="Bar chart showing how much clickthrough rate falls at each Google position when an AI Overview appears"
+  keywords="do ai overviews reduce clicks, zero click searches, ai overviews impact on seo"
+  caption="The higher you rank, the more clicks an AI Overview can take. Source: Ahrefs, December 2025 data."
+/>
+
+### What triggers an AI Overview?
+
+Google doesn't publish a list, but the patterns are consistent. AI Overviews are most likely for:
+
+- **Questions**, especially ones starting with "how", "what", "why", "can" and "is".
+- **Longer, specific searches**: several words describing a situation ("why does my boiler keep losing pressure").
+- **Comparisons and explanations**: "X vs Y", "is it worth…", "what's the difference between…".
+- **Non-branded searches**: people searching a topic, not a company name.
+
+They're least likely for **navigational searches** (a brand name), **local "near me" searches** and searches where someone clearly wants to buy or book now.
+
+So when you plan content, sort your customer questions into two lists: those that trigger AI Overviews (aim to be cited) and those that don't (aim to rank and convert).
+
+### So why bother with AI Overviews?
+
+Because the alternative is worse. If an AI Overview answers the question and **you're not cited**, you lose most of the visibility. If you **are** cited, your name and link sit at the top of the page, often above competitors who outrank you organically. And people who do click from an AI Overview have usually already read a summary, so they arrive better informed.
+
+<ChapterHeader n={3} title="How Google chooses AI Overview sources" />
+
+Google is unusually clear about this.
+
+### There are no special requirements
+
+Google's documentation says the same SEO best practices apply to AI features, and that **there are no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary**. To be shown as a supporting link, a page must be **indexed** and **eligible to be shown in Google Search with a snippet**.
+
+In 2026 Google published a full guide, "Optimizing your website for generative AI features on Google Search", which says SEO is still relevant because its generative AI features are rooted in its core Search ranking and quality systems.
+
+<Callout variant="note">[VERIFY before publishing: link Google's "AI features and your website" and "Optimizing your website for generative AI features on Google Search" pages.]</Callout>
+
+### Ranking pages get cited more
+
+Because AI Overviews come from Google's index and ranking systems, pages that rank well are far more likely to be cited. Industry studies consistently find that most AI Overview citations come from pages that also rank on page one for the same or related searches.
+
+<Callout variant="note">[VERIFY before publishing: add one current study on the overlap between AI Overview citations and top-10 organic results (e.g., SE Ranking or Ahrefs), linking the original.]</Callout>
+
+### What makes a page easy to cite
+
+From Google's guidance and what consistently gets cited, the pages that win tend to:
+
+- **Answer the question directly**, near the top, in plain language.
+- **Cover the follow-up questions** (fan-out) on the same page.
+- **Include specific facts**: numbers, steps, prices, timescales, examples.
+- **Show real experience**: original photos, case examples, named authors with credentials.
+- **Be technically clean**: indexed, fast, crawlable, not blocking snippets.
+
+<Callout variant="further"><a href="/geo-vs-aeo-vs-seo/">GEO vs AEO vs SEO: What Actually Changes (and What Doesn't)</a></Callout>
+
+<ChapterHeader n={4} title="How to get cited in AI Overviews: 10 steps" />
+
+### 1. Check your pages are eligible
+
+A page can only be cited if it's **indexed** and **allowed to show a snippet**. Check:
+
+- The page shows as indexed in Search Console's URL Inspection tool.
+- There's no `noindex` tag.
+- You're not using `nosnippet`, a very low `max-snippet` value or `data-nosnippet` on the main content (common on some themes and legal pages).
+- Your robots.txt doesn't block Googlebot.
+
+### 2. Rank for the question first
+
+AI Overviews SEO starts with normal SEO. Find the questions your customers ask, check which already show AI Overviews, and make sure you have a page that can rank for each. Improve pages already in positions 4 to 15 first. They're the closest to being cited.
+
+<Callout variant="tooltip">Semrush's position tracking and Organic Research show which of your keywords trigger AI Overviews and whether your site is cited, so you can prioritize the right pages. <a href="/go/semrush/" rel="sponsored nofollow">Try Semrush free</a></Callout>
+
+### 3. Put a direct answer first
+
+Under a **question-style heading**, start with a one- or two-sentence answer that could stand on its own. Then explain.
+
+> **How often should a gas boiler be serviced?**
+> Most manufacturers recommend servicing a gas boiler once a year. Annual servicing also keeps most boiler warranties valid and helps catch faults before winter.
+
+That first sentence is what Google (and other AI tools) can lift straight into a summary.
+
+### 4. Answer the follow-up questions too
+
+Because of query fan-out, Google looks at related questions. Add short sections for the obvious next questions: cost, how long it takes, signs you need it, what's included, DIY vs professional. Use Google's "People also ask" box and your own customer calls for ideas.
+
+<Figure
+  placeholder="Annotated wireframe of a service/FAQ page built for AI Overviews: question H2, 1–2 sentence direct answer, short supporting paragraph, follow-up question H3s (cost, time, signs, what's included), a table of specifics, author box with credentials, original photo"
+  file="ai-overviews-seo-answer-first-page-structure.webp"
+  alt="Wireframe of a page structured for AI Overviews with question headings, direct answers and follow-up questions"
+  keywords="how to optimize for ai overviews, ai overview optimization, answer first content"
+  caption="Question, direct answer, follow-ups, specifics: the structure AI Overviews quote."
+/>
+
+### 5. Use specific facts, not vague claims
+
+"Costs vary" won't be quoted. "Most boiler services cost between $X and $Y in [area], and take about an hour" might be. Use real numbers from your own work, and link to reliable sources for anything you didn't measure yourself.
+
+### 6. Show experience and expertise
+
+Add a named author or reviewer with relevant qualifications, original photos from real jobs, and examples from your own work. Google's guidance repeatedly emphasizes helpful, reliable, people-first content, and these are the clearest signals of it.
+
+### 7. Use clear structure: lists, tables and steps
+
+Steps, comparison tables and short lists are easy for AI systems to extract and for people to scan. Keep paragraphs short. Use one idea per section.
+
+### 8. Add structured data that matches the page
+
+Add relevant structured data (for example LocalBusiness, Article, Product or HowTo where it genuinely fits) and make sure it **matches the visible content**. It helps Google understand your page; it won't get you cited on its own. Our free <a href="/tools/schema-generator/">Schema Generator</a> creates LocalBusiness markup.
+
+### 9. Write titles and descriptions that earn the click
+
+When you're cited, the people who do click are choosing between sources. A clear, specific title helps. Preview yours with our free <a href="/tools/serp-snippet-preview/">SERP Snippet Preview</a>.
+
+### 10. Keep it fresh
+
+Update facts, prices and dates when they change, and review your most important answer pages at least once a year. Outdated information is less likely to be trusted and quoted.
+
+### Example: rewriting a page section for AI Overviews
+
+Here's a typical section from a small business website, and the same section rewritten to be easier to cite.
+
+**Before:**
+
+> **Our Boiler Services**
+> At Smith Heating we pride ourselves on providing top-quality boiler services to customers across the area. Our friendly, experienced team can help with all your boiler needs. Contact us today to find out more!
+
+It's friendly, but it answers no question, gives no facts and can't be quoted.
+
+**After:**
+
+> **How often should a boiler be serviced?**
+> Most manufacturers recommend servicing a gas boiler once a year, and an annual service is usually required to keep the warranty valid.
+>
+> **What does a boiler service include?**
+> A standard service takes about 45 to 60 minutes. The engineer checks the flue and gas pressure, cleans key components, tests safety devices and gives you a written record.
+>
+> **How much does a boiler service cost in [town]?**
+> Most of our boiler services in [town] cost between $[X] and $[Y], depending on the boiler type. [PLACEHOLDER: real local price range]
+>
+> **Signs your boiler needs servicing sooner**
+> Yellow flames, pressure dropping below 1 bar, strange noises or a rise in your gas bill.
+
+The rewrite answers four questions people actually ask, each with a direct answer and specific facts. It's more useful to customers, and far easier for Google to cite. Add an author box ("Reviewed by [name], Gas Safe registered engineer, 15 years' experience") and a real photo, and the page shows experience too.
+
+<Callout variant="note">[VERIFY before publishing: replace the example's service details and prices with accurate, region-appropriate facts (for example, US vs UK boiler terms and registration schemes).]</Callout>
+
+<LeadMagnet title="Free: AI Overviews Page Checklist (Google Sheet)" text="A page-by-page checklist for AI Overview eligibility, answer structure and follow-up questions, plus a monthly tracker for AI impressions, clicks and citations. [PLACEHOLDER: link to the real sheet]" href="/templates/" button="Get the checklist" />
+
+<Callout variant="example">[PLACEHOLDER: screenshot of one of our or a client's pages cited in an AI Overview, next to the section of the page that was quoted, with the date and query.]</Callout>
+
+<ChapterHeader n={5} title="How to track AI Overview citations" />
+
+Until 2026, you couldn't see AI Overview performance separately in Google's own tools. That's changed.
+
+### Search Console's Generative AI performance report
+
+In **June 2026**, Google added **Search Generative AI performance reports** to Search Console. They show how often your pages appear in **AI Overviews and AI Mode** (and in AI features in Discover), with data from **May 18, 2026** onwards, broken down by page, country and device.
+
+On **December 1, 2026**, Google started rolling out **clicks and click-through rate** from AI features in the same report, and announced **query groups** (themed groups of searches) and an **AI impression share** range for each group.
+
+AI feature data also stays inside your normal Performance report totals, so your overall numbers still include it.
+
+<Callout variant="note">[VERIFY before publishing: link Google's Search Central blog post on the Generative AI performance reports (June 2026) and the December 2026 update, and re-check what data is live for all sites.]</Callout>
+
+<Figure
+  placeholder="Screenshot: Google Search Console 'Generative AI in Search' performance report showing impressions and clicks from AI Overviews and AI Mode over time, with the Pages tab listing top cited pages"
+  file="ai-overviews-seo-search-console-generative-ai-report.webp"
+  alt="Google Search Console Generative AI performance report showing impressions and clicks from AI Overviews and AI Mode"
+  keywords="ai overview tracker, google search console ai overviews, ai overviews seo"
+  caption="Search Console now shows how often your pages appear in AI Overviews and AI Mode."
+/>
+
+### Manual checks
+
+For your 10 to 20 most important questions, search Google once a month (signed out, or in a private window) and record:
+
+- Does an AI Overview appear?
+- Are you cited? In which position among the sources?
+- Which competitors are cited?
+
+Results vary by location, device and time, so treat manual checks as a sample, not a precise measurement.
+
+### Rank trackers
+
+Many rank tracking tools now record whether an AI Overview appears for each keyword and which URLs it cites. That's useful when you track dozens or hundreds of keywords.
+
+### What to track monthly
+
+| Metric | Where |
+| --- | --- |
+| AI feature impressions and clicks | Search Console Generative AI report |
+| Pages cited most often | Search Console Generative AI report (Pages) |
+| Citations for your key questions | Manual checks or a rank tracker |
+| Organic clicks and CTR for the same pages | Search Console Performance report |
+| Leads from organic search | Analytics, call tracking, CRM |
+
+<ChapterHeader n={6} title="Can you opt out of AI Overviews? (And should you?)" />
+
+### Your options
+
+1. **The Search Console control.** In 2026 Google added a setting that blocks your content from appearing in AI Overviews, AI Mode and AI features in Discover. It was rolled out to all websites worldwide by **August 31, 2026**, and Google says it doesn't affect your regular search rankings.
+2. **Snippet controls.** `nosnippet`, `max-snippet` and `data-nosnippet` limit what Google can show from your pages. They also affect normal search snippets, so they're a blunt tool.
+
+<Callout variant="note">[VERIFY before publishing: confirm the current name and location of the Search Console AI control, and Google's statement that it doesn't affect organic rankings.]</Callout>
+
+### Should a small business opt out?
+
+For most small businesses: **no.** Opting out doesn't bring the clicks back; it just means the AI Overview cites someone else.
+
+| Situation | Our suggestion |
+| --- | --- |
+| Local service business | Stay in. Being cited builds trust, and your money searches are mostly map pack and organic anyway. |
+| Your content is cited and brings leads | Stay in, and keep improving those pages. |
+| Publisher whose income depends on page views | Test carefully on a section of the site, and measure before and after. |
+| Paid or members-only information being summarized for free | Consider snippet controls on those specific pages. |
+
+<Callout variant="further"><a href="/ai-seo-for-small-businesses/">AI Search Optimization for Small Businesses: Get Found in ChatGPT and AI Overviews</a></Callout>
+
+<ChapterHeader n={7} title="AI Mode SEO: what's different" />
+
+AI Mode is a chat-style search experience. People ask longer questions and follow-ups ("which of those is best for a small house?"), and Google draws on many searches behind the scenes.
+
+What that means for your pages:
+
+- **Cover topics thoroughly**, not just single keywords. A page that answers the main question and the next three is more useful in a conversation.
+- **Comparisons and "which is best for…" content** matter more, because AI Mode users often ask to compare options.
+- **The fundamentals are the same.** Google says the same SEO best practices apply to AI Overviews and AI Mode, and AI Mode clicks and impressions are counted in Search Console.
+
+<Figure
+  placeholder="Screenshot: Google AI Mode conversation with an initial question and a follow-up question, showing the cited sources panel for the follow-up answer"
+  file="ai-overviews-seo-ai-mode-follow-up.webp"
+  alt="Google AI Mode conversation showing a follow-up question and the sources cited in the answer"
+  keywords="ai mode seo, google ai mode, query fan-out"
+  caption="In AI Mode, follow-up questions bring in new sources. Cover the next question too."
+/>
+
+<ChapterHeader n={8} title="AI Overviews for local businesses" />
+
+If you're a local service business, here's the practical picture:
+
+- **Local "near me" and service-plus-town searches** are dominated by the map pack and ads, not AI Overviews. Your Google Business Profile, reviews and service pages still matter most.
+- **Research questions** ("how much does a new roof cost?", "do I need a permit for a deck?") often show AI Overviews. These are where your helpful content can get you cited, and where future customers first meet your brand.
+- **Location-specific facts** help: local regulations, typical local prices, climate-related advice, permit rules in your area. They're harder for national sites to answer well.
+
+Here are examples of research questions where a local business can realistically earn a citation:
+
+| Industry | Questions that often trigger AI Overviews |
+| --- | --- |
+| Plumbing and heating | How often should a boiler be serviced? Why is my water heater making noise? |
+| Roofing and building | How long does a new roof last? Do I need planning permission for an extension? |
+| Dental | How long does teeth whitening last? Is a root canal painful? |
+| Legal | How long does probate take in [state/country]? What does a will cost? |
+| Accounting | When is the tax filing deadline for sole traders? What expenses can I claim? |
+| Auto repair | How often should brake pads be replaced? Why is my check engine light on? |
+
+Pick five questions your customers ask most, write the best answer on the web for your area, and link each answer to the relevant service page.
+
+<Callout variant="further"><a href="/local-seo-guide/">Local SEO for Small Businesses: The Complete Guide</a></Callout>
+
+<Callout variant="further"><a href="/get-recommended-by-chatgpt/">How to Get Your Business Recommended by ChatGPT</a></Callout>
+
+## Your 30-day AI Overviews plan
+
+**Week 1: Find your opportunities.** List 20 questions your customers ask. Search each and note whether an AI Overview appears and who's cited. Check your Search Console Generative AI report for pages already appearing.
+
+**Week 2: Fix eligibility.** Make sure your key pages are indexed, not blocking snippets, and fast. Fix any `noindex` or `nosnippet` problems.
+
+**Week 3: Restructure your best pages.** For your top 5 question pages: add question headings, direct answers, follow-up sections, specific facts, an author box and original photos.
+
+**Week 4: Measure and repeat.** Record AI impressions, clicks and citations. Then move to the next 5 pages.
+
+## Common AI Overviews SEO mistakes
+
+- **Panicking and opting out**, which hands the citation to a competitor.
+- **Blocking snippets by accident** with theme settings or `nosnippet`.
+- **Writing vague content** without specific facts or a direct answer.
+- **Ignoring follow-up questions** that query fan-out pulls in.
+- **Chasing AI Overviews instead of rankings.** Rank first; citations follow.
+- **Measuring only total traffic.** Use the Generative AI report to see AI visibility separately.
+- **Creating AI-generated filler pages** to "target" AI Overviews. Google's guidance favors helpful, people-first content.
+
+<Callout variant="further"><a href="/small-business-seo-checklist/">SEO Checklist for Small Businesses: 60 Steps in Priority Order</a></Callout>
+
+## The bottom line
+
+1. AI Overviews mainly appear for **informational questions** and take clicks from top results: about **58% fewer** for position one, per Ahrefs.
+2. Google says there are **no special requirements**: be indexed, be snippet-eligible, follow SEO best practices.
+3. **Rank first.** Pages that rank well are far more likely to be cited.
+4. Make pages **easy to quote**: question headings, direct answers, follow-up sections, specific facts and real experience.
+5. Track AI visibility in Search Console's **Generative AI performance report**, which now includes clicks.
+6. Most small businesses **shouldn't opt out**: being cited beats being skipped.
+7. For local businesses, AI Overviews matter most for **research questions**; your money searches still run on the map pack and service pages.
+
+[PLACEHOLDER: CTA. e.g., "Want to know which of your pages appear in AI Overviews? Get a free AI visibility check from Dazzlit."]
