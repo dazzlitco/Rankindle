@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-044 | 2026-12-04 | 09:10 | Cadence and timing for new page types | Planning | Industry keyword pages on Sundays; all new page work waits until month 1 is finalized and scheduled |
 | R-043 | 2026-12-04 | 09:05 | New page types approved | Planning | Free tools, [industry] keywords pages, SEO glossary |
 | R-042 | 2026-12-04 | 09:00 | Month 2 plan approved | Content | 20 articles #21–#40 added to articles.py as ARTICLES_M2 |
 | R-041 | 2026-12-04 | 09:20 | Competitor research (Backlinko, WordStream + 10) and revised month 2 (KD 25 or lower) | Research | Article opportunities, free tools to build, programmatic and glossary pages; ARTICLE_PROMPT KD rule |
@@ -53,6 +54,12 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-044 · 2026-12-04 09:10 PT · Cadence and timing for new page types
+
+- **Request:** industry keyword pages publish on Sundays; wait to build tools, industry keyword pages and glossary until all month-1 articles are finalized and scheduled.
+- **Done:** STATUS 6y updated.
+- **Pending / next:** Anjam's review of month-1 drafts; publish each on approval.
 
 ## R-043 · 2026-12-04 09:05 PT · New page types approved
 

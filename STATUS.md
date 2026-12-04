@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 09:05 PT (session R-043) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 09:10 PT (session R-044) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -93,7 +93,8 @@
 6x. [x] **Anjam approved** (Dec 4, 2026) the REVISED Month 2 plan (KD 25 or lower; #21–#40, Wed Feb 3 to Fri Mar 19, 2027) in [docs/EDITORIAL_CALENDAR.md](docs/EDITORIAL_CALENDAR.md), or swap from the reserve list. Entries in `tools/editorial/articles.py` (`ARTICLES_M2`). Claude drafts them one by one with ARTICLE_PROMPT.md when Anjam says "draft next article #NN".
 6y. [x] **Anjam approved** (Dec 4, 2026) all three new page types from the competitor research:
     - **Free tools** (build order): 1 Keyword Density Checker (keyword density checker 2,400/KD 5), 2 Title & Meta Description Checker (title tag checker 1,000/0; meta description checker 1,000/37), 3 SEO ROI Calculator (880/10); then page-fetch checkers via Cloudflare Functions (H1 880/18, canonical 720/22, sitemap 2,400/33, robots.txt 1,000/47). Retarget existing tools: robots txt generator (880/0), local business schema generator (720/1) + FAQ schema, serp simulator (1,000/39), google review link generator (590/29).
-    - **[Industry] keywords pages**, one per playbook: plumbing, construction, dental (+ dental seo keywords), law firm, hvac (month 1 playbooks); roofing, chiropractic, electrician, restaurant, real estate, landscaping (month 2). Proposed cadence: Tuesdays, starting the week after each playbook goes live.
+    - **[Industry] keywords pages**, one per playbook: plumbing, construction, dental (+ dental seo keywords), law firm, hvac (month 1 playbooks); roofing, chiropractic, electrician, restaurant, real estate, landscaping (month 2). Cadence (Anjam, Dec 4, 2026): Sundays, starting the Sunday after each playbook goes live.
+    - **Timing (Anjam, Dec 4, 2026):** start tools, industry keyword pages and glossary work only after all month-1 articles are finalized and scheduled for publishing.
     - **SEO glossary**: hub = month 2 #22 (seo glossary 2,400/13 + seo acronyms 2,400/15); later, full term pages only for terms with KD 25 or lower.
 6z. [ ] Rule (Anjam, Dec 4, 2026): launch-phase article keywords KD 25 or lower; tool keywords may be higher if on-niche. ARTICLE_PROMPT Step 1 to be updated to match.
 7. [ ] Create the 3 templates (Google Sheets) and link them
