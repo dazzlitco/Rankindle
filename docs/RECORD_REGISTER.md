@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-037 | 2026-12-04 | 07:16 | Article #18 draft: SEO Pricing | Content | Full ARTICLE_PROMPT process; survey-based price ranges; #17 figure count corrected to 5 |
 | R-036 | 2026-12-04 | 14:50 | Article #17 draft: AI Overviews SEO | Content | Full ARTICLE_PROMPT process; late-2026 Search Console AI data and opt-out control |
 | R-035 | 2026-12-04 | 14:35 | Article #16 draft: GEO vs AEO vs SEO | Content | Full ARTICLE_PROMPT process; Google position, GEO paper, geo-targeting trap |
 | R-034 | 2026-12-04 | 14:25 | Article #15 draft: How to Rank in Google Maps | Content | Full ARTICLE_PROMPT process; 2026 top-15 factors by control, spam reporting, grid tracking |
@@ -47,6 +48,20 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 ---
 
+## R-037 · 2026-12-04 07:16 PT · Article #18 draft: SEO Pricing
+
+- **Request:** draft #18 "SEO Pricing" following `ARTICLE_PROMPT.md`, which Anjam attached.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/18-seo-pricing.md`:
+  - Keyword Magic: "seo pricing" 3,027 keywords (69,910 volume, avg KD 26%); 482 "seo cost" questions (12,560 volume); bulk overview of 23 searches.
+  - Top 10, plus organic keywords for 2 competitor pages: Backlinko 310, Ahrefs 237 (WebFX had no data).
+  - Measured length: Backlinko about 3,000–3,500, Orbit Media about 2,300, Ahrefs about 2,000.
+  - Data: Ahrefs 439-provider pricing survey, Backlinko 300+ professionals survey (Dec 2025), Sitechecker 2026 agency study (73 agencies). All flagged [VERIFY].
+- **Done:**
+  - `src/content/posts/seo-pricing.mdx`: 9 chapters + budgeting, mistakes, bottom line; survey price table; Semrush table with source line; 5 pricing models with comparison table; local SEO cost; what you get at 4 budget tiers; audit cost, "why so expensive", "is cheap SEO worth it"; costs by business type; prices by country incl. UK; proposal checklist, red flags, questions to ask; DIY cost; break-even ROI example. 3,585 body words + 6 FAQs; 6 Figures; Semrush tooltip; LeadMagnet (proposal scorecard); 5 further-reading callouts; Page Speed Checker and other free tool links. Still `draft: true`, publish date 2027-01-27.
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796397396-c98b).
+  - Correction: #17 has 5 Figures, not 6. Fixed in STATUS.md and R-036.
+- **Pending / next:** Anjam reviews #18 (images, Dazzlit packages placeholder, client example, scorecard sheet link, CTA, [VERIFY] notes). Next: #19 Best SEO Tools for Small Businesses.
+
 ## R-036 · 2026-12-04 14:50 PT · Article #17 draft: AI Overviews SEO
 
 - **Request:** draft #17 "AI Overviews SEO" following `ARTICLE_PROMPT.md`, which Anjam attached.
@@ -56,7 +71,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
   - Measured length: HubSpot about 4,000, Semrush about 3,000, seo.com about 2,100, Ahrefs about 2,000.
   - Facts checked: Google AI features documentation, Ahrefs 58% CTR update (Feb 2026), Pew Research (July 2025), Search Console Generative AI reports (June 2026), global AI control (Aug 31, 2026), clicks/CTR and query groups (Dec 1, 2026).
 - **Done:**
-  - `src/content/posts/get-cited-in-google-ai-overviews.mdx`: 8 chapters + 30-day plan, mistakes, bottom line; Semrush table with source line; CTR-by-position table; triggers; 10 citation steps with answer-first template and before/after rewrite; Search Console tracking; opt-out decision table; AI Mode; local question table by industry. 3,652 body words + 6 FAQs (about 4,080 on the page); 6 Figures; Semrush tooltip; LeadMagnet; 5 further-reading callouts; SERP preview and schema links. Still `draft: true`, publish date 2027-01-25.
+  - `src/content/posts/get-cited-in-google-ai-overviews.mdx`: 8 chapters + 30-day plan, mistakes, bottom line; Semrush table with source line; CTR-by-position table; triggers; 10 citation steps with answer-first template and before/after rewrite; Search Console tracking; opt-out decision table; AI Mode; local question table by industry. 3,652 body words + 6 FAQs (about 4,080 on the page); 5 Figures (corrected in R-037; first logged as 6); Semrush tooltip; LeadMagnet; 5 further-reading callouts; SERP preview and schema links. Still `draft: true`, publish date 2027-01-25.
   - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796395603-e4f4).
 - **Pending / next:** Anjam reviews #17 (images, cited-page example, rewrite price placeholder, checklist link, CTA, [VERIFY] notes). Next: #18 SEO Pricing.
 
