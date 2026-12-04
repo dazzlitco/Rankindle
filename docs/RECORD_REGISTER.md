@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-024 | 2026-12-04 | 02:45 | Article #6 draft: HVAC SEO | Content | Full ARTICLE_PROMPT process; 3 competitors measured (Jobber 6,000–6,500); 6,000-word draft |
 | R-023 | 2026-12-04 | 02:20 | Article prompt documented | Docs | docs/ARTICLE_PROMPT.md: reusable research + writing prompt |
 | R-022 | 2026-12-04 | 02:15 | Backfill #1: Plumbers checked and expanded | Content | Competitors measured (Backlinko ~4,000, SEL ~4,250, WebFX 2,900); article 4,350 → 5,000 words |
 | R-021 | 2026-12-04 | 02:05 | Backfill #4: Dental SEO checked and expanded | Content | Competitors measured (WebFX 2,400, Semrush 2,100, seo.com 3,000); dental keyword cluster found; article 3,350 → 4,050 words |
@@ -33,6 +34,36 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-024 · 2026-12-04 02:45 PT · Article #6 draft: HVAC SEO
+
+- **Request:** draft #6 "HVAC SEO" following the writing model. Anjam attached `ARTICLE_PROMPT.md`, so the draft followed it step by step.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/06-hvac-seo.md`:
+  - Keyword Magic: 837 keywords; "hvac seo" 2,900/KD 37.
+  - 13 questions, 25 customer searches, and the top 10 for 2 phrasings.
+  - Organic keywords for 3 competitor pages (seo.com, BrightLocal, Ahrefs). Shared gap keywords: "hvac keywords for seo", "how to do seo for hvac", "seo audit for hvac".
+  - Measured length: Jobber about 6,000–6,500, Boomcycle about 3,100, BrightLocal about 2,500.
+  - Verified Google's "Have AI check prices" help page, and found industry reports on the "Online estimates" filter.
+- **Done:**
+  - `seo-for-hvac-companies.mdx` written in full, about 6,000 words. Angle: seasonal planning plus pricing and Google's new price features.
+  - Also covers:
+    - local market;
+    - the keyword-to-page table;
+    - service, emergency, maintenance-plan, cost and troubleshooting pages;
+    - 20 content ideas;
+    - reviews and credentials;
+    - a directory table;
+    - NAP consistency;
+    - social and video;
+    - a 30-day plan;
+    - SEO plus ads in peak season;
+    - measurement;
+    - mistakes;
+    - multi-location and commercial HVAC;
+    - DIY vs agency.
+  - 6 takeaways, 6 FAQs, 7 image briefs. `draft: true`; publish date Dec 28.
+  - Build and QA clean. Preview republished.
+- **Left for Anjam:** images, placeholders, CTA, 4 `[VERIFY]` notes, approval.
 
 ## R-023 · 2026-12-04 02:20 PT · Article prompt documented
 

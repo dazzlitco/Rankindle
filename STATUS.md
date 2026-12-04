@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 02:20 PT (session R-023) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 02:45 PT (session R-024) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -14,7 +14,7 @@
 | Live preview | **Published** | [Rankindle Website Preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) (drafts visible, forms/APIs offline) |
 | GitHub | **Connected** | https://github.com/dazzlitco/Rankindle, `main` branch |
 | Cloudflare Pages | **Deployed** | https://rankindle.pages.dev/ (auto-deploys on every push to `main`); rankindle.com not connected yet |
-| Articles | **#1 Plumbers, #2 ChatGPT, #3 Contractors, #4 Dental and #5 Law Firm drafted, awaiting Anjam's review** + 15 outlines, **all drafts**. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) · Prompt: [docs/ARTICLE_PROMPT.md](docs/ARTICLE_PROMPT.md) | Production shows no articles until one is set `draft: false` |
+| Articles | **#1 Plumbers, #2 ChatGPT, #3 Contractors, #4 Dental, #5 Law Firm and #6 HVAC drafted, awaiting Anjam's review** + 14 outlines, **all drafts**. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) · Prompt: [docs/ARTICLE_PROMPT.md](docs/ARTICLE_PROMPT.md) | Production shows no articles until one is set `draft: false` |
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
@@ -32,6 +32,7 @@
 - [x] Final logo package (R-005, R-006)
 - [x] Record Register and STATUS set up (R-007)
 - [x] Developer AI handoff kit (R-008)
+- [x] Article #6 "HVAC SEO" drafted with the full ARTICLE_PROMPT process (about 6,000 words, 7 image placeholders), research in `docs/research/06-hvac-seo.md` (R-024)
 - [x] Research backfill for #1–#4: competitor lengths measured, extra competitor pages checked; #1 now about 5,000, #2 about 3,600, #3 about 4,350, #4 about 4,050 words (R-019 to R-022)
 - [x] Article #5 "Law Firm SEO" drafted (about 4,250 words, 5 image placeholders, advertising-rules chapter), research in `docs/research/05-law-firm-seo.md`; writing process documented (R-018)
 - [x] Article #4 "Dental SEO" drafted (about 3,500 words, 5 image placeholders, healthcare review rules), research in `docs/research/04-dental-seo.md` (R-017)
@@ -59,7 +60,8 @@
 6e. [ ] **Anjam:** review `/seo-for-dentists/` (planned Mon Dec 21): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 3 [VERIFY] (practitioner profiles, UK/Canada testimonial rules, directory table)
 6f. [ ] **Anjam:** review `/seo-for-lawyers/` (planned Wed Dec 23): 5 images, 2 [PLACEHOLDER] results, template link, CTA, 4 [VERIFY] notes; ideally an attorney checks Chapter 6
 6g. [ ] Backfill competitor word counts + 2nd competitor page, one article at a time: [x] #2 ChatGPT (R-019) · [x] #3 Contractors (R-020) · [x] #4 Dental (R-021): **backfill complete** · [x] #1 Plumbers (R-022). **All 5 drafts now meet the writing process.**
-6h. [ ] Article #6 "HVAC SEO" (planned Fri Dec 25): research + draft
+6h. [ ] **Anjam:** review `/seo-for-hvac-companies/` (planned Mon Dec 28): 7 images, 2 [PLACEHOLDER] results, calendar link, CTA, 4 [VERIFY] notes
+6i. [ ] Article #7 per calendar: research + draft
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)
