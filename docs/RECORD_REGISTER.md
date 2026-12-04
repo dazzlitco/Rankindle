@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-017 | 2026-12-04 | 01:25 | Article #4 draft: Dental SEO | Content | Semrush + top-10 research; 3,500-word draft with 5 image briefs and healthcare review rules; preview republished |
 | R-016 | 2026-12-04 | 01:15 | Article #3 draft: Contractor SEO | Content | Semrush + top-10 research; 3,800-word draft with 5 image briefs; preview republished |
 | R-015 | 2026-12-04 | 00:25 | Article #2 draft: Recommended by ChatGPT | Content | Semrush + top-10 research; 3,000-word draft with 5 image briefs; preview republished |
 | R-014 | 2026-12-03 | 22:55 | Article #1 draft: SEO for Plumbers | Content | Semrush + top-10 research; 4,200-word draft with 8 image briefs; preview republished |
@@ -26,6 +27,28 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-017 · 2026-12-04 01:25 PT · Article #4 draft: Dental SEO
+
+- **Request:** draft article #4, "Dental SEO".
+- **Research** (Semrush read-only + web search). Saved in `docs/research/04-dental-seo.md`:
+  - "dental seo" 5,400/KD 32; "seo for dentists" 4,400/KD 20; "local seo for dentists" 2,400/KD 19.
+  - Keyword Magic: 1.6K variations and 41 questions.
+  - 22 patient searches, e.g. "dentist near me" 1M; "invisalign near me" KD 14; four cost searches at 74K each.
+  - The top 10, and the keywords WebFX's guide ranks for (57).
+  - Compliance sources: HHS OCR settlement (2022), the ADA reviews toolkit, Ahpra's testimonial rules.
+- **Done:**
+  - `seo-for-dentists.mdx` written in full: 9 chapters, about 3,500 words. Angle: treatment pages as money pages, reviewed by a dentist.
+  - Covers:
+    - practice vs individual dentist profiles;
+    - emergency, insurance and new-patient pages;
+    - privacy-safe review replies (HIPAA);
+    - advertising rules by country (Ahpra testimonial ban);
+    - a healthcare directory table;
+    - AI search, a 30-day plan and DIY vs agency.
+  - 6 takeaways, 6 FAQs, 5 image briefs. `draft: true`; publish date Dec 21. `articles.py` updated.
+  - Build and QA clean. Preview republished.
+- **Left for Anjam:** images, 2 real-result placeholders, the template link, the CTA, 3 `[VERIFY]` notes, approval. Ideally a dentist reviews the compliance section before it's published.
 
 ## R-016 · 2026-12-04 01:15 PT · Article #3 draft: Contractor SEO
 
