@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-011 | 2026-12-03 | 21:32 | Cloudflare Pages deployment | Deploy | Live at rankindle.pages.dev, checked; small accessibility fix |
 | R-010 | 2026-12-03 | 21:01 | Pre-launch noindex | Build | Whole site noindex until launch; one switch turns indexing on |
 | R-009 | 2026-12-03 | 19:54 | Website build 1 | Build | Full Astro site built, QA passed, preview published, pushed to GitHub |
 | R-008 | 2026-11-17 | 23:39 | Developer AI handoff kit | Handoff | BUILD_BRIEF.md, PROMPTS.md (9 prompts + helpers), design-reference HTML/PNG |
@@ -20,6 +21,14 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-011 · 2026-12-03 21:32 PT · Cloudflare Pages deployment
+
+- **Request:** step-by-step guide to deploy on Cloudflare (given at 21:04), then Anjam deployed it: https://rankindle.pages.dev/
+- **Checked on the live site:** homepage title, H1 and section order are correct; `noindex, nofollow` is present (pre-launch); the tools index lists 5 live and 4 coming-soon tools; the "Definitive guides" section is hidden because every article is still a draft (expected).
+- **Fixed:** the rank numbers in the homepage's sample AI answer were read twice by screen readers (an ordered list plus number badges); the badges are now hidden from assistive tech.
+- **Notes:** canonical tags point to https://rankindle.com/ on purpose. Industry pills link to /industries/#request until the playbooks are published. The Review Link search and newsletter return "not available yet" until their keys are added. The Page Speed Checker can work without a key, but at Google's low anonymous quota.
+- **Pending / next:** connect rankindle.com (Custom domains + www → apex redirect); add API keys and Beehiiv; real photo, bio and results; keyword pass; articles.
 
 ## R-010 · 2026-12-03 21:01 PT · Pre-launch noindex
 

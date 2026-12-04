@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-03 21:05 PT (session R-010) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-03 21:35 PT (session R-011) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -13,7 +13,7 @@
 | Website code | **Build 1 done** | Astro 5 + MDX, 28 production pages (48 with drafts) |
 | Live preview | **Published** | [Rankindle Website Preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) (drafts visible, forms/APIs offline) |
 | GitHub | **Connected** | https://github.com/dazzlitco/Rankindle, `main` branch |
-| Cloudflare Pages | Not deployed | Steps in README → "Deploying to Cloudflare Pages" (needs Anjam's Cloudflare account) |
+| Cloudflare Pages | **Deployed** | https://rankindle.pages.dev/ (auto-deploys on every push to `main`); rankindle.com not connected yet |
 | Articles | 1 full demo + 19 outlines, **all drafts** | Production shows no articles until one is set `draft: false` |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
@@ -31,13 +31,15 @@
 - [x] Final logo package (R-005, R-006)
 - [x] Record Register and STATUS set up (R-007)
 - [x] Developer AI handoff kit (R-008)
+- [x] Deployed to Cloudflare Pages: https://rankindle.pages.dev/ (R-011)
 - [x] Pre-launch noindex switch on the whole site (R-010)
 - [x] **Website build 1 (R-009):** design system, header/mega menu/footer, homepage, article template with all MDX components, 9 topic hubs, industries page, tools index, 5 wave-1 tools, About, Start Here, Editorial Policy, Newsletter, Contact, Templates, Privacy, Terms, Affiliate Disclosure, author page, search, 404, SEO setup (schema, sitemap, RSS, robots.txt, llms.txt), API functions, consent banner, QA, preview, GitHub
 
 ## Next steps
 
 1. [ ] **Anjam:** review the [live preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) and send changes
-2. [ ] **Anjam:** confirm/buy rankindle.com; connect the repo to Cloudflare Pages (README steps), or give me access to do it
+2. [x] Repo connected to Cloudflare Pages, live at https://rankindle.pages.dev/ (R-011)
+2b. [ ] **Anjam:** confirm/buy rankindle.com and add it under Custom domains (+ www → apex redirect)
 3. [ ] **Anjam:** create accounts/keys: Beehiiv, Google Places API, PageSpeed Insights API, Cloudflare Turnstile; add them as env vars
 4. [ ] **Anjam:** send real assets: photo, bio and credentials, 3 real results (screenshots + numbers), social profile URLs, affiliate links
 5. [ ] Keyword pass for the 20 launch articles (needs Semrush in the built-in browser)
@@ -54,7 +56,7 @@
 
 ## Blockers / waiting on
 
-- Domain confirmation and Cloudflare account access (Anjam)
+- Domain confirmation (Anjam)
 - API keys and newsletter account (Anjam)
 - Real photo, bio and results for the author and proof sections (Anjam)
 
@@ -82,7 +84,8 @@
 
 ## Key links
 
-- Live preview: https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE
+- Live site (pre-launch, noindex): https://rankindle.pages.dev/
+- Click-through preview with drafts: https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE
 - GitHub: https://github.com/dazzlitco/Rankindle
 - Plan doc: https://claude.ai/artifact/29KwBcPED95ZXYFmcjUYBC
 - Design and logo canvas: https://claude.ai/artifact/Spp9VxJD29ogCbYYb76Lxo
