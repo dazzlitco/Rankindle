@@ -156,14 +156,14 @@ ARTICLES = [
        proof="Anjam's own stack and screenshots from our own accounts (placeholder).",
        faqs=["What is the best free SEO tool for a small business?","Do small businesses need paid SEO tools?","Semrush or Ahrefs for a small business?","What tools do I need for local SEO?","What is the cheapest SEO tool worth paying for?","Are AI SEO tools worth it for small businesses?"],
        links=["/semrush-vs-se-ranking/","/small-business-seo-checklist/","/seo-pricing/","/rank-in-google-maps-3-pack/","/get-cited-in-google-ai-overviews/","/get-recommended-by-chatgpt/"], tool="page-speed-checker"),
-  dict(n=18, slug="semrush-vs-se-ranking", publish="2027-02-01", primary="semrush vs se ranking", secondary=["se ranking review"],
-       title="Semrush vs SE Ranking for Local SEO", type="comparison", words="3,000–3,500",
-       intent="Freelancers and small agencies choosing between the two; affiliate page.",
-       angle="Side-by-side test from someone who uses both, focused on local and agency features.",
-       outline=["Quick verdict","Keyword research","Rank tracking","Local SEO features","Site audits","Pricing and value","Which one to choose"],
-       proof="Same-keyword, same-site comparisons with screenshots from both accounts.",
-       faqs=["Is SE Ranking as accurate as Semrush?","Which is cheaper for agencies?","Does SE Ranking have local rank tracking?","Can I switch from Semrush to SE Ranking?"],
-       links=["/best-seo-tools-for-small-business/","/local-seo-guide/","/rank-in-google-maps-3-pack/"], tool="page-speed-checker"),
+  dict(n=18, slug="semrush-vs-se-ranking", publish="2027-02-01", primary="semrush vs se ranking", secondary=["se ranking vs semrush","se ranking review","se ranking pricing","semrush local","semrush local seo","local rank tracker","google maps rank tracker","semrush alternatives"],
+       title="Semrush vs SE Ranking for Local SEO", type="comparison", words="3,900+ (Gizmodo ~3,500–4,500 est.; Exploding Topics ~2,000–2,400)",
+       intent="Local businesses, freelancers and small agencies choosing between the two; affiliate page.",
+       angle="Local-first comparison: packaging (Semrush Local per location vs SE Ranking local included for 3 locations), map rank tracking, listings, GBP/reviews, real cost scenarios for 1, 3 and 10 locations; honest affiliate disclosure.",
+       outline=["Quick verdict","Local SEO features compared","Keyword research","Rank tracking","Site audits, backlinks and competitor research","AI search visibility","Pricing: what each tool really costs","Ease of use and support","Which one should you choose?"],
+       proof="Same-keyword, same-location test from both accounts (placeholder); Anjam's verdict (placeholder).",
+       faqs=["Is SE Ranking better than Semrush for local SEO?","Is SE Ranking as accurate as Semrush?","Which is cheaper, Semrush or SE Ranking?","Does SE Ranking have local rank tracking?","Can I use Semrush Local without a Semrush subscription?","Can I switch from Semrush to SE Ranking?"],
+       links=["/best-seo-tools-for-small-business/","/local-citations/","/google-business-profile-optimization/","/get-recommended-by-chatgpt/","/rank-in-google-maps-3-pack/"], tool="page-speed-checker"),
 ]
 
 TOOL_KEYWORDS = [

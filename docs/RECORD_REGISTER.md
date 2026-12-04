@@ -8,7 +8,8 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
-| R-038 | 2026-12-04 | 07:50 | Article #19 draft: Best SEO Tools for Small Businesses | Content | Full ARTICLE_PROMPT process; stacks by budget; all prices flagged [VERIFY] |
+| R-039 | 2026-12-04 | 07:40 | Article #20 draft: Semrush vs SE Ranking for Local SEO; #19 SE Ranking prices fixed | Content | Local-first comparison with cost scenarios; SE Ranking moved to Core/Growth plans in 2026 |
+| R-038 | 2026-12-04 | 07:30 | Article #19 draft: Best SEO Tools for Small Businesses | Content | Full ARTICLE_PROMPT process; stacks by budget; all prices flagged [VERIFY] |
 | R-037 | 2026-12-04 | 07:16 | Article #18 draft: SEO Pricing | Content | Full ARTICLE_PROMPT process; survey-based price ranges; #17 figure count corrected to 5 |
 | R-036 | 2026-12-04 | 14:50 | Article #17 draft: AI Overviews SEO | Content | Full ARTICLE_PROMPT process; late-2026 Search Console AI data and opt-out control |
 | R-035 | 2026-12-04 | 14:35 | Article #16 draft: GEO vs AEO vs SEO | Content | Full ARTICLE_PROMPT process; Google position, GEO paper, geo-targeting trap |
@@ -49,7 +50,22 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 ---
 
-## R-038 · 2026-12-04 07:50 PT · Article #19 draft: Best SEO Tools for Small Businesses
+## R-039 · 2026-12-04 07:40 PT · Article #20 draft: Semrush vs SE Ranking for Local SEO
+
+- **Request:** draft #20 "Semrush vs SE Ranking for Local SEO" following `ARTICLE_PROMPT.md`.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/20-semrush-vs-se-ranking.md`:
+  - Keyword Magic: "se ranking" 1,377 keywords (37,890 volume, avg KD 38%); "semrush local" 175 keywords; "se ranking" questions (48, mostly noise); bulk overview of 25 searches.
+  - Top 10 (mostly G2/Capterra/TrustRadius compare pages, plus Gizmodo and Exploding Topics guides), plus organic keywords for Exploding Topics (30) and Gizmodo (34).
+  - Measured length: Gizmodo about 3,500–4,500 (estimate), Exploding Topics about 2,000–2,400. Neither has a real local SEO comparison.
+  - Prices: Semrush pricing page viewed in the browser (monthly), Semrush Local pricing page, Semrush KB (annual, trial, free plan), SE Ranking pricing page. G2 compare ratings; Exploding Topics database sizes; Gizmodo backlink test. All flagged [VERIFY].
+- **Done:**
+  - `src/content/posts/semrush-vs-se-ranking.mdx`: quick verdict table; Semrush table with source line; local SEO packaging, map rank tracking, listings, GBP and reviews, monthly local routine; keyword research; rank tracking table; audits, backlinks, competitor research; AI visibility; cost scenarios (1 location local only; 1 and 3 locations SEO + local; agency with 10 clients) with table; trials; ease of use; pros/cons for each; alternatives; who should choose which; 14-day test plan; mistakes; bottom line. 3,866 body words + 6 FAQs; 6 Figures; Semrush tooltip; LeadMagnet (cost calculator); 5 further-reading callouts; affiliate disclosure. Still `draft: true`, publish date 2027-02-01.
+  - **#19 correction:** SE Ranking replaced Essential/Pro/Business with Core ($129, $103.20 annual) and Growth ($279) in 2026, with local marketing for 3 locations included. Updated the SE Ranking section, comparison table, takeaway, FAQ and the growth-stack budget range ($50–150) in `best-seo-tools-for-small-business.mdx`.
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796398807-4f76).
+  - R-038's logged time corrected from 07:50 to 07:30 PT.
+- **Pending / next:** Anjam reviews #20 (images, same-keyword test, verdict, affiliate link, sheet link, CTA, [VERIFY] notes). All 20 planned articles are now drafted; next batch of topics to be decided.
+
+## R-038 · 2026-12-04 07:30 PT · Article #19 draft: Best SEO Tools for Small Businesses
 
 - **Request:** draft #19 "Best SEO Tools for Small Businesses" following `ARTICLE_PROMPT.md`, which Anjam attached.
 - **Research** (Semrush read-only + web search). Saved in `docs/research/19-best-seo-tools-for-small-business.md`:

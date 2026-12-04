@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 07:50 PT (session R-038) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-04 07:40 PT (session R-039) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -14,7 +14,7 @@
 | Live preview | **Published** | [Rankindle Website Preview](https://claude.ai/artifact/L3bY4ynMNN5LzjW9W9C5XE) (drafts visible, forms/APIs offline) |
 | GitHub | **Connected** | https://github.com/dazzlitco/Rankindle, `main` branch |
 | Cloudflare Pages | **Deployed** | https://rankindle.pages.dev/ (auto-deploys on every push to `main`); rankindle.com not connected yet |
-| Articles | **#1–#19 drafted (Plumbers, ChatGPT, Contractors, Dental, Law Firm, HVAC, AI Search Optimization, Local SEO Guide, GBP Optimization, Google Reviews, How Long SEO Takes, SEO Checklist, SEO vs PPC, Local Citations, Rank in Google Maps, GEO vs AEO vs SEO, AI Overviews SEO, SEO Pricing, Best SEO Tools), awaiting Anjam's review** + 1 outline, **all drafts**. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) · Prompt: [docs/ARTICLE_PROMPT.md](docs/ARTICLE_PROMPT.md) | Production shows no articles until one is set `draft: false` |
+| Articles | **#1–#20 drafted (Plumbers, ChatGPT, Contractors, Dental, Law Firm, HVAC, AI Search Optimization, Local SEO Guide, GBP Optimization, Google Reviews, How Long SEO Takes, SEO Checklist, SEO vs PPC, Local Citations, Rank in Google Maps, GEO vs AEO vs SEO, AI Overviews SEO, SEO Pricing, Best SEO Tools, Semrush vs SE Ranking), awaiting Anjam's review**, **all drafts**, no outlines left. Process: [docs/WRITING_PROCESS.md](docs/WRITING_PROCESS.md) · Prompt: [docs/ARTICLE_PROMPT.md](docs/ARTICLE_PROMPT.md) | Production shows no articles until one is set `draft: false` |
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
@@ -42,7 +42,8 @@
 - [x] Article #16 "GEO vs AEO vs SEO: What Actually Changes (and What Doesn't)" drafted with the full ARTICLE_PROMPT process (2,849 body words + 6 FAQs, 5 image placeholders); angle: Google says no special optimization, what the GEO paper found, GEO = geo-targeting trap, local AI factors (R-035)
 - [x] Article #17 "AI Overviews SEO: How to Get Cited in Google's AI Overviews" drafted with the full ARTICLE_PROMPT process (3,652 body words + 6 FAQs, 5 image placeholders (corrected in R-037; previously misreported as 6)); angle: Search Console Generative AI report + clicks (Dec 2026), opt-out control, Ahrefs 58% data, before/after rewrite (R-036)
 - [x] Article #18 "SEO Pricing: How Much Does SEO Cost for a Small Business?" drafted with the full ARTICLE_PROMPT process (3,585 body words + 6 FAQs, 6 image placeholders); angle: Ahrefs 439-provider + Backlinko + Sitechecker 2026 survey prices, what you get per budget, proposal scorecard + red flags, DIY cost, break-even ROI (R-037)
-- [x] Article #19 "Best SEO Tools for Small Businesses" drafted with the full ARTICLE_PROMPT process (4,398 body words + 6 FAQs, 6 image placeholders); angle: free stack first, "pay only when you can name the decision", local platform before a suite, stacks by budget, AI visibility by hand first (R-038)
+- [x] Article #19 "Best SEO Tools for Small Businesses" drafted with the full ARTICLE_PROMPT process (4,398 body words + 6 FAQs, 6 image placeholders; SE Ranking prices updated to the 2026 Core/Growth plans in R-039); angle: free stack first, "pay only when you can name the decision", local platform before a suite, stacks by budget, AI visibility by hand first (R-038)
+- [x] Article #20 "Semrush vs SE Ranking for Local SEO" drafted with the full ARTICLE_PROMPT process (3,866 body words + 6 FAQs, 6 image placeholders); angle: local-first (Semrush Local per location vs SE Ranking local included for 3 locations), cost scenarios for 1, 3 and 10 locations, affiliate disclosure (R-039)
 - [x] Article #8 "Local SEO for Small Businesses" (pillar) drafted with the full ARTICLE_PROMPT process (about 4,550 words, 7 image placeholders), research in `docs/research/08-local-seo-guide.md` (R-026)
 - [x] Article #7 "AI Search Optimization for Small Businesses" (pillar) drafted with the full ARTICLE_PROMPT process (about 4,350 words, 6 image placeholders), research in `docs/research/07-ai-search-optimization.md` (R-025)
 - [x] Article #6 "HVAC SEO" drafted with the full ARTICLE_PROMPT process (about 6,000 words, 7 image placeholders), research in `docs/research/06-hvac-seo.md` (R-024)
@@ -87,7 +88,8 @@
 6s. [ ] **Anjam:** review `/get-cited-in-google-ai-overviews/` (planned Mon Jan 25): 5 images, cited-page example placeholder, price placeholder in rewrite example, checklist link, CTA, 8 [VERIFY] notes
 6t. [ ] **Anjam:** review `/seo-pricing/` (planned Wed Jan 27): 6 images, Dazzlit packages placeholder (publish prices or not?), client example placeholder, proposal scorecard sheet link, CTA, 6 [VERIFY] notes (editorial price ranges need Dazzlit data or a source)
 6u. [ ] **Anjam:** review `/best-seo-tools-for-small-business/` (planned Fri Jan 29): 6 images, your own tool stack + screenshots placeholder, tool stack sheet link, CTA, 6 [VERIFY] notes (all vendor prices and trials)
-6v. [ ] Article #20 "Semrush vs SE Ranking for Local SEO" (planned Mon Feb 1): research + draft
+6v. [ ] **Anjam:** review `/semrush-vs-se-ranking/` (planned Mon Feb 1): 6 images, same-keyword test in both tools (needs an SE Ranking trial), your verdict, SE Ranking affiliate link (if any), cost calculator sheet link, CTA, 9 [VERIFY] notes (prices, limits, G2 ratings, database figures)
+6w. [ ] All 20 planned articles drafted. Next: Anjam decides the next batch of topics (none left in `tools/editorial/articles.py`)
 7. [ ] Create the 3 templates (Google Sheets) and link them
 8. [ ] Legal review of Privacy, Terms and Affiliate Disclosure
 9. [ ] Wave-2 tools: SEO Checker, Keyword Ideas, Local Rank Grid (DataForSEO)
