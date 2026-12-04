@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-033 | 2026-12-04 | 14:15 | Article #14 draft: Local Citations | Content | Full ARTICLE_PROMPT process; country tables, Google third-party data angle, audit process |
 | R-032 | 2026-12-04 | 14:05 | Article #13 draft: SEO vs PPC | Content | Full ARTICLE_PROMPT process; real CPC/CPL data, four Google placements, decision guide |
 | R-031 | 2026-12-04 | 13:10 | Article #12 draft: SEO Checklist for Small Businesses | Content | Full ARTICLE_PROMPT process; 60 prioritized items, 20-minute audit, local + AI chapters |
 | R-030 | 2026-12-04 | 12:12 | #10 fix: Semrush data table + affiliate callout | Content | Brings #10 in line with ARTICLE_PROMPT Steps 7 and 9 |
@@ -42,6 +43,19 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-033 · 2026-12-04 14:15 PT · Article #14 draft: Local Citations
+
+- **Request:** "Draft next article#13: Local Citations" following `ARTICLE_PROMPT.md`. Logged as #14 because #13 was SEO vs PPC (R-032).
+- **Research** (Semrush read-only + web search). Saved in `docs/research/14-local-citations.md`:
+  - Keyword Magic: 1,773 keywords (56,300 volume, avg KD 27); 172 citation questions; bulk overview of 24 searches.
+  - Top 10, plus organic keywords for 3 competitor pages: Ahrefs 99, HubSpot 67, SEJ 18 (BrightLocal and Whitespark URLs had no data).
+  - Measured length: Ahrefs about 3,000, SEJ about 1,350, HubSpot about 1,050 (Whitespark fetch failed).
+  - Facts checked: Whitespark LSRF 2026 weights (via BrightLocal), Google help on how profile info is sourced and auto-updated, data aggregators by country, country directory lists.
+- **Done:**
+  - `src/content/posts/local-citations.mdx`: 8 chapters + measurement, mistakes, bottom line; Whitespark weight table; Semrush table with source line; core platforms, aggregators and directories by country (US/UK/CA/AU); industry table; master NAP template; build steps; manual-vs-service table; audit process and error table; AI search; what to skip and how many. 3,305 body words + 6 FAQs (about 3,630 on the page); 6 Figures; Semrush tooltip; LeadMagnet; 5 further-reading callouts; schema generator link. Still `draft: true`, publish date 2027-01-18.
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796393601-91cd).
+- **Pending / next:** Anjam reviews #14 (images, cleanup case placeholder, tracker sheet link, CTA, [VERIFY] notes). Next: #15 How to Rank in Google Maps.
 
 ## R-032 · 2026-12-04 14:05 PT · Article #13 draft: SEO vs PPC
 
