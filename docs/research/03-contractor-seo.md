@@ -41,3 +41,21 @@ Search Engine Land guide, Backlinko, Ahrefs (/seo/for/contractors), Jobber, WebF
 - backlinko.com/seo-for-contractors (14 keywords): seo for contractors #27, local seo for contractors #56, seo tools for contractors #7, contractor search engine optimization #39.
 - searchengineland.com/guide/seo-for-contractors (7): contractor seo #12, seo tools for contractors #3, seo for general contractors #74.
 - Guides rank only moderately; agency service pages hold many top spots, so a deep, data-led guide has room.
+
+## Backfill (2026-12-04, R-020)
+
+**Competitor length (measured with WebFetch):**
+- webfx.com contractor SEO guide: about 3,000 words. 5 pillars (GBP, website, trust content, links/citations, AI search), measurement, 4 FAQs including budget and AI/voice.
+- searchengineland.com/guide/seo-for-contractors: about 3,500 words. 5 steps: local profiles, keyword research, website (headline, on-page, speed, internal links, social proof), content (competitors, content calendar, ideas), links (local, shareable content, guest blogging, link reclamation). Plus measurement (rankings, traffic, backlinks, leads) and agency vs DIY.
+
+**Third competitor page (Semrush Organic Research):** webfx.com contractor guide (18 keywords): seo for general contractors #18 (880), seo software for contractors #8, seo for commercial contractors #19, seo for contractor #9, seo tools for contractors #13, local seo blueprint for contractors #7. Note: "seo tools for contractors" (70, KD 3) ranks for SEL (#3), Backlinko (#7) and WebFX (#13). We had no tools section, so one was added.
+
+**Changes made:** article went from about 3,600 to about 4,350 words. Added:
+- "Link your pages together" (internal links);
+- "Plan content around the seasons", with a seasonal table;
+- link reclamation and guest articles;
+- "SEO tools for contractors", with a free/paid table;
+- "How to measure contractor SEO", with a new image placeholder;
+- "Common contractor SEO mistakes";
+- FAQ "What SEO tools do contractors need?";
+- secondary keyword "seo tools for contractors".

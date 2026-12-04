@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-020 | 2026-12-04 | 01:55 | Backfill #3: Contractor SEO checked and expanded | Content | Competitors measured (WebFX 3,000, SEL 3,500); 3rd competitor keywords; article 3,600 → 4,350 words |
 | R-019 | 2026-12-04 | 01:45 | Backfill #2: ChatGPT article checked and expanded | Content | Competitors measured (WSI 2,600, Ahrefs 3,600); 2nd competitor keywords; article 2,900 → 3,600 words |
 | R-018 | 2026-12-04 | 01:35 | Article #5 draft: Law Firm SEO + writing process doc | Content | Full research incl. competitor word counts; 4,250-word draft; WRITING_PROCESS.md |
 | R-017 | 2026-12-04 | 01:25 | Article #4 draft: Dental SEO | Content | Semrush + top-10 research; 3,500-word draft with 5 image briefs and healthcare review rules; preview republished |
@@ -29,6 +30,17 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-020 · 2026-12-04 01:55 PT · Backfill #3: Contractor SEO checked and expanded
+
+- **Request:** backfill #3 following the writing rules.
+- **Research:**
+  - Measured competitor length: WebFX about 3,000 words, Search Engine Land about 3,500.
+  - Third competitor page in Semrush: WebFX's contractor guide (18 keywords). Found "seo tools for contractors" (KD 3), which ranks for all three competitors and which we didn't cover.
+- **Done:**
+  - `seo-for-contractors.mdx` expanded from about 3,600 to about 4,350 words. Added internal linking, a seasonal content calendar, link reclamation and guest articles, an SEO tools section with a table, how to measure contractor SEO (with a 6th image brief), common mistakes, and a new FAQ.
+  - `articles.py` and the research file updated. Build and QA clean. Preview republished.
+- **Next:** #4 Dental backfill.
 
 ## R-019 · 2026-12-04 01:45 PT · Backfill #2: ChatGPT article checked and expanded
 

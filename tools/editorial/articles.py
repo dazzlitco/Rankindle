@@ -20,7 +20,7 @@ ARTICLES = [
        proof="Screenshots of real ChatGPT answers before and after changes for a client or own site; a table of prompts tested and results. (Draft already laid out on the site.)",
        faqs=["Can I pay to be recommended by ChatGPT?","How long does it take to show up?","Does this work for service-area businesses?","Do I need a new website?"],
        links=["/ai-seo-for-small-businesses/","/get-cited-in-google-ai-overviews/","/google-business-profile-optimization/"], tool="schema-generator"),
-  dict(n=13, slug="seo-for-contractors", publish="2026-12-18", primary="contractor seo", secondary=["seo for contractors","local seo for contractors","seo for general contractors","general contractor seo","construction seo","seo for construction companies","remodeling seo"],
+  dict(n=13, slug="seo-for-contractors", publish="2026-12-18", primary="contractor seo", secondary=["seo for contractors","local seo for contractors","seo for general contractors","general contractor seo","construction seo","seo for construction companies","remodeling seo","seo tools for contractors"],
        title="Contractor SEO: The Complete Playbook", type="playbook", words="4,000–4,500",
        intent="General contractors, remodelers and home-service businesses wanting more qualified leads from search.",
        angle="Project pages and photos as the ranking engine: how to turn finished jobs into pages that rank and convince.",
