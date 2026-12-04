@@ -171,3 +171,29 @@ TOOL_KEYWORDS = [
   ("free seo tools", "/tools/", "Tools index"),
   ("schema markup generator", "/tools/schema-generator/", "Local Schema Generator"),
 ]
+
+# Month 2 (approved by Anjam 2026-12-04, R-042). Launch rule: primary keyword KD <= 25 (Semrush Keyword Overview, US, Dec 2026).
+# Kept separate from ARTICLES so build_editorial.py (month 1 generator) does not overwrite the calendar.
+# Each entry is expanded (outline, faqs, links, tool, words) during drafting with docs/ARTICLE_PROMPT.md.
+ARTICLES_M2 = [
+  dict(n=21, slug="roofing-seo", publish="2027-02-03", primary="seo for roofers", kd=18, secondary=["roofing seo","roofing company seo","roofing keywords"], title="Roofing SEO: The Complete Playbook", type="playbook", category="industries"),
+  dict(n=22, slug="seo-glossary", publish="2027-02-05", primary="seo glossary", kd=13, secondary=["seo acronyms","seo terms","seo abbreviations"], title="SEO Glossary: 100 Terms and Acronyms in Plain English", type="explainer", category="seo"),
+  dict(n=23, slug="chiropractor-seo", publish="2027-02-08", primary="chiropractor seo", kd=17, secondary=["seo for chiropractors","chiropractic keywords"], title="Chiropractor SEO: The Complete Playbook", type="playbook", category="industries"),
+  dict(n=24, slug="multi-location-seo", publish="2027-02-10", primary="multi location seo", kd=19, secondary=["franchise seo","seo for multiple locations","local seo for franchises"], title="Multi-Location and Franchise SEO", type="playbook", category="local-seo"),
+  dict(n=25, slug="on-site-seo-checklist", publish="2027-02-12", primary="onsite seo", kd=11, secondary=["what is meta description","onsite optimization","on site seo"], title="On-Site SEO Checklist for Small Business Websites", type="how-to", category="seo"),
+  dict(n=26, slug="electrician-seo", publish="2027-02-15", primary="seo for electricians", kd=25, secondary=["electrician seo","electrician keywords"], title="Electrician SEO: The Complete Playbook", type="playbook", category="industries"),
+  dict(n=27, slug="competitive-keyword-analysis", publish="2027-02-17", primary="competitive keyword analysis", kd=15, secondary=["competitor keywords","location keywords"], title="Competitive Keyword Analysis for Local Businesses", type="how-to", category="content"),
+  dict(n=28, slug="seo-forecasting", publish="2027-02-19", primary="seo forecasting", kd=18, secondary=["seo forecast","traffic forecasting seo","forecasting seo traffic"], title="SEO Forecasting: How to Predict Traffic and Leads", type="how-to", category="seo-business"),
+  dict(n=29, slug="restaurant-seo", publish="2027-02-22", primary="restaurant seo", kd=16, secondary=["seo for restaurants","restaurant keywords"], title="Restaurant SEO: How to Fill More Tables from Google", type="playbook", category="industries"),
+  dict(n=30, slug="location-pages", publish="2027-02-24", primary="location pages seo", kd=21, secondary=["local landing pages","service area pages"], title="Location Pages: How to Rank in Every Town You Serve", type="how-to", category="content"),
+  dict(n=31, slug="rank-in-google-ai-mode", publish="2027-02-26", primary="how to rank in ai mode", kd=7, secondary=["google ai mode seo","ai mode seo"], title="How to Rank in Google AI Mode", type="how-to", category="ai-search"),
+  dict(n=32, slug="real-estate-seo", publish="2027-03-01", primary="real estate seo", kd=18, secondary=["seo for real estate agents","real estate keywords"], title="Real Estate SEO for Agents and Brokers", type="playbook", category="industries"),
+  dict(n=33, slug="seo-client-report", publish="2027-03-03", primary="seo client report", kd=21, secondary=["keyword ranking report template","seo client reports","seo report template"], title="SEO Client Report (Free Keyword Ranking Report Template)", type="how-to", category="seo-business"),
+  dict(n=34, slug="seo-url-structure", publish="2027-03-05", primary="seo url structure", kd=25, secondary=["seo friendly url","what is an seo slug"], title="SEO URL Structure: Best Practices", type="how-to", category="technical-seo"),
+  dict(n=35, slug="landscaping-seo", publish="2027-03-08", primary="landscaping seo", kd=14, secondary=["lawn care seo","landscaping keywords"], title="Landscaping SEO: The Complete Playbook", type="playbook", category="industries"),
+  dict(n=36, slug="barnacle-seo", publish="2027-03-10", primary="barnacle seo", kd=19, secondary=["parasite seo for local business"], title="Barnacle SEO: Rank on Sites That Already Rank", type="explainer", category="local-seo"),
+  dict(n=37, slug="striking-distance-keywords", publish="2027-03-12", primary="striking distance keywords", kd=13, secondary=["low hanging fruit keywords seo"], title="Striking Distance Keywords: Quick Wins in Search Console", type="how-to", category="content"),
+  dict(n=38, slug="dermatology-seo", publish="2027-03-15", primary="dermatology seo", kd=3, secondary=["seo for dermatologists","med spa seo"], title="Dermatology SEO", type="playbook", category="industries"),
+  dict(n=39, slug="spam-score", publish="2027-03-17", primary="spam score", kd=19, secondary=["moz spam score","toxic backlinks"], title="Spam Score: What It Means and When to Worry", type="explainer", category="link-building"),
+  dict(n=40, slug="learn-seo", publish="2027-03-19", primary="learning seo", kd=24, secondary=["how to learn seo","seo for beginners"], title="How to Learn SEO: A Plan for Business Owners", type="how-to", category="seo"),
+]

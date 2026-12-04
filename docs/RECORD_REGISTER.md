@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-042 | 2026-12-04 | 09:00 | Month 2 plan approved | Content | 20 articles #21–#40 added to articles.py as ARTICLES_M2 |
 | R-041 | 2026-12-04 | 09:20 | Competitor research (Backlinko, WordStream + 10) and revised month 2 (KD 25 or lower) | Research | Article opportunities, free tools to build, programmatic and glossary pages; ARTICLE_PROMPT KD rule |
 | R-040 | 2026-12-04 | 08:30 | Month 2 content plan (#21–#40) | Content | 20 topics from Semrush bulk data; Mon/Wed/Fri kept; month 1 statuses updated |
 | R-039 | 2026-12-04 | 07:40 | Article #20 draft: Semrush vs SE Ranking for Local SEO; #19 SE Ranking prices fixed | Content | Local-first comparison with cost scenarios; SE Ranking moved to Core/Growth plans in 2026 |
@@ -51,6 +52,12 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-042 · 2026-12-04 09:00 PT · Month 2 plan approved
+
+- **Request:** Anjam approved the revised month 2 list (KD 25 or lower).
+- **Done:** `tools/editorial/articles.py`: new `ARTICLES_M2` list (#21–#40, slugs, dates, primary/secondary keywords, KD, type, category), kept separate from `ARTICLES` so the month 1 generator doesn't overwrite the calendar. EDITORIAL_CALENDAR month 2 marked approved; STATUS 6x ticked.
+- **Pending / next:** Anjam's answer on the new page types (industry keyword pages, glossary, free tools). Drafting #21 on request.
 
 ## R-041 · 2026-12-04 09:20 PT · Competitor keyword and tool research; month 2 revised
 

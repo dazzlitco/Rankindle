@@ -27,7 +27,7 @@ Cadence: Monday, Wednesday and Friday, lighter over the holidays. Workflow per a
 
 Status values: Brief ready → Drafting → Needs proof → In review → Published. Month 1 status (Dec 4, 2026): all 20 drafted; Anjam adds images and placeholders and approves each one to publish.
 
-## Month 2 (Feb to Mar 2027): revised plan, KD 25 or lower, awaiting Anjam's approval
+## Month 2 (Feb to Mar 2027): revised plan, KD 25 or lower, APPROVED by Anjam (Dec 4, 2026)
 
 Revised Dec 4, 2026 (R-041) after Anjam set the launch rule: article keywords KD 25 or lower; tool keywords may be higher if on-niche. Based on the competitor research in the doc "Rankindle Competitor Keyword & Tool Opportunities (Dec 2026)" and [keyword-research/competitor-opportunities-2026-12.csv](keyword-research/competitor-opportunities-2026-12.csv). All KD checked in Semrush Keyword Overview (US, Dec 2026). Same Mon/Wed/Fri cadence.
 
