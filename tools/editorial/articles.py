@@ -60,7 +60,7 @@ ARTICLES = [
        proof="A small study: the same 20 local prompts in ChatGPT, Gemini and Perplexity, with who gets named and why.",
        faqs=["Is AI search replacing Google?","What is AI search optimization?","Do I need different content for AI?","How do I track AI visibility?"],
        links=["/get-recommended-by-chatgpt/","/get-cited-in-google-ai-overviews/","/geo-vs-aeo-vs-seo/"], tool="robots-llms-generator"),
-  dict(n=1, slug="local-seo-guide", publish="2027-01-04", primary="local seo for small business", secondary=["local seo","local seo guide"],
+  dict(n=1, slug="local-seo-guide", publish="2027-01-04", primary="local seo for small business", secondary=["local seo","local seo guide","local seo for small businesses","how to do local seo","local seo ranking factors","local seo keywords","local seo backlinks","local seo reporting"],
        title="Local SEO for Small Businesses: The Complete Guide", type="pillar", words="4,500–5,500",
        intent="Local business owners starting from zero; the hub page for the whole Local SEO category.",
        angle="'local seo' itself is KD 94 (US); the small-business version (US KD 43, AU KD 6) is winnable. Pillar that links every local guide and playbook.",

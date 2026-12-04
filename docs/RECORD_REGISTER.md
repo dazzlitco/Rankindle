@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-026 | 2026-12-04 | 03:55 | Article #8 draft: Local SEO for Small Businesses (pillar) | Content | Full ARTICLE_PROMPT process; 2026 ranking factors angle; 4,550-word draft |
 | R-025 | 2026-12-04 | 03:20 | Article #7 draft: AI Search Optimization (pillar) | Content | Full ARTICLE_PROMPT process; anchored on Google's Dec 2 2026 AI guidance; 4,350-word draft |
 | R-024 | 2026-12-04 | 02:45 | Article #6 draft: HVAC SEO | Content | Full ARTICLE_PROMPT process; 3 competitors measured (Jobber 6,000–6,500); 6,000-word draft |
 | R-023 | 2026-12-04 | 02:20 | Article prompt documented | Docs | docs/ARTICLE_PROMPT.md: reusable research + writing prompt |
@@ -35,6 +36,23 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-026 · 2026-12-04 03:55 PT · Article #8 draft: Local SEO for Small Businesses (pillar)
+
+- **Request:** draft #8 following `ARTICLE_PROMPT.md`, which Anjam attached.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/08-local-seo-guide.md`:
+  - Keyword Magic: 730 keywords; primary 2,900/KD 43 in the US, KD 6 in Australia.
+  - 1.7K local SEO questions, 25 audience and customer searches, and the top 10 for 2 phrasings.
+  - Organic keywords for 3 competitor pages: Ahrefs 392, Backlinko 185, Semrush 27. Gaps found: reporting (KD 13), backlinks (KD 15), keywords, listing SEO, ranking factors, best practices.
+  - Measured length: Backlinko about 4,000, BrightLocal about 2,600, Ahrefs about 2,400.
+  - Whitespark's 2026 Local Search Ranking Factors, via BrightLocal and others.
+- **Done:**
+  - `local-seo-guide.mdx` written in full: 12 chapters plus timeline, cost, mistakes and industry hub, about 4,550 words.
+  - Angle: 2026 ranking-factor data explained for small businesses, plus practical tools for each business type (storefront, service-area, multi-location; an hour-a-week plan; review templates; link ideas by business type; UTM tracking on the Business Profile link).
+  - Links to every local guide and industry playbook.
+  - 6 takeaways, 7 FAQs, 7 image briefs. `draft: true`; publish date Jan 4.
+  - Build and QA clean. Preview republished.
+- **Left for Anjam:** images, the client story, the checklist link, CTA, 3 `[VERIFY]` notes, approval.
 
 ## R-025 · 2026-12-04 03:20 PT · Article #7 draft: AI Search Optimization (pillar)
 
