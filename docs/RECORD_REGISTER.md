@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-034 | 2026-12-04 | 14:25 | Article #15 draft: How to Rank in Google Maps | Content | Full ARTICLE_PROMPT process; 2026 top-15 factors by control, spam reporting, grid tracking |
 | R-033 | 2026-12-04 | 14:15 | Article #14 draft: Local Citations | Content | Full ARTICLE_PROMPT process; country tables, Google third-party data angle, audit process |
 | R-032 | 2026-12-04 | 14:05 | Article #13 draft: SEO vs PPC | Content | Full ARTICLE_PROMPT process; real CPC/CPL data, four Google placements, decision guide |
 | R-031 | 2026-12-04 | 13:10 | Article #12 draft: SEO Checklist for Small Businesses | Content | Full ARTICLE_PROMPT process; 60 prioritized items, 20-minute audit, local + AI chapters |
@@ -43,6 +44,19 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-034 · 2026-12-04 14:25 PT · Article #15 draft: How to Rank in Google Maps
+
+- **Request:** draft #15 "How to Rank in Google Maps (and Get Into the 3-Pack)" following `ARTICLE_PROMPT.md`.
+- **Research** (Semrush read-only + web search). Saved in `docs/research/15-rank-in-google-maps-3-pack.md`:
+  - Keyword Magic: "rank in google maps" 142 keywords (1,580 volume); "google maps ranking" 992 keywords (18,540 volume, avg KD 35); 1,669 Google Maps business questions; bulk overview of 24 searches.
+  - Top 10, plus organic keywords for 3 competitor pages: WordStream 109, Ahrefs 79, BrightLocal 7.
+  - Measured length: ProRankTracker about 3,000, Ahrefs about 2,700, BrightLocal about 2,700, WordStream about 2,500.
+  - Facts checked: Whitespark LSRF 2026 top 15 map pack and AI factors (via BrightLocal), Google business name guidelines, Google local ranking help.
+- **Done:**
+  - `src/content/posts/rank-in-google-maps-3-pack.mdx`: 9 chapters + 30-day plan, mistakes, bottom line; Semrush table with source line; top-15 factor table with "can you change it?" column; not-showing diagnostic table; spam reporting; grid tracking and KPI table. 3,306 body words + 6 FAQs (about 3,650 on the page); 5 Figures; Semrush tooltip; LeadMagnet; 6 further-reading callouts; links to 3 free tools. Still `draft: true`, publish date 2027-01-20.
+  - `tools/editorial/articles.py` updated. Build OK, QA: 0 broken links, 0 a11y issues. Preview republished (version 1796394128-1fe8).
+- **Pending / next:** Anjam reviews #15 (images, rank-grid placeholder, audit sheet link, CTA, [VERIFY] notes). Next: #16 GEO vs AEO vs SEO.
 
 ## R-033 · 2026-12-04 14:15 PT · Article #14 draft: Local Citations
 
