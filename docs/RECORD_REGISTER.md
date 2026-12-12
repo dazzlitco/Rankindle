@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-046 | 2026-12-12 | 12:45 | Noindex rankindle.pages.dev | Launch | Host-specific X-Robots-Tag rules in _headers |
 | R-045 | 2026-12-12 | 12:40 | Indexing check on live rankindle.com | Launch | Site live but still noindex: PUBLIC_SITE_LIVE not set |
 | R-044 | 2026-12-04 | 09:10 | Cadence and timing for new page types | Planning | Industry keyword pages on Sundays; all new page work waits until month 1 is finalized and scheduled |
 | R-043 | 2026-12-04 | 09:05 | New page types approved | Planning | Free tools, [industry] keywords pages, SEO glossary |
@@ -55,6 +56,12 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-046 · 2026-12-12 12:45 PT · Noindex rankindle.pages.dev
+
+- **Request:** keep rankindle.pages.dev out of search so it doesn't compete with rankindle.com.
+- **Done:** `astro.config.mjs` build hook now always adds `https://rankindle.pages.dev/*` and `https://:version.rankindle.pages.dev/*` rules with `X-Robots-Tag: noindex` to `_headers` (Cloudflare Pages host-specific headers). rankindle.com is unaffected. Canonical tags already point to rankindle.com. Test build with `PUBLIC_SITE_LIVE=true`: homepage meta `index, follow`, robots.txt lists the sitemap, `_headers` holds only the /go/ and pages.dev rules.
+- **Pending / next:** after Cloudflare redeploys with `PUBLIC_SITE_LIVE=true`, verify rankindle.com (index) and rankindle.pages.dev (noindex header).
 
 ## R-045 · 2026-12-12 12:40 PT · Indexing check on live rankindle.com
 

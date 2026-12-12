@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-12 12:40 PT (session R-045) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-12 12:45 PT (session R-046) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -111,6 +111,7 @@
 
 - ~~Domain confirmation~~ rankindle.com is live (Anjam, Dec 12, 2026)
 - `PUBLIC_SITE_LIVE=true` not yet set in Cloudflare Pages: whole site still noindex
+- rankindle.pages.dev (and preview builds) always send `X-Robots-Tag: noindex` via `_headers` (R-046), so only rankindle.com gets indexed
 - API keys and newsletter account (Anjam)
 - Real photo, bio and results for the author and proof sections (Anjam)
 

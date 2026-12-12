@@ -14,6 +14,10 @@ const prelaunchHeaders = {
     'astro:build:done': ({ dir }) => {
       const rules = ['/go/*', '  X-Robots-Tag: noindex', ''];
       if (!LIVE) rules.unshift('/*', '  X-Robots-Tag: noindex, nofollow', '');
+      // Always keep the Cloudflare Pages hostnames (production alias and preview/branch builds) out of search,
+      // so only rankindle.com is indexed. Canonical tags already point to rankindle.com.
+      rules.push('https://rankindle.pages.dev/*', '  X-Robots-Tag: noindex', '');
+      rules.push('https://:version.rankindle.pages.dev/*', '  X-Robots-Tag: noindex', '');
       writeFileSync(new URL('_headers', dir), rules.join('\n'));
     },
   },
