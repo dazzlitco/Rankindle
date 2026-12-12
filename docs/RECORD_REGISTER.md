@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-049 | 2026-12-12 | 13:30 | GA4 added; GSC, Bing set up | Launch | G-T53NM6M940 on every page via the consent banner |
 | R-048 | 2026-12-12 | 13:10 | Homepage hero testimonial | Content | Adrian Velter, CMO @Dazzle Commerce, with photo |
 | R-047 | 2026-12-12 | 12:55 | Site made live by default in code | Launch | GSC rejected indexing because pages were still noindex |
 | R-046 | 2026-12-12 | 12:45 | Noindex rankindle.pages.dev | Launch | Host-specific X-Robots-Tag rules in _headers |
@@ -58,6 +59,11 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-049 · 2026-12-12 13:30 PT · GA4 added; Search Console and Bing set up
+
+- **Anjam did:** added rankindle.com to Google Search Console and submitted `https://rankindle.com/sitemap-index.xml`; created the GA4 property (Measurement ID `G-T53NM6M940`); added the site to Bing Webmaster Tools. Ahrefs Webmaster Tools is next.
+- **Done:** `src/components/ConsentBanner.astro` now defaults `PUBLIC_GA4_ID` to `G-T53NM6M940` (env var still overrides), so all 28 pages carry it. As designed (BUILD_BRIEF §10), the gtag script loads only after a visitor clicks Accept on the cookie banner. `.env.example` updated.
 
 ## R-048 · 2026-12-12 13:10 PT · Homepage hero testimonial
 

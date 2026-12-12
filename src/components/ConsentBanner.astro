@@ -1,6 +1,7 @@
 ---
 // BUILD_BRIEF.md §10 — analytics only loads after consent; nothing loads when no ID is set.
-const GA4 = import.meta.env.PUBLIC_GA4_ID ?? '';
+// GA4 property for rankindle.com (Anjam, Dec 12, 2026). PUBLIC_GA4_ID overrides it; set it to an empty value to turn GA off.
+const GA4 = import.meta.env.PUBLIC_GA4_ID ?? 'G-T53NM6M940';
 const PLAUSIBLE = import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN ?? '';
 const needsConsent = Boolean(GA4);
 ---

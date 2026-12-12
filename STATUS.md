@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-12 13:10 PT (session R-048) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-12 13:30 PT (session R-049) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -18,6 +18,7 @@
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
+| Search & analytics | **Set up Dec 12, 2026 (R-049)**: Google Search Console (sitemap submitted), Bing Webmaster Tools, GA4 `G-T53NM6M940` on all pages (loads after cookie consent); Ahrefs Webmaster Tools next |
 | Search indexing | **Open (Dec 12, 2026, R-047)**: rankindle.com pages are `index, follow`, robots.txt lists the sitemap; rankindle.pages.dev is noindex. Articles join the sitemap as each is published | Every page: `noindex, nofollow` meta + `X-Robots-Tag` header; no sitemap in robots.txt. Launch = set `PUBLIC_SITE_LIVE=true` and redeploy |
 | Quality | Passing | Lighthouse mobile 100/100/100/100 (production), 0 serious axe issues, 0 broken links |
 | Name / domain | Rankindle; **domain purchase not confirmed** | |
@@ -105,7 +106,9 @@
 
 1. [x] Live switch: code now defaults to live (R-047), so no Cloudflare variable is needed
 2. [ ] Check a page's source shows `index, follow`, and robots.txt lists the sitemap
-3. [ ] Submit `sitemap-index.xml` in Google Search Console and Bing Webmaster Tools
+3. [x] Submit `sitemap-index.xml` in Google Search Console and Bing Webmaster Tools (Anjam, Dec 12, 2026)
+4. [x] GA4 `G-T53NM6M940` added (R-049)
+5. [ ] Ahrefs Webmaster Tools (Anjam)
 
 ## Blockers / waiting on
 
