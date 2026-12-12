@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-045 | 2026-12-12 | 12:40 | Indexing check on live rankindle.com | Launch | Site live but still noindex: PUBLIC_SITE_LIVE not set |
 | R-044 | 2026-12-04 | 09:10 | Cadence and timing for new page types | Planning | Industry keyword pages on Sundays; all new page work waits until month 1 is finalized and scheduled |
 | R-043 | 2026-12-04 | 09:05 | New page types approved | Planning | Free tools, [industry] keywords pages, SEO glossary |
 | R-042 | 2026-12-04 | 09:00 | Month 2 plan approved | Content | 20 articles #21–#40 added to articles.py as ARTICLES_M2 |
@@ -54,6 +55,14 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-045 · 2026-12-12 12:40 PT · Indexing check on live rankindle.com
+
+- **Request:** Anjam: rankindle.com is live; GSC accepted the sitemap but shows no pages. Check records and STATUS.
+- **Checked (live site, built-in browser):** robots.txt still shows the pre-launch text (no Sitemap line); homepage meta robots `noindex, nofollow`; response header `X-Robots-Tag: noindex, nofollow`; `/sitemap-0.xml` returns 200 with 26 URLs (static and hub pages only, because all 20 articles are still `draft: true`).
+- **Cause:** launch day checklist step 1 not done. `PUBLIC_SITE_LIVE=true` is not set for the Cloudflare Pages production build, so the build keeps the pre-launch noindex (meta, `_headers`, robots.txt). Nothing in the register recorded the launch switch.
+- **Done:** STATUS snapshot and blockers updated.
+- **Pending / next:** set `PUBLIC_SITE_LIVE=true` (Production) and redeploy, then verify, resubmit the sitemap and request indexing in GSC.
 
 ## R-044 · 2026-12-04 09:10 PT · Cadence and timing for new page types
 

@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-04 09:10 PT (session R-044) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-12 12:40 PT (session R-045) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -18,7 +18,7 @@
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
-| Search indexing | **Blocked until launch (noindex)** | Every page: `noindex, nofollow` meta + `X-Robots-Tag` header; no sitemap in robots.txt. Launch = set `PUBLIC_SITE_LIVE=true` and redeploy |
+| Search indexing | **STILL BLOCKED on rankindle.com (checked Dec 12, 2026)**: site is live on the domain, but `PUBLIC_SITE_LIVE` is not true, so every page sends `noindex, nofollow` (meta + header) and robots.txt has no sitemap. Fix: launch day checklist step 1 | Every page: `noindex, nofollow` meta + `X-Robots-Tag` header; no sitemap in robots.txt. Launch = set `PUBLIC_SITE_LIVE=true` and redeploy |
 | Quality | Passing | Lighthouse mobile 100/100/100/100 (production), 0 serious axe issues, 0 broken links |
 | Name / domain | Rankindle; **domain purchase not confirmed** | |
 | Writing model | **Agreed (R-014)** | Claude researches (Semrush questions, top 10, competitor keywords) and writes; image placeholders with file name, alt and keywords; Anjam reviews, adds images and approves before `draft: false` |
@@ -109,7 +109,8 @@
 
 ## Blockers / waiting on
 
-- Domain confirmation (Anjam)
+- ~~Domain confirmation~~ rankindle.com is live (Anjam, Dec 12, 2026)
+- `PUBLIC_SITE_LIVE=true` not yet set in Cloudflare Pages: whole site still noindex
 - API keys and newsletter account (Anjam)
 - Real photo, bio and results for the author and proof sections (Anjam)
 
