@@ -18,7 +18,7 @@
 | Content plan | **Ready** | Keyword research (US/UK/CA/AU), [keyword map](docs/keyword-research/KEYWORD_MAP.md), [20 briefs](docs/briefs/), [editorial calendar](docs/EDITORIAL_CALENDAR.md) (Dec 14 → Feb 1), [brand voice](docs/BRAND_VOICE.md) |
 | Free tools | 5 built | 3 work offline; Review Link search and Page Speed need API keys |
 | Newsletter | Code ready (Beehiiv) | Needs `BEEHIIV_API_KEY` + `BEEHIIV_PUBLICATION_ID` |
-| Search indexing | **STILL BLOCKED on rankindle.com (checked Dec 12, 2026)**: site is live on the domain, but `PUBLIC_SITE_LIVE` is not true, so every page sends `noindex, nofollow` (meta + header) and robots.txt has no sitemap. Fix: launch day checklist step 1 | Every page: `noindex, nofollow` meta + `X-Robots-Tag` header; no sitemap in robots.txt. Launch = set `PUBLIC_SITE_LIVE=true` and redeploy |
+| Search indexing | **Open (Dec 12, 2026, R-047)**: rankindle.com pages are `index, follow`, robots.txt lists the sitemap; rankindle.pages.dev is noindex. Articles join the sitemap as each is published | Every page: `noindex, nofollow` meta + `X-Robots-Tag` header; no sitemap in robots.txt. Launch = set `PUBLIC_SITE_LIVE=true` and redeploy |
 | Quality | Passing | Lighthouse mobile 100/100/100/100 (production), 0 serious axe issues, 0 broken links |
 | Name / domain | Rankindle; **domain purchase not confirmed** | |
 | Writing model | **Agreed (R-014)** | Claude researches (Semrush questions, top 10, competitor keywords) and writes; image placeholders with file name, alt and keywords; Anjam reviews, adds images and approves before `draft: false` |

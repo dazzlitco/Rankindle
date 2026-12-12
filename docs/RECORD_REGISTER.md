@@ -63,7 +63,8 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 - **Request:** GSC URL Inspection rejected the indexing request for https://rankindle.com/ ("indexing issues detected during live testing").
 - **Cause:** the live site still sent `noindex, nofollow` (meta + header) because `PUBLIC_SITE_LIVE=true` was not reaching the production build.
 - **Done:** flipped the default: `SITE_LIVE` (src/data/site.ts) and `LIVE` (astro.config.mjs) are now true unless `PUBLIC_SITE_LIVE=false`. `.env.example` updated. Local build: homepage `index, follow, max-image-preview:large`, robots.txt lists `https://rankindle.com/sitemap-index.xml`, `_headers` keeps noindex only for /go/ and the pages.dev hosts (R-046).
-- **Pending / next:** verify the live site after Cloudflare redeploys; Anjam re-runs URL Inspection → Test live URL → Request indexing.
+- **Verified live (13:00 PT):** rankindle.com homepage meta `index, follow, max-image-preview:large`, no X-Robots-Tag header, robots.txt lists the sitemap; rankindle.pages.dev sends `X-Robots-Tag: noindex`.
+- **Pending / next:** Anjam re-runs URL Inspection → Test live URL → Request indexing.
 
 ## R-046 · 2026-12-12 12:45 PT · Noindex rankindle.pages.dev
 
