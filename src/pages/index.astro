@@ -40,10 +40,10 @@ const tint = (p: Post) => categoryById(p.data.category).tint;
         <p class="small muted">Free. No spam. From the team behind <a href={dazzlit('home-hero')}><strong>Dazzlit</strong></a>.</p>
       </div>
       <figure class="proof">
-        <blockquote>[PLACEHOLDER: a short testimonial from a Dazzlit client or a respected marketer about Anjam's SEO work. Use a real quote with permission.]</blockquote>
+        <blockquote>"We have really enjoyed working with Dazzlit team. Any problem I have ever had has always been resolved, so they listen, and work to make customers happy. Their marketing services are worth it."</blockquote>
         <figcaption>
-          <span class="proof__avatar ph-box" aria-hidden="true"></span>
-          <span><strong>[Name]</strong><br /><span class="muted">[Role, Company]</span></span>
+          <img class="proof__avatar" src="/images/testimonials/adrian-velter.webp" alt="Adrian Velter" width="48" height="48" loading="eager" decoding="async" />
+          <span><strong>Adrian Velter</strong><br /><span class="muted">CMO @Dazzle Commerce</span></span>
         </figcaption>
       </figure>
     </div>
@@ -170,7 +170,7 @@ const tint = (p: Post) => categoryById(p.data.category).tint;
   .proof { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 28px; display: flex; flex-direction: column; gap: 18px; }
   .proof blockquote { margin: 0; font-size: 1.0625rem; line-height: 1.6; color: var(--ink-3); }
   .proof figcaption { display: flex; gap: 12px; align-items: center; font-size: 0.9375rem; }
-  .proof__avatar { width: 48px; height: 48px; border-radius: 50%; padding: 0; flex: 0 0 48px; }
+  .proof__avatar { width: 48px; height: 48px; border-radius: 50%; padding: 0; flex: 0 0 48px; object-fit: cover; }
 
   .block { padding-top: var(--section-y); }
   .intro { margin-top: 8px; font-size: 1.0625rem; max-width: 560px; }

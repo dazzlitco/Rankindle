@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-12 12:55 PT (session R-047) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-12 13:10 PT (session R-048) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -121,7 +121,6 @@
 | --- | --- |
 | Home, About, author page, article author box | `[Photo of Anjam Javed]` |
 | About, author page | Full bio (`src/content/authors/anjam-javed.json`) |
-| Home hero | Testimonial quote, name, role and photo |
 | Articles | Hero illustrations, screenshots, "Real example" callouts |
 | Article #7 | Checklist link, tool name in the Tool tip |
 | Contact | Confirm hello@rankindle.com mailbox |

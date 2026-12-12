@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-048 | 2026-12-12 | 13:10 | Homepage hero testimonial | Content | Adrian Velter, CMO @Dazzle Commerce, with photo |
 | R-047 | 2026-12-12 | 12:55 | Site made live by default in code | Launch | GSC rejected indexing because pages were still noindex |
 | R-046 | 2026-12-12 | 12:45 | Noindex rankindle.pages.dev | Launch | Host-specific X-Robots-Tag rules in _headers |
 | R-045 | 2026-12-12 | 12:40 | Indexing check on live rankindle.com | Launch | Site live but still noindex: PUBLIC_SITE_LIVE not set |
@@ -57,6 +58,11 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-048 · 2026-12-12 13:10 PT · Homepage hero testimonial
+
+- **Request:** replace the homepage hero testimonial placeholder with Anjam's supplied quote from Adrian Velter (CMO @Dazzle Commerce) and his photo.
+- **Done:** `src/pages/index.astro` quote, name and role filled in exactly as supplied; photo resized to 96×96 WebP at `public/images/testimonials/adrian-velter.webp` (shown at 48 px, round, `object-fit: cover`). Placeholder removed from STATUS's open-placeholder list.
 
 ## R-047 · 2026-12-12 12:55 PT · Site made live by default in code
 
