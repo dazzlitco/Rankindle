@@ -15,11 +15,11 @@ export const SITE = {
 };
 
 /**
- * Pre-launch switch. Until PUBLIC_SITE_LIVE=true is set (in Cloudflare Pages env vars) every page carries
- * <meta name="robots" content="noindex, nofollow">, every response gets an X-Robots-Tag: noindex header,
- * and robots.txt lists no sitemap. Set PUBLIC_SITE_LIVE=true and redeploy on launch day.
+ * Launch switch. The site launched on rankindle.com on Dec 12, 2026 (R-047), so it is LIVE by default:
+ * pages are indexable and robots.txt lists the sitemap. Set PUBLIC_SITE_LIVE=false to put a build back into
+ * pre-launch mode (noindex meta + X-Robots-Tag header, no sitemap). rankindle.pages.dev is always noindex (_headers).
  */
-export const SITE_LIVE = import.meta.env.PUBLIC_SITE_LIVE === 'true';
+export const SITE_LIVE = import.meta.env.PUBLIC_SITE_LIVE !== 'false';
 
 export const DAZZLIT_URL = 'https://dazzlit.com/';
 export const dazzlit = (campaign: string) =>

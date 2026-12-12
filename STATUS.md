@@ -1,6 +1,6 @@
 # Rankindle — STATUS
 
-**Last updated:** 2026-12-12 12:45 PT (session R-046) · **Phase:** 1. Build, first build done → 2. Content and launch setup
+**Last updated:** 2026-12-12 12:55 PT (session R-047) · **Phase:** 1. Build, first build done → 2. Content and launch setup
 **Full history:** [docs/RECORD_REGISTER.md](docs/RECORD_REGISTER.md)
 
 ## Snapshot
@@ -103,14 +103,14 @@
 
 ## Launch day checklist
 
-1. [ ] Set `PUBLIC_SITE_LIVE=true` in Cloudflare Pages (Production) and redeploy
+1. [x] Live switch: code now defaults to live (R-047), so no Cloudflare variable is needed
 2. [ ] Check a page's source shows `index, follow`, and robots.txt lists the sitemap
 3. [ ] Submit `sitemap-index.xml` in Google Search Console and Bing Webmaster Tools
 
 ## Blockers / waiting on
 
 - ~~Domain confirmation~~ rankindle.com is live (Anjam, Dec 12, 2026)
-- `PUBLIC_SITE_LIVE=true` not yet set in Cloudflare Pages: whole site still noindex
+- Site is LIVE by default in code since R-047 (no Cloudflare variable needed); `PUBLIC_SITE_LIVE=false` puts a build back to pre-launch noindex
 - rankindle.pages.dev (and preview builds) always send `X-Robots-Tag: noindex` via `_headers` (R-046), so only rankindle.com gets indexed
 - API keys and newsletter account (Anjam)
 - Real photo, bio and results for the author and proof sections (Anjam)

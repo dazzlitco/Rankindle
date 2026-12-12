@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 import { writeFileSync } from 'node:fs';
 
 const SITE = process.env.PUBLIC_SITE_URL || 'https://rankindle.com';
-const LIVE = process.env.PUBLIC_SITE_LIVE === 'true';
+const LIVE = process.env.PUBLIC_SITE_LIVE !== 'false'; // live by default since launch (R-047)
 
 /** Cloudflare Pages _headers: noindex every response (HTML, PDFs, images) until launch. */
 const prelaunchHeaders = {

@@ -8,6 +8,7 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 
 | ID | Date | Time (PT) | Session | Type | Outcome |
 | --- | --- | --- | --- | --- | --- |
+| R-047 | 2026-12-12 | 12:55 | Site made live by default in code | Launch | GSC rejected indexing because pages were still noindex |
 | R-046 | 2026-12-12 | 12:45 | Noindex rankindle.pages.dev | Launch | Host-specific X-Robots-Tag rules in _headers |
 | R-045 | 2026-12-12 | 12:40 | Indexing check on live rankindle.com | Launch | Site live but still noindex: PUBLIC_SITE_LIVE not set |
 | R-044 | 2026-12-04 | 09:10 | Cadence and timing for new page types | Planning | Industry keyword pages on Sundays; all new page work waits until month 1 is finalized and scheduled |
@@ -56,6 +57,13 @@ This is a permanent log of every session and update on the Rankindle project. Ea
 | R-001 | 2026-11-04 | 07:56 | Research and master plan | Planning | Backlinko teardown, keyword data, full build plan doc |
 
 ---
+
+## R-047 · 2026-12-12 12:55 PT · Site made live by default in code
+
+- **Request:** GSC URL Inspection rejected the indexing request for https://rankindle.com/ ("indexing issues detected during live testing").
+- **Cause:** the live site still sent `noindex, nofollow` (meta + header) because `PUBLIC_SITE_LIVE=true` was not reaching the production build.
+- **Done:** flipped the default: `SITE_LIVE` (src/data/site.ts) and `LIVE` (astro.config.mjs) are now true unless `PUBLIC_SITE_LIVE=false`. `.env.example` updated. Local build: homepage `index, follow, max-image-preview:large`, robots.txt lists `https://rankindle.com/sitemap-index.xml`, `_headers` keeps noindex only for /go/ and the pages.dev hosts (R-046).
+- **Pending / next:** verify the live site after Cloudflare redeploys; Anjam re-runs URL Inspection → Test live URL → Request indexing.
 
 ## R-046 · 2026-12-12 12:45 PT · Noindex rankindle.pages.dev
 
