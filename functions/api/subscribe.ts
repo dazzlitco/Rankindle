@@ -12,7 +12,7 @@ async function beehiiv(env: Env, email: string, source: string) {
   return r.ok;
 }
 
-export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+export const onRequestPost: PagesFunction<Env> = async ({ request, env, waitUntil }) => {
   const wantsJson = (request.headers.get('accept') || '').includes('application/json');
   const done = (ok: boolean, message: string, status = ok ? 200 : 400) =>
     wantsJson ? json({ ok, message }, status) : Response.redirect(new URL(`/newsletter/?${ok ? 'subscribed=1' : 'error=1'}`, request.url).href, 303);
@@ -29,5 +29,34 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
 
   if (!env.BEEHIIV_API_KEY || !env.BEEHIIV_PUBLICATION_ID) return done(false, 'The newsletter isn’t connected yet. Please try again soon.', 503);
   const ok = await beehiiv(env, email, source);
+  if (ok) {
+    // Mirror into "Website Lead Intelligence" sheet (Rankindle tab) and
+    // notify the mailboxes. Fire-and-forget: never fail a signup.
+    if (env.APPS_SCRIPT_URL) {
+      waitUntil(fetch(env.APPS_SCRIPT_URL, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          submitted_at: new Date().toISOString(), name: '', email,
+          phone: '', url: '', business: 'Newsletter signup', managed: '',
+          services: 'newsletter', page: request.headers.get('referer') || '',
+          source: 'rankindle-newsletter-' + source, website_tab: 'Rankindle',
+        }),
+      }).catch(() => {}));
+    }
+    if (env.RESEND_API_KEY) {
+      waitUntil(fetch('https://api.resend.com/emails', {
+        method: 'POST',
+        headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, 'content-type': 'application/json' },
+        body: JSON.stringify({
+          from: 'Rankindle Website <enquiries@rankindle.com>',
+          to: ['hello@rankindle.com', 'anjamjaved1@yahoo.com'],
+          reply_to: email,
+          subject: 'New newsletter signup — Rankindle',
+          text: `New newsletter signup on rankindle.com\n\nEmail: ${email}\nSource: ${source}\nSubmitted at: ${new Date().toISOString()}`,
+        }),
+      }).catch(() => {}));
+    }
+  }
   return ok ? done(true, 'You’re in. Check your inbox to confirm.') : done(false, 'Something went wrong. Please try again.', 502);
 };

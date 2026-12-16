@@ -6,6 +6,8 @@ export interface Env {
   GOOGLE_PLACES_API_KEY?: string;
   PAGESPEED_API_KEY?: string;
   TURNSTILE_SECRET_KEY?: string;
+  RESEND_API_KEY?: string;
+  APPS_SCRIPT_URL?: string;
   CACHE?: KVNamespace; // optional KV binding for caching and rate limits
 }
 
